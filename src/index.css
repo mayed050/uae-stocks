@@ -611,3 +611,13 @@ th.sortable:hover{color:var(--txt)}
 .site-foot a{color:var(--muted); font-weight:700; text-decoration:underline; text-underline-offset:3px}
 .site-foot a:hover{color:var(--brand)}
 @media (max-width:700px){ .site-foot{margin-top:24px; gap:6px 14px} }
+
+/* ===== أصناف مشتركة مستخرَجة من أنماط مضمّنة متكرّرة ===== */
+.view.page-msg { padding: 48px 8px; text-align: center; }
+.page-msg h1 { font-size: 22px; }
+.page-msg p { color: var(--muted); }
+.chart-skeleton.skel-sm { height: 120px; }
+.chart-skeleton.skel-lg { height: 320px; }
+h2.sec .dot.warn { background: var(--warn); }
+h2.sec .dot.muted { background: var(--muted); }
+.stale-badge { margin-inline-start: 8px; font-size: 11.5px; font-weight: 800; color: var(--warn); background: color-mix(in srgb, var(--warn) 12%, transparent); border: 1px solid color-mix(in srgb, var(--warn) 40%, transparent); border-radius: 999px; padding: 2px 9px; }

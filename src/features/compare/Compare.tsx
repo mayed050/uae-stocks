@@ -8,6 +8,7 @@ import Snowflake from '@/components/Snowflake'
 import Avatar from '@/components/Avatar'
 import { cell as v } from '@/components/ui/cell'
 import PageHeader from '@/components/ui/PageHeader'
+import './compare.css'
 
 const MAX = 6 // تم الترقية للمقارنة بين حتى 6 أسهم
 
@@ -39,7 +40,7 @@ const METRICS: Metric[] = [
   { k: 'الجمعية العمومية', get: (s) => v(s.div.agm) },
   { k: 'شريحة التوزيع القادمة', get: (s) => v(s.div.nextExd) },
   { k: 'تاريخ دفع الشريحة القادمة', get: (s) => v(s.div.nextPay) },
-  { k: 'ملاحظات وتنبيهات التوزيع', get: (s) => <span style={{ whiteSpace: 'normal', minWidth: '160px', display: 'inline-block', fontSize: '12px', color: 'var(--muted)' }}>{v(s.div.note)}</span> },
+  { k: 'ملاحظات وتنبيهات التوزيع', get: (s) => <span className="cmp-note">{v(s.div.note)}</span> },
 ]
 
 export default function Compare() {
@@ -114,13 +115,13 @@ export default function Compare() {
       ) : (
         <>
           {(leaderboard.ranked[0]?.count ?? 0) > 0 && (
-            <div className="panel" style={{ display: 'flex', alignItems: 'center', gap: '12px', flexWrap: 'wrap', padding: '14px 18px', marginBottom: '18px' }}>
+            <div className="panel cmp-leader">
               <Trophy size={22} className="ico" color="var(--warn)" aria-hidden />
               <div>
-                <div style={{ fontWeight: 800, fontSize: '14px', color: 'var(--txt)' }}>
-                  الأكثر تصدّراً: <span style={{ color: 'var(--good)' }}>{leaderboard.ranked[0]?.sym}</span> — تصدّر {leaderboard.ranked[0]?.count} من {leaderboard.scored} فئة مقارَنة
+                <div className="cmp-leader-h">
+                  الأكثر تصدّراً: <span className="cmp-good">{leaderboard.ranked[0]?.sym}</span> — تصدّر {leaderboard.ranked[0]?.count} من {leaderboard.scored} فئة مقارَنة
                 </div>
-                <div style={{ fontSize: '11.5px', color: 'var(--muted)', marginTop: '3px' }}>
+                <div className="cmp-leader-sub">
                   {leaderboard.ranked.map((r) => `${r.sym}: ${r.count}`).join('  ·  ')}
                 </div>
               </div>
@@ -128,14 +129,14 @@ export default function Compare() {
           )}
           <div className="compare-wrap">
           {/* مخطط رادار التوزيعات Snowflake والرمز اللوني */}
-          <div className="panel" style={{ display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
-            <h3 className="panel-h" style={{ width: '100%', textAlign: 'right' }}>الملف الوصفي والتقييم المقارن (Snowflake Radar)</h3>
-            <div style={{ width: '100%', maxWidth: '500px' }}>
+          <div className="panel cmp-radar">
+            <h3 className="panel-h cmp-radar-h">الملف الوصفي والتقييم المقارن (Snowflake Radar)</h3>
+            <div className="cmp-radar-chart">
               <Snowflake items={picked.map((s) => ({ stock: s, color: symColor(s.sym) }))} height={340} />
             </div>
-            <div className="legend" style={{ marginTop: 14 }}>
+            <div className="legend cmp-legend">
               {picked.map((s) => (
-                <span key={s.sym} className="legend-item" style={{ fontSize: '13.5px', fontWeight: 600 }}>
+                <span key={s.sym} className="legend-item cmp-legend-item">
                   <i style={{ background: symColor(s.sym) }} />
                   {s.sym}
                 </span>
@@ -148,10 +149,10 @@ export default function Compare() {
             <table>
               <thead>
                 <tr>
-                  <th style={{ background: 'var(--chip)', color: 'var(--txt)', fontWeight: 800 }}>المؤشر المالي</th>
+                  <th className="cmp-th-k">المؤشر المالي</th>
                   {picked.map((s) => (
-                    <th key={s.sym} style={{ textAlign: 'center', background: 'var(--chip)' }}>
-                      <span className="cellname" style={{ justifyContent: 'center' }}>
+                    <th key={s.sym} className="cmp-th">
+                      <span className="cellname cmp-th-name">
                         <Avatar sym={s.sym} size={28} />
                         <span>
                           <span className="cn-name">{s.name.split('—')[0]}</span>
@@ -180,7 +181,7 @@ export default function Compare() {
 
                   return (
                     <tr key={m.k}>
-                      <td className="metric-k" style={{ fontWeight: 600, color: 'var(--muted)', width: '220px' }}>{m.k}</td>
+                      <td className="metric-k cmp-td-k">{m.k}</td>
                       {picked.map((s) => {
                         const cellVal = m.get(s)
                         const sNumVal = m.val ? m.val(s) : null
@@ -189,26 +190,10 @@ export default function Compare() {
                         return (
                           <td
                             key={s.sym}
-                            style={{
-                              textAlign: 'center',
-                              ...(isBest
-                                ? {
-                                    color: 'var(--good)',
-                                    fontWeight: '800',
-                                    background: 'color-mix(in srgb, var(--good) 8%, transparent)',
-                                  }
-                                : {}),
-                            }}
+                            className={'cmp-td' + (isBest ? ' best' : '')}
                           >
                             {isBest && (
-                              <span 
-                                style={{ 
-                                  marginInlineEnd: '4px', 
-                                  color: 'var(--warn)', 
-                                  fontSize: '13px' 
-                                }}
-                                title="الأفضل في هذه الفئة"
-                              >
+                              <span className="cmp-star" title="الأفضل في هذه الفئة">
                                 <Star size={13} className="ico" fill="currentColor" aria-hidden />
                               </span>
                             )}

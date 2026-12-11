@@ -292,3 +292,15 @@
   }
   .print-btn { display: none !important; }
 }
+
+/* ===== أصناف مستخرَجة من الأنماط المضمّنة في PortfolioIntel.tsx ===== */
+.pi-rating { font-size: 11px; background: color-mix(in srgb, var(--warn) 10%, transparent); padding: 2px 8px; border-radius: 6px; margin-inline-start: auto; border: 1px solid color-mix(in srgb, var(--warn) 25%, transparent); }
+.pi-text { margin: 0; font-size: 13.5px; color: var(--txt); line-height: 1.55; font-weight: 600; }
+.pi-foot { display: flex; justify-content: space-between; font-size: 10.5px; color: var(--muted2); margin-top: 16px; border-top: 1px dashed var(--line); padding-top: 8px; }
+.panel-h.pi-road-h { margin: 0 0 14px 0; border-bottom: 1px solid var(--line); padding-bottom: 8px; font-size: 14.5px; color: var(--good); }
+.pi-road-list { display: flex; flex-direction: column; gap: 8px; }
+.pi-road-row { display: flex; align-items: center; gap: 10px; width: 100%; }
+.pi-road-name { font-weight: 800; font-size: 12.5px; color: var(--txt); }
+.pi-road-tag { font-size: 10px; padding: 1px 7px; border-radius: 5px; background: var(--line); color: var(--muted2); font-weight: 800; margin-inline-start: auto; }
+.roadmap-item.unlocked .pi-road-name { color: var(--good); }
+.roadmap-item.unlocked .pi-road-tag { background: color-mix(in srgb, var(--good) 10%, transparent); color: var(--good); }
