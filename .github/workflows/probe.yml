@@ -1,7 +1,7 @@
 name: Probe data sources (temporary)
 on:
   push:
-    branches: [probe/data-sources]
+    branches: [probe/data-sources, probe/official-dividends]
 permissions:
   contents: read
 jobs:
