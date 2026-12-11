@@ -218,7 +218,7 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
               <Row k="التكرار" val={v(item.div.freq)} />
               <Row
                 k="آخر يوم شراء"
-                val={ledDerived ? <>{ledDerived}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد (T+0 قبل T+1). لا يراعي العطل الرسمية — تحقّق من إفصاح السوق">تقديري</span></> : v(item.div.lastEnt)}
+                val={ledDerived ? <>{ledDerived}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد (T+0 قبل T+1). يتخطى العطل الرسمية المعروفة (الهجرية منها متوقعة) — تحقّق من إفصاح السوق">تقديري</span></> : v(item.div.lastEnt)}
               />
               <Row k="تاريخ الاستبعاد" val={dv('exd', item.div.exd)} />
               <Row k="إغلاق السجل" val={v(item.div.rec)} />

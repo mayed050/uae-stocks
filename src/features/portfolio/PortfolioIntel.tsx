@@ -32,7 +32,7 @@ export default function PortfolioIntel({
         <div className="ai-advisor-header">
           <span className="ai-pulse-dot" />
           <span>{advisorOutput.title}</span>
-          <span style={{ fontSize: '11px', background: 'rgba(255,176,32,0.1)', padding: '2px 8px', borderRadius: '6px', marginInlineStart: 'auto', border: '1px solid rgba(255,176,32,0.25)' }}>
+          <span style={{ fontSize: '11px', background: 'color-mix(in srgb, var(--warn) 10%, transparent)', padding: '2px 8px', borderRadius: '6px', marginInlineStart: 'auto', border: '1px solid color-mix(in srgb, var(--warn) 25%, transparent)' }}>
             {advisorOutput.rating}
           </span>
         </div>
@@ -71,7 +71,7 @@ export default function PortfolioIntel({
                   fontSize: '10px',
                   padding: '1px 7px',
                   borderRadius: '5px',
-                  background: m.unlocked ? 'rgba(33, 201, 139, 0.1)' : 'var(--line)',
+                  background: m.unlocked ? 'color-mix(in srgb, var(--good) 10%, transparent)' : 'var(--line)',
                   color: m.unlocked ? 'var(--good)' : 'var(--muted2)',
                   fontWeight: 800,
                   marginInlineStart: 'auto'

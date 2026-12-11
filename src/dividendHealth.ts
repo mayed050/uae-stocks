@@ -9,6 +9,7 @@
 import type { FinRecord, Stock } from './data'
 import { parseISO } from './lib'
 import { parseYield, getAnnualPs } from './format'
+import { isMarketHoliday } from './data/holidays'
 
 export type FactorKey = 'payout' | 'fcf' | 'leverage' | 'growth' | 'record'
 export type Verdict = 'good' | 'ok' | 'weak' | 'bad'
@@ -258,15 +259,15 @@ export function dividendHealth(stock: Stock, fin: FinRecord | null): DividendHea
 
 // ── نافذة الاستحقاق ──────────────────────────────────────────────────────────
 
-/** يوم التداول السابق (سوقا دبي وأبوظبي يغلقان السبت والأحد). لا يراعي العطل الرسمية. */
-export function prevTradingDay(d: Date): Date {
-  const p = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1)
-  while (p.getDay() === 0 || p.getDay() === 6) p.setDate(p.getDate() - 1)
-  return p
-}
-
 const iso = (d: Date) =>
   `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+
+/** يوم التداول السابق: يتخطى السبت والأحد والعطل الرسمية المعروفة (data/holidays.ts). */
+export function prevTradingDay(d: Date): Date {
+  const p = new Date(d.getFullYear(), d.getMonth(), d.getDate() - 1)
+  while (p.getDay() === 0 || p.getDay() === 6 || isMarketHoliday(iso(p))) p.setDate(p.getDate() - 1)
+  return p
+}
 
 export interface Entitlement {
   /** آخر يوم شراء للاستحقاق (YYYY-MM-DD). */
@@ -287,11 +288,12 @@ export function nextEntitlement(stock: Stock, today: Date = new Date()): Entitle
   const cands: { d: Date; derived: boolean }[] = []
   const led = parseISO(stock.div.lastEnt)
   if (led) cands.push({ d: led, derived: false })
-  for (const ex of [stock.div.exd, stock.div.nextExd]) {
+  // «آخر يوم شراء» المعلن يخصّ الاستبعاد الأساسي نفسه، فلا يُشتق منه ثانيةً (قد يختلف المشتق عنه إن
+  // وقعت عطلة بينهما)؛ الشريحة القادمة لا تاريخ استحقاق معلنًا لها، فتُشتق دائمًا.
+  const exDates = led ? [stock.div.nextExd] : [stock.div.exd, stock.div.nextExd]
+  for (const ex of exDates) {
     const e = parseISO(ex ?? null)
-    if (!e) continue
-    const d = prevTradingDay(e)
-    if (!led || iso(d) !== iso(led)) cands.push({ d, derived: true })
+    if (e) cands.push({ d: prevTradingDay(e), derived: true })
   }
   const next = cands.filter((c) => c.d >= start).sort((a, b) => a.d.getTime() - b.d.getTime())[0]
   if (!next) return null

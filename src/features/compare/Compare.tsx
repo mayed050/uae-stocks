@@ -195,7 +195,7 @@ export default function Compare() {
                                 ? {
                                     color: 'var(--good)',
                                     fontWeight: '800',
-                                    background: 'rgba(33, 201, 139, 0.08)',
+                                    background: 'color-mix(in srgb, var(--good) 8%, transparent)',
                                   }
                                 : {}),
                             }}

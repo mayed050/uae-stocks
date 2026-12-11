@@ -194,14 +194,14 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px', marginTop: '10px' }}>
-          <div style={{ background: 'rgba(33, 201, 139, 0.05)', border: '1px dashed var(--good)', padding: '16px', borderRadius: '14px' }}>
+          <div style={{ background: 'color-mix(in srgb, var(--good) 5%, transparent)', border: '1px dashed var(--good)', padding: '16px', borderRadius: '14px' }}>
             <div style={{ fontSize: '13px', color: 'var(--muted)', fontWeight: 600 }}>إجمالي رأس المال المطلوب تقريباً</div>
             <div style={{ fontSize: '26px', fontWeight: 800, color: 'var(--good)', marginTop: '4px' }}>
               {Math.round(calc.totalCapital).toLocaleString('en-US')} د.إ
             </div>
             <div style={{ fontSize: '11px', color: 'var(--muted2)', marginTop: '2px' }}>بناءً على عائد مرجح بنسبة {customAvgYield}% سنوياً</div>
           </div>
-          <div style={{ background: 'rgba(58, 160, 255, 0.05)', border: '1px dashed var(--brand)', padding: '16px', borderRadius: '14px' }}>
+          <div style={{ background: 'color-mix(in srgb, var(--brand) 5%, transparent)', border: '1px dashed var(--brand)', padding: '16px', borderRadius: '14px' }}>
             <div style={{ fontSize: '13px', color: 'var(--muted)', fontWeight: 600 }}>الهدف المالي السنوي الإجمالي</div>
             <div style={{ fontSize: '26px', fontWeight: 800, color: 'var(--brand)', marginTop: '4px' }}>
               {calc.annualTarget.toLocaleString('en-US')} د.إ
@@ -295,7 +295,7 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
                 </td>
                 <td>{cell(s.div.ps)}</td>
                 <td>{cell(s.div.yld)}</td>
-                <td>{s.div.lastEnt ?? (derivedLastEnt(s) ? <>{derivedLastEnt(s)}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد — تحقّق من إفصاح السوق">تقديري</span></> : cell(null))}</td>
+                <td>{s.div.lastEnt ?? (derivedLastEnt(s) ? <>{derivedLastEnt(s)}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد، ويتخطى العطل الرسمية المعروفة — تحقّق من إفصاح السوق">تقديري</span></> : cell(null))}</td>
                 <td>{cell(s.div.exd)}</td>
                 <td>{cell(s.div.rec)}</td>
                 <td>{cell(s.div.pay)}</td>

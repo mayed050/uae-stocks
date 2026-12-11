@@ -108,6 +108,13 @@ describe('نافذة الاستحقاق', () => {
     expect(prevTradingDay(new Date(2026, 11, 16)).getDate()).toBe(15)
   })
 
+  it('يتخطى العطل الرسمية: عيد الاتحاد ثابت، وعيد الفطر 2027 متوقع', () => {
+    // الجمعة 4 ديسمبر 2026 ← قبلها الخميس 3 والأربعاء 2 عطلة ← الثلاثاء 1 ديسمبر
+    expect(prevTradingDay(new Date(2026, 11, 4)).toDateString()).toBe(new Date(2026, 11, 1).toDateString())
+    // الجمعة 12 مارس 2027 ← 9–11 مارس عيد الفطر المتوقع ← الإثنين 8 مارس
+    expect(prevTradingDay(new Date(2027, 2, 12)).toDateString()).toBe(new Date(2027, 2, 8).toDateString())
+  })
+
   it('يشتق آخر يوم شراء من الاستبعاد ويضعه في أضيق نافذة', () => {
     const today = new Date(2026, 11, 1)
     const e = nextEntitlement(makeStock({}, { exd: '2026-12-14' }), today)
@@ -116,8 +123,11 @@ describe('نافذة الاستحقاق', () => {
 
   it('يفضّل التاريخ المعلن ولا يكرره مشتقًا', () => {
     const today = new Date(2026, 11, 1)
-    const e = nextEntitlement(makeStock({}, { lastEnt: '2026-12-03', exd: '2026-12-04' }), today)
-    expect(e).toEqual({ date: '2026-12-03', derived: false, days: 2, window: 7 })
+    const e = nextEntitlement(makeStock({}, { lastEnt: '2026-12-09', exd: '2026-12-10' }), today)
+    expect(e).toEqual({ date: '2026-12-09', derived: false, days: 8, window: 14 })
+    // تاريخ معلن قبل عطلة: لا يُضاف بجانبه تاريخ مشتق مختلف من الاستبعاد نفسه
+    const h = nextEntitlement(makeStock({}, { lastEnt: '2026-12-01', exd: '2026-12-04' }), new Date(2026, 10, 30))
+    expect(h).toMatchObject({ date: '2026-12-01', derived: false })
   })
 
   it('لا شيء إن كانت المواعيد منقضية، و«آخر يوم شراء» المشتق للعرض', () => {

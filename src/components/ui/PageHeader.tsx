@@ -39,8 +39,8 @@ export default function PageHeader({ title, children }: { title: ReactNode; chil
                 fontSize: 11.5,
                 fontWeight: 800,
                 color: 'var(--warn)',
-                background: 'rgba(255,176,32,0.12)',
-                border: '1px solid rgba(255,176,32,0.4)',
+                background: 'color-mix(in srgb, var(--warn) 12%, transparent)',
+                border: '1px solid color-mix(in srgb, var(--warn) 40%, transparent)',
                 borderRadius: 999,
                 padding: '2px 9px',
               }}
