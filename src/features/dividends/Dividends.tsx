@@ -1,11 +1,12 @@
 import { Calculator, Download, CalendarPlus } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import type { Stock } from '@/data'
-import { useStocks } from '@/store'
+import { useAllFinancials, useStocks } from '@/store'
 import { exportCsv, exportIcs } from '@/export'
 import CalendarSubscribe from '@/components/CalendarSubscribe'
 import { dividendEvents, buildIcs } from '@/calendar'
 import { parseISO } from '@/lib'
+import { derivedLastEnt, dividendHealth } from '@/dividendHealth'
 import { MONTHS_AR, parseYield, getAnnualPs } from '@/format'
 import Avatar from '@/components/Avatar'
 import { cell } from '@/components/ui/cell'
@@ -16,9 +17,10 @@ interface Ev { s: Stock; kind: 'ex' | 'pay'; date: Date; raw: string }
 
 export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
   const { stocks: DATA } = useStocks()
+  const { map: finMap, pending: finPending } = useAllFinancials()
   // كل مواعيد التوزيع القادمة (لتصديرها دفعة واحدة إلى التقويم)
   const upcomingEvents = useMemo(() => DATA.flatMap((s) => dividendEvents(s)), [DATA])
-  const [year] = useState(2026)
+  const [year] = useState(() => new Date().getFullYear())
   
   // حاسبة الحرية المالية
   const [targetMonthly, setTargetMonthly] = useState<number>(5000)
@@ -57,9 +59,14 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
     const totalCapital = customAvgYield > 0 ? annualTarget / (customAvgYield / 100) : 0
     
     // تصفية وترتيب الأسهم حسب العوائد الأعلى
+    // العائد المرتفع وحده لا يكفي: تُستبعد الأسهم التي لا تسند الأرباحُ والنقدُ الحر توزيعَها
+    // (تصنيف «مخاطر أعلى» أو «بيانات غير كافية» في صفحة الاستدامة) متى توفرت البيانات المالية.
     const candidates = DATA.filter(s => {
       const y = parseYield(s.div.yld)
-      return y !== null && s.price !== null
+      if (y === null || s.price === null) return false
+      if (finPending) return true
+      const cls = dividendHealth(s, finMap[s.sym] ?? null).cls
+      return cls === 'stable' || cls === 'growth'
     }).map(s => ({
       s,
       yld: parseYield(s.div.yld)!
@@ -100,7 +107,7 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
       annualTarget,
       selected
     }
-  }, [DATA, targetMonthly, customAvgYield])
+  }, [DATA, targetMonthly, customAvgYield, finMap, finPending])
 
   return (
     <div className="view">
@@ -205,6 +212,9 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
 
         <div style={{ marginTop: '12px' }}>
           <h4 style={{ margin: '0 0 10px 0', fontSize: '13.5px', color: 'var(--txt)' }}>سلة الاستثمار المقترحة للتنويع الفعال (توزيع تلقائي للميزانية):</h4>
+          <p className="cal-sub-hint" style={{ margin: '0 0 10px' }}>
+            تُختار من الأسهم المصنّفة «دخل نقدي مستقر» أو «نمو مع توزيعات مقبولة» في صفحة استدامة التوزيعات — مثال حسابي للتخطيط، لا توصية.
+          </p>
           <div className="tablewrap" tabIndex={0} role="region" aria-label="سلة الاستثمار المقترحة (قابلة للتمرير)">
             <table style={{ minWidth: '100%', fontSize: '12px' }}>
               <thead>
@@ -285,7 +295,7 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
                 </td>
                 <td>{cell(s.div.ps)}</td>
                 <td>{cell(s.div.yld)}</td>
-                <td>{cell(s.div.lastEnt)}</td>
+                <td>{s.div.lastEnt ?? (derivedLastEnt(s) ? <>{derivedLastEnt(s)}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد — تحقّق من إفصاح السوق">تقديري</span></> : cell(null))}</td>
                 <td>{cell(s.div.exd)}</td>
                 <td>{cell(s.div.rec)}</td>
                 <td>{cell(s.div.pay)}</td>

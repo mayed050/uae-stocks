@@ -6,13 +6,16 @@ import { upcoming, isAlert, isStale, sessionDate } from '../lib'
 import { parseGrowth, symColor } from '../format'
 import Avatar from './Avatar'
 import Snowflake from './Snowflake'
-import { usePortfolio, useHistory, useUiStore, useStocks } from '../store'
+import { usePortfolio, useHistory, useUiStore, useStocks, useFinancials } from '../store'
 import { periodSeries } from '@/market'
 import type { Timeframe } from '@/market'
 import PriceChart from './PriceChart'
 import CalendarSubscribe from './CalendarSubscribe'
 import { NA } from '@/constants/ui'
 import { cell as v } from '@/components/ui/cell'
+import { dividendHealth, derivedLastEnt, FACTOR_LABEL } from '@/dividendHealth'
+import { Link } from '@tanstack/react-router'
+import { HealthBadge, ScoreMeter, FactorValue } from '@/features/sustainability/parts'
 
 function Row({ k, val }: { k: string; val: React.ReactNode }) {
   return (
@@ -51,6 +54,9 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
       {auto?.fields.includes(key) && <AutoMark asof={auto.asof} />}
     </>
   )
+  const { fin, pending: finPending } = useFinancials(item.sym)
+  const health = useMemo(() => dividendHealth(item, fin), [item, fin])
+  const ledDerived = derivedLastEnt(item)
   const { history: histMap, pending: histPending } = useHistory()
   const [tfSel, setTfSel] = useState<Extract<Timeframe, '1M' | '3M' | '6M' | '1Y'>>('1Y')
   const [showTv, setShowTv] = useState(false)
@@ -210,7 +216,10 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
               <Row k="لكل سهم" val={dv('ps', item.div.ps)} />
               <Row k="العائد النقدي" val={dv('yld', item.div.yld)} />
               <Row k="التكرار" val={v(item.div.freq)} />
-              <Row k="آخر يوم شراء" val={v(item.div.lastEnt)} />
+              <Row
+                k="آخر يوم شراء"
+                val={ledDerived ? <>{ledDerived}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد (T+0 قبل T+1). لا يراعي العطل الرسمية — تحقّق من إفصاح السوق">تقديري</span></> : v(item.div.lastEnt)}
+              />
               <Row k="تاريخ الاستبعاد" val={dv('exd', item.div.exd)} />
               <Row k="إغلاق السجل" val={v(item.div.rec)} />
               <Row k="تاريخ الدفع" val={dv('pay', item.div.pay)} />
@@ -227,6 +236,30 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
             )}
             <CalendarSubscribe sym={item.sym} />
           </section>
+          {health.cls !== 'none' && (
+            <section className="modal-card wide" aria-labelledby="sd-sus-h">
+              <div className="sus-card-head">
+                <h3 id="sd-sus-h" style={{ margin: 0 }}>استدامة التوزيع</h3>
+                {finPending ? <span className="na">جارٍ التحميل…</span> : <><HealthBadge h={health} /><ScoreMeter h={health} /></>}
+              </div>
+              {!finPending && (
+                <>
+                  <div className="modal-divgrid">
+                    {(['payout', 'fcf', 'leverage', 'growth', 'record'] as const).map((k) => (
+                      <Row key={k} k={FACTOR_LABEL[k]} val={<FactorValue h={health} k={k} />} />
+                    ))}
+                  </div>
+                  {health.flags.length > 0 && (
+                    <ul className="sus-card-flags">{health.flags.map((f) => <li key={f}>{f}</li>)}</ul>
+                  )}
+                  <p className="modal-note">
+                    خمسة محاور من البيانات المالية (TradingView). وصف لقدرة الشركة على تمويل توزيعها — ليس توصية.{' '}
+                    <Link to="/sustainability" onClick={onClose}>المنهجية وكل الأسهم</Link>
+                  </p>
+                </>
+              )}
+            </section>
+          )}
           <section className="modal-card wide chart">
             <div className="modal-chart-head">
               <h3 className="modal-chart-h"><ChartCandlestick size={16} className="ico" aria-hidden /> سعر الإغلاق</h3>

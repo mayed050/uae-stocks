@@ -435,6 +435,7 @@ th.sortable:hover{color:var(--txt)}
     color: var(--muted);
     cursor: pointer;
     flex: 1;
+    min-width: 0; /* سبعة عناصر على شاشة 360px: لا يدفع أطولها الشريط خارج الشاشة */
     height: 100%;
     gap: 4px;
     font-family: inherit;
@@ -448,6 +449,9 @@ th.sortable:hover{color:var(--txt)}
     font-size: 9.5px;
     font-weight: 850;
     white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .bottom-navitem.active {
     color: var(--brand);

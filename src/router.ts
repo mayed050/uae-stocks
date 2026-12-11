@@ -44,6 +44,12 @@ const financialsRoute = createRoute({
   component: lazyRouteComponent(() => import('./routes/financials')),
 })
 
+const sustainabilityRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/sustainability',
+  component: lazyRouteComponent(() => import('./routes/sustainability')),
+})
+
 const compareRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/compare',
@@ -66,6 +72,7 @@ const routeTree = rootRoute.addChildren([
   overviewRoute,
   screenerRoute,
   dividendsRoute,
+  sustainabilityRoute,
   financialsRoute,
   compareRoute,
   portfolioRoute,

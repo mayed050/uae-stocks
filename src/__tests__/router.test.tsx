@@ -72,6 +72,14 @@ describe('التوجيه', () => {
     expect(footerLink).not.toBeNull()
   })
 
+  it('صفحة استدامة التوزيعات لها مسار ورابط في التنقّل، وتبقى قابلة للاستخدام إن تعذّر جلب البيانات المالية', async () => {
+    renderAt('/sustainability')
+    expect(await screen.findByRole('heading', { level: 1, name: 'استدامة التوزيعات' }, { timeout: 10_000 })).toBeInTheDocument()
+    expect(document.title).toContain('استدامة التوزيعات')
+    const links = screen.getAllByRole('link', { name: /استدامة التوزيعات|الاستدامة/ })
+    expect(links.some((l) => l.classList.contains('active'))).toBe(true)
+  })
+
   it('رابط التنقّل للصفحة الحالية يحمل حالة النشاط', async () => {
     renderAt('/dividends')
     const links = await screen.findAllByRole('link', { name: /التوزيعات/ })
