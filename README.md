@@ -56,6 +56,7 @@ npm run dev        # خادم تطوير على http://localhost:5173
 | `npm run check:bundle` | حارس الصفحة الأولى بعد البناء: يفشل إن عادت مكتبات الرسم إلى التحميل الأولي |
 | `npm run preview` | معاينة حزمة الإنتاج محلياً |
 | `npm run lint` | تشغيل ESLint |
+| `npm run brief -- --symbols DEWA,EMAAR` | الملخص الصباحي للتوزيعات (`src/brief.ts`): مواعيد «آخر يوم شراء» لرموز المحفظة ولبقية السوق خلال 7 أيام مع درجة الاستدامة — بمنطق الموقع نفسه. `--out brief` يكتب brief.html/.txt/.subject |
 | `npm run update-data` | تحديث ملف البيانات عبر `scripts/update-data.mjs` |
 
 ## إمكانية الوصول
