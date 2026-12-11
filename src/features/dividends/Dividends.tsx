@@ -12,6 +12,7 @@ import Avatar from '@/components/Avatar'
 import { cell } from '@/components/ui/cell'
 import StatCard from '@/components/ui/StatCard'
 import PageHeader from '@/components/ui/PageHeader'
+import './dividends.css'
 
 interface Ev { s: Stock; kind: 'ex' | 'pay'; date: Date; raw: string }
 
@@ -116,7 +117,7 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
       </PageHeader>
 
       {/* شريط ملخّص التقويم */}
-      <div className="stats" style={{ marginBottom: '16px' }}>
+      <div className="stats dv-stats">
         <StatCard color="var(--brand)" value={summary.total} label={`إجمالي تواريخ ${year}`} sub={`استبعاد ${summary.exTotal} · دفع ${summary.payTotal}`} />
         <StatCard color="var(--warn)" value={summary.within7} label="قادمة خلال 7 أيام" sub="استبعاد أو دفع" />
         <StatCard color="var(--good)" value={summary.thisMonth} label="تواريخ الشهر الحالي" sub={summary.currentMonth >= 0 ? MONTHS_AR[summary.currentMonth] : 'خارج السنة'} />
@@ -157,15 +158,15 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
       </div>
 
       {/* حاسبة الحرية المالية التفاعلية */}
-      <h2 className="sec"><span className="dot" style={{ background: 'var(--brand)' }} /> <Calculator size={16} className="ico" aria-hidden /> حاسبة الحرية المالية من التوزيعات النقدية (العوائد)</h2>
-      <div className="panel" style={{ display: 'flex', flexDirection: 'column', gap: '20px', padding: '22px', border: '1px solid var(--line)', background: 'var(--panel)', marginBottom: '30px', borderRadius: '18px' }}>
-        <p style={{ fontSize: '13.5px', color: 'var(--muted)', margin: 0, marginTop: '-4px' }}>
+      <h2 className="sec"><span className="dot" /> <Calculator size={16} className="ico" aria-hidden /> حاسبة الحرية المالية من التوزيعات النقدية (العوائد)</h2>
+      <div className="panel dv-calc">
+        <p className="dv-calc-intro">
           أدخل هدفك الشهري ومتوسط العائد المتوقع، وسيقوم النظام بتحديد رأس المال المطلوب واقتراح محفظة ذكية متنوعة ومباشرة لتبدأ بها فوراً!
         </p>
 
-        <div style={{ display: 'flex', flexWrap: 'wrap', gap: '20px' }}>
-          <div style={{ flex: '1 1 200px' }}>
-            <label style={{ display: 'block', fontSize: '12.5px', fontWeight: '800', marginBottom: '8px', color: 'var(--muted)' }}>الدخل الشهري المستهدف (د.إ):</label>
+        <div className="dv-fields">
+          <div className="dv-field">
+            <label className="dv-label">الدخل الشهري المستهدف (د.إ):</label>
             <input 
               type="number" 
               aria-label="الدخل الشهري المستهدف بالدرهم"
@@ -174,11 +175,11 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
                 const val = e.target.value === '' ? 0 : parseInt(e.target.value)
                 setTargetMonthly(isNaN(val) ? 0 : val)
               }}
-              style={{ width: '100%', padding: '10px 14px', background: 'var(--chip)', color: 'var(--txt)', border: '1px solid var(--line)', borderRadius: '10px', fontSize: '16px', fontWeight: 700, outline: 'none' }}
+              className="dv-input"
             />
           </div>
-          <div style={{ flex: '1 1 200px' }}>
-            <label style={{ display: 'block', fontSize: '12.5px', fontWeight: '800', marginBottom: '8px', color: 'var(--muted)' }}>متوسط العائد المستهدف للفائدة (%):</label>
+          <div className="dv-field">
+            <label className="dv-label">متوسط العائد المستهدف للفائدة (%):</label>
             <input 
               type="number" 
               aria-label="متوسط العائد المستهدف بالنسبة المئوية"
@@ -188,35 +189,35 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
                 const val = e.target.value === '' ? 0 : parseFloat(e.target.value)
                 setCustomAvgYield(isNaN(val) ? 0 : val)
               }}
-              style={{ width: '100%', padding: '10px 14px', background: 'var(--chip)', color: 'var(--txt)', border: '1px solid var(--line)', borderRadius: '10px', fontSize: '16px', fontWeight: 700, outline: 'none' }}
+              className="dv-input"
             />
           </div>
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px', marginTop: '10px' }}>
-          <div style={{ background: 'color-mix(in srgb, var(--good) 5%, transparent)', border: '1px dashed var(--good)', padding: '16px', borderRadius: '14px' }}>
-            <div style={{ fontSize: '13px', color: 'var(--muted)', fontWeight: 600 }}>إجمالي رأس المال المطلوب تقريباً</div>
-            <div style={{ fontSize: '26px', fontWeight: 800, color: 'var(--good)', marginTop: '4px' }}>
+        <div className="dv-results">
+          <div className="dv-result dv-result-good">
+            <div className="dv-result-l">إجمالي رأس المال المطلوب تقريباً</div>
+            <div className="dv-result-n">
               {Math.round(calc.totalCapital).toLocaleString('en-US')} د.إ
             </div>
-            <div style={{ fontSize: '11px', color: 'var(--muted2)', marginTop: '2px' }}>بناءً على عائد مرجح بنسبة {customAvgYield}% سنوياً</div>
+            <div className="dv-result-sub">بناءً على عائد مرجح بنسبة {customAvgYield}% سنوياً</div>
           </div>
-          <div style={{ background: 'color-mix(in srgb, var(--brand) 5%, transparent)', border: '1px dashed var(--brand)', padding: '16px', borderRadius: '14px' }}>
-            <div style={{ fontSize: '13px', color: 'var(--muted)', fontWeight: 600 }}>الهدف المالي السنوي الإجمالي</div>
-            <div style={{ fontSize: '26px', fontWeight: 800, color: 'var(--brand)', marginTop: '4px' }}>
+          <div className="dv-result dv-result-brand">
+            <div className="dv-result-l">الهدف المالي السنوي الإجمالي</div>
+            <div className="dv-result-n">
               {calc.annualTarget.toLocaleString('en-US')} د.إ
             </div>
-            <div style={{ fontSize: '11px', color: 'var(--muted2)', marginTop: '2px' }}>يعادل تماماً {targetMonthly.toLocaleString('en-US')} د.إ شهرياً</div>
+            <div className="dv-result-sub">يعادل تماماً {targetMonthly.toLocaleString('en-US')} د.إ شهرياً</div>
           </div>
         </div>
 
-        <div style={{ marginTop: '12px' }}>
-          <h4 style={{ margin: '0 0 10px 0', fontSize: '13.5px', color: 'var(--txt)' }}>سلة الاستثمار المقترحة للتنويع الفعال (توزيع تلقائي للميزانية):</h4>
-          <p className="cal-sub-hint" style={{ margin: '0 0 10px' }}>
+        <div className="dv-basket">
+          <h4 className="dv-basket-h">سلة الاستثمار المقترحة للتنويع الفعال (توزيع تلقائي للميزانية):</h4>
+          <p className="cal-sub-hint dv-basket-hint">
             تُختار من الأسهم المصنّفة «دخل نقدي مستقر» أو «نمو مع توزيعات مقبولة» في صفحة استدامة التوزيعات — مثال حسابي للتخطيط، لا توصية.
           </p>
           <div className="tablewrap" tabIndex={0} role="region" aria-label="سلة الاستثمار المقترحة (قابلة للتمرير)">
-            <table style={{ minWidth: '100%', fontSize: '12px' }}>
+            <table className="dv-basket-table">
               <thead>
                 <tr>
                   <th>اسم السهم</th>
@@ -229,21 +230,21 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
               </thead>
               <tbody>
                 {calc.selected.map((x) => (
-                  <tr key={x.stock.sym} onClick={() => onOpen(x.stock)} className="rowlink" style={{ cursor: 'pointer' }}>
+                  <tr key={x.stock.sym} onClick={() => onOpen(x.stock)} className="rowlink">
                     <td>
                       <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(x.stock) }}>
                         <Avatar sym={x.stock.sym} size={24} />
                         <span>
-                          <span style={{ fontWeight: 700, fontSize: '12px' }}>{x.stock.name.split('—')[0]}</span>
-                          <span style={{ fontSize: '9px', color: 'var(--muted)', marginInlineStart: '4px' }}>({x.stock.sym})</span>
+                          <span className="dv-bk-name">{x.stock.name.split('—')[0]}</span>
+                          <span className="dv-bk-sym">({x.stock.sym})</span>
                         </span>
                       </button>
                     </td>
-                    <td style={{ fontWeight: 600 }}>{x.stock.price?.toFixed(2)} د.إ</td>
-                    <td style={{ color: 'var(--good)', fontWeight: 700 }}>{x.stock.div.yld}</td>
+                    <td className="dv-fw6">{x.stock.price?.toFixed(2)} د.إ</td>
+                    <td className="dv-good">{x.stock.div.yld}</td>
                     <td>{Math.round(x.allocation).toLocaleString('en-US')} د.إ</td>
-                    <td style={{ fontWeight: 700, color: 'var(--txt)' }}>{x.sharesNeeded.toLocaleString('en-US')} سهم</td>
-                    <td style={{ fontWeight: 700, color: 'var(--good)' }}>{Math.round(x.projectedAnnual).toLocaleString('en-US')} د.إ</td>
+                    <td className="dv-fw7">{x.sharesNeeded.toLocaleString('en-US')} سهم</td>
+                    <td className="dv-good">{Math.round(x.projectedAnnual).toLocaleString('en-US')} د.إ</td>
                   </tr>
                 ))}
               </tbody>
@@ -252,8 +253,8 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
         </div>
       </div>
 
-      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 10 }}>
-        <h2 className="sec" style={{ margin: 0 }}><span className="dot" /> جدول التوزيعات الكامل</h2>
+      <div className="dv-table-head">
+        <h2 className="sec"><span className="dot" /> جدول التوزيعات الكامل</h2>
         <button
           className="chip"
           onClick={() => exportCsv(

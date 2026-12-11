@@ -24,6 +24,10 @@ import ScreenerCards from './ScreenerCards'
 import { useMediaQuery } from '@/useMediaQuery'
 import type { DisplayMode, ScreenerSearch, SortKey } from '@/search'
 import { readPref, writePref } from '@/storage'
+import './screener.css'
+
+/** صنف لون الاتجاه اليومي: ارتفاع أو انخفاض أو ثبات. */
+const dirClass = (d: { isFlat: boolean; isUp: boolean }) => (d.isFlat ? 'flat' : d.isUp ? 'up' : 'down')
 
 const defaultDir = (k: SortKey): 1 | -1 => (k === 'name' ? 1 : -1)
 
@@ -153,7 +157,7 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
   return (
     <div className="view">
       <PageHeader title="مستكشف الأسهم">
-        عرض <b style={{ color: 'var(--brand)' }}>{rows.length}</b> من {DATA.length} سهمًا مطابقًا للفلتر — اضغط أي صف للتفاصيل الكاملة
+        عرض <b className="scr-count">{rows.length}</b> من {DATA.length} سهمًا مطابقًا للفلتر — اضغط أي صف للتفاصيل الكاملة
       </PageHeader>
 
       <div className="screener-layout">
@@ -186,46 +190,24 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
                 ))}
               </div>
               {sector !== 'all' && (
-                <button className="chip" style={{ background: 'var(--bad)', color: '#fff', border: 0 }} onClick={() => update({ sector: undefined })}>
+                <button className="chip scr-clear" onClick={() => update({ sector: undefined })}>
                   إلغاء فلتر القطاع: {sector} <X size={13} className="ico" aria-hidden />
                 </button>
               )}
             
               {/* زر التبديل الفاخر لطريقة العرض */}
-              <div className="o-toggle-container" style={{ marginInlineStart: 'auto', display: 'inline-flex', gap: '6px', background: 'var(--chip)', padding: '4px', borderRadius: '10px', border: '1px solid var(--line)' }}>
+              <div className="o-toggle-container scr-toggle" role="group" aria-label="طريقة العرض">
                 <button 
                   className={'o-toggle-btn' + (displayMode === 'list' ? ' active' : '')} 
                   onClick={() => changeDisplayMode('list')}
-                  style={{
-                    border: 0,
-                    background: displayMode === 'list' ? 'linear-gradient(120deg, var(--brand-fill), var(--brand2-fill))' : 'transparent',
-                    color: displayMode === 'list' ? '#fff' : 'var(--muted)',
-                    fontSize: '12px',
-                    padding: '6px 12px',
-                    borderRadius: '8px',
-                    cursor: 'pointer',
-                    fontWeight: 700,
-                    fontFamily: 'inherit',
-                    transition: 'all 0.15s ease'
-                  }}
+                  aria-pressed={displayMode === 'list'}
                 >
                   <Table2 size={14} className="ico" aria-hidden /> جدول موحد
                 </button>
                 <button 
                   className={'o-toggle-btn' + (displayMode === 'sectors' ? ' active' : '')} 
                   onClick={() => changeDisplayMode('sectors')}
-                  style={{
-                    border: 0,
-                    background: displayMode === 'sectors' ? 'linear-gradient(120deg, var(--brand-fill), var(--brand2-fill))' : 'transparent',
-                    color: displayMode === 'sectors' ? '#fff' : 'var(--muted)',
-                    fontSize: '12px',
-                    padding: '6px 12px',
-                    borderRadius: '8px',
-                    cursor: 'pointer',
-                    fontWeight: 700,
-                    fontFamily: 'inherit',
-                    transition: 'all 0.15s ease'
-                  }}
+                  aria-pressed={displayMode === 'sectors'}
                 >
                   <LayoutGrid size={14} className="ico" aria-hidden /> حسب القطاعات
                 </button>
@@ -238,22 +220,22 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
           ) : displayMode === 'list' ? (
             <ScreenerGrid rows={rows} sort={sort} desc={dir === -1} onOpen={onOpen} onSort={setSort} />
           ) : (
-            <div style={{ display: 'flex', flexDirection: 'column', gap: '22px' }}>
+            <div className="scr-groups">
               {sectorGroups.map(group => (
-                <div key={group.title} className="panel" style={{ border: '1px solid var(--line)', background: 'var(--panel)', padding: '16px', borderRadius: '18px' }}>
-                  <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '12px', borderBottom: '1px solid var(--line)', paddingBottom: '8px' }}>
-                    <h3 style={{ margin: 0, fontSize: '15px', fontWeight: 800, color: 'var(--brand)', display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <span style={{ width: 8, height: 8, borderRadius: 2, background: 'var(--brand2)', transform: 'rotate(45deg)' }} aria-hidden />
+                <div key={group.title} className="panel scr-group">
+                  <div className="scr-group-head">
+                    <h3 className="scr-group-h">
+                      <span className="scr-group-mark" aria-hidden />
                       {group.title}
-                      <span style={{ fontSize: '12px', color: 'var(--muted)', fontWeight: 500 }}>({companiesWord(group.stocks.length)})</span>
+                      <span className="scr-group-n">({companiesWord(group.stocks.length)})</span>
                     </h3>
                   </div>
                   <div className="tablewrap">
-                    <table className="screener" style={{ width: '100%', minWidth: '940px' }}>
+                    <table className="screener scr-group-table">
                       <thead>
                         <tr>
                           <th>اسم الشركة</th>
-                          <th style={{ width: '130px', textAlign: 'center' }}>المدى اليومي (أدنى/أعلى)</th>
+                          <th className="scr-range-th">المدى اليومي (أدنى/أعلى)</th>
                           <th>آخر سعر</th>
                           <th>التغير</th>
                           <th>التغير (%)</th>
@@ -263,7 +245,7 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
                           <th>سعر الفتح</th>
                           <th>الأعلى</th>
                           <th>الأدنى</th>
-                          <th style={{ textAlign: 'center' }}>المحفظة</th>
+                          <th className="al-c">المحفظة</th>
                         </tr>
                       </thead>
                       <tbody>
@@ -278,56 +260,40 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
                                   <Avatar sym={s.sym} size={28} />
                                   <span>
                                     <span className="cn-name">{s.name.split('—')[0]}</span>
-                                    <span className="cn-sym">{s.sym} <span className={'exch ex-' + s.ex} style={{ fontSize: '9px', padding: '1px 5px', borderRadius: '4px' }}>{s.ex}</span></span>
+                                    <span className="cn-sym">{s.sym} <span className={'exch scr-exch ex-' + s.ex}>{s.ex}</span></span>
                                   </span>
                                 </button>
                               </td>
-                              <td onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center', verticalAlign: 'middle' }}>
+                              <td onClick={(e) => e.stopPropagation()} className="scr-range-td">
                                 {range ? (
-                                <div style={{ display: 'inline-flex', alignItems: 'center', gap: '6px', direction: 'ltr', justifyContent: 'center' }}>
-                                  <span style={{ fontSize: '9px', color: 'var(--muted2)', fontWeight: 600 }}>{range.low.toFixed(2)}</span>
-                                  <div style={{ position: 'relative', width: '50px', height: '4px', background: 'var(--line)', borderRadius: '2px' }} title={`أعلى سعر اليوم: ${range.high.toFixed(2)} — أدنى سعر اليوم: ${range.low.toFixed(2)}`}>
-                                    <div style={{
-                                      position: 'absolute',
-                                      left: `${Math.min(100, Math.max(0, range.at))}%`,
-                                      top: '50%',
-                                      transform: 'translate(-50%, -50%)',
-                                      width: '8px',
-                                      height: '8px',
-                                      borderRadius: '50%',
-                                      background: d.isFlat ? 'var(--muted)' : d.isUp ? 'var(--good)' : 'var(--bad)',
-                                      border: '1.5px solid #fff',
-                                      boxShadow: '0 1px 3px rgba(0,0,0,0.3)'
-                                    }} />
+                                <div className="scr-range">
+                                  <span className="scr-range-v">{range.low.toFixed(2)}</span>
+                                  <div className="scr-range-track" title={`أعلى سعر اليوم: ${range.high.toFixed(2)} — أدنى سعر اليوم: ${range.low.toFixed(2)}`}>
+                                    <div className={'scr-range-dot ' + dirClass(d)} style={{ left: `${Math.min(100, Math.max(0, range.at))}%` }} />
                                   </div>
-                                  <span style={{ fontSize: '9px', color: 'var(--muted2)', fontWeight: 600 }}>{range.high.toFixed(2)}</span>
+                                  <span className="scr-range-v">{range.high.toFixed(2)}</span>
                                 </div>
                                 ) : '—'}
                               </td>
-                              <td style={{ fontWeight: 700 }}>{cell(s.price !== null ? s.price.toFixed(2) : null)}</td>
-                              <td style={{ fontWeight: 800, direction: 'ltr', color: d.isFlat ? 'var(--muted)' : d.isUp ? 'var(--good)' : 'var(--bad)' }}>
+                              <td className="scr-fw7">{cell(s.price !== null ? s.price.toFixed(2) : null)}</td>
+                              <td className={'scr-chg ' + dirClass(d)}>
                                 {d.change == null ? '—' : d.isFlat ? '0.00' : `${d.isUp ? '▲ +' : '▼ '}${Math.abs(d.change).toFixed(2)}`}
                               </td>
-                              <td style={{ fontWeight: 800, direction: 'ltr', color: d.isFlat ? 'var(--muted)' : d.isUp ? 'var(--good)' : 'var(--bad)' }}>
+                              <td className={'scr-chg ' + dirClass(d)}>
                                 {d.pct}
                               </td>
                               <td>{d.volume == null ? '—' : d.volume.toLocaleString('en-US')}</td>
                               <td>{d.value == null ? '—' : `${Math.round(d.value).toLocaleString('en-US')} د.إ`}</td>
                               <td>{f2(d.prevClose)}</td>
                               <td>{f2(d.open)}</td>
-                              <td style={{ color: 'var(--good)' }}>{f2(d.high)}</td>
-                              <td style={{ color: 'var(--bad)' }}>{f2(d.low)}</td>
-                              <td onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center' }}>
+                              <td className="up">{f2(d.high)}</td>
+                              <td className="down">{f2(d.low)}</td>
+                              <td onClick={(e) => e.stopPropagation()} className="al-c">
                                 <button 
                                   onClick={() => togglePortfolioStock(s.sym)}
-                                  style={{
-                                    background: 'transparent',
-                                    border: 0,
-                                    cursor: 'pointer',
-                                    fontSize: '14px',
-                                    padding: '4px 8px',
-                                    transition: 'transform 0.12s ease'
-                                  }}
+                                  className="scr-pf-btn"
+                                  aria-label={isInPortfolio(s.sym) ? `إزالة ${s.sym} من المحفظة` : `إضافة ${s.sym} إلى المحفظة`}
+                                  aria-pressed={isInPortfolio(s.sym)}
                                   title={isInPortfolio(s.sym) ? 'إزالة من المحفظة' : 'إضافة إلى المحفظة +'}
                                 >
                                   {isInPortfolio(s.sym) ? <BriefcaseBusiness size={16} color="var(--brand)" aria-hidden /> : <Plus size={16} aria-hidden />}
@@ -358,26 +324,26 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
 
             <div className="scr-sum-ex">
               <div className="o-index-item">
-                <span style={{ color: 'var(--muted)' }}>سوق دبي (DFM)</span>
-                <b style={{ color: 'var(--brand)' }}>{summary.dfm}</b>
+                <span className="scr-ex-l">سوق دبي (DFM)</span>
+                <b className="scr-ex-n scr-ex-dfm">{summary.dfm}</b>
               </div>
               <div className="o-index-item">
-                <span style={{ color: 'var(--muted)' }}>سوق أبوظبي (ADX)</span>
-                <b style={{ color: 'var(--good)' }}>{summary.adx}</b>
+                <span className="scr-ex-l">سوق أبوظبي (ADX)</span>
+                <b className="scr-ex-n scr-ex-adx">{summary.adx}</b>
               </div>
             </div>
 
             {summary.topSectors.length > 0 && (
               <div className="scr-sum-sectors">
-                <div style={{ fontSize: '11.5px', fontWeight: 800, color: 'var(--muted)', marginBottom: '8px' }}>التوزيع القطاعي</div>
-                <div style={{ display: 'flex', flexDirection: 'column', gap: '7px' }}>
+                <div className="scr-sec-h">التوزيع القطاعي</div>
+                <div className="scr-sec-list">
                   {summary.topSectors.map((s) => (
-                    <div key={s.name} style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                      <span style={{ fontSize: '11px', color: 'var(--txt)', flex: '0 0 90px', whiteSpace: 'nowrap', overflow: 'hidden', textOverflow: 'ellipsis' }}>{s.name}</span>
-                      <div style={{ flex: 1, height: '8px', background: 'var(--chip)', borderRadius: '99px', overflow: 'hidden' }}>
-                        <div style={{ width: `${(s.count / maxSectorCount) * 100}%`, height: '100%', background: 'linear-gradient(90deg, var(--brand), var(--brand2))', borderRadius: '99px' }} />
+                    <div key={s.name} className="scr-sec-row">
+                      <span className="scr-sec-name">{s.name}</span>
+                      <div className="scr-sec-track">
+                        <div className="scr-sec-bar" style={{ width: `${(s.count / maxSectorCount) * 100}%` }} />
                       </div>
-                      <b style={{ fontSize: '11px', color: 'var(--muted)', flex: '0 0 18px', textAlign: 'left' }}>{s.count}</b>
+                      <b className="scr-sec-n">{s.count}</b>
                     </div>
                   ))}
                 </div>
