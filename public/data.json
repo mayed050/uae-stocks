@@ -21,24 +21,26 @@
       "div": {
         "ps": "6.2 فلس",
         "yld": "~6.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-14",
         "exd": "2026-10-15",
-        "rec": null,
+        "rec": "2026-10-16",
         "pay": "2026-10-28",
-        "agm": null,
+        "agm": "2026-08-12",
         "freq": "نصف سنوي",
         "note": "التزام سنوي ~6.2 مليار درهم",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.1879
+        "ttmPs": 0.1879,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/efsah/2026/Aug/12/e82cca07-74c9-4d8e-b16b-ef961fcc9d52/DEWA.DFM.Circular.Aug.12.2026.Vupload.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 1.01,
       "open": 2.98,
@@ -81,7 +83,12 @@
             "yld"
           ]
         },
-        "ttmPs": 0.9979
+        "ttmPs": 0.9979,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Feb/17/bd7e4dbd-587e-4724-90ca-12cff8f6efe6/ENBD%20GAM%20Results%2017..pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": -0.21,
       "open": 37.5,
@@ -124,7 +131,12 @@
             "yld"
           ]
         },
-        "ttmPs": 0.3504
+        "ttmPs": 0.3504,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Apr/1/519e0ac9-753e-4c62-8a12-bd7792a9da58/DIB%20BODRES%2001%2004%20202.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 0.1,
       "open": 9.98,
@@ -154,24 +166,26 @@
       "div": {
         "ps": "50 فلس",
         "yld": "~7.1%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-12",
         "exd": "2026-11-13",
-        "rec": null,
+        "rec": "2026-11-16",
         "pay": "2026-11-27",
-        "agm": null,
+        "agm": "2026-11-04",
         "freq": "سنوي",
         "note": "توزيع مرتفع حساس للدورة العقارية",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 1.0085
+        "ttmPs": 1.0085,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Nov/4/bd7523db-e2b6-48b4-82fa-f191cfb6cb9a/EP%20General%20Assembly%20Results%204%20Nov%2026.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 0.85,
       "open": 14.08,
@@ -203,21 +217,23 @@
         "yld": "~4.4%",
         "lastEnt": null,
         "exd": "2026-07-31",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-08-03",
+        "pay": "2026-08-21",
+        "agm": "2026-07-22",
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.6794
+        "ttmPs": 0.6794,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Jul/22/e6ee3121-df18-43d0-895e-e05d5b39bfd6/RME14%202026%2007%2022%20Notification%20Of%20The%20Results%20Of%20Th.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 2.95,
       "open": 14.88,
@@ -245,26 +261,28 @@
       "net": "1.55 مليار (+33%)",
       "rev": "3.09 مليار",
       "div": {
-        "ps": "9.4 فلس",
+        "ps": "9.3872 فلس",
         "yld": "~3.1%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-14",
         "exd": "2026-10-15",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-10-16",
+        "pay": "2026-10-30",
+        "agm": "2026-10-06",
         "freq": "نصف سنوي",
         "note": "إجمالي سنوي ~22 فلس",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.192
+        "ttmPs": 0.192,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Oct/6/c9b066be-9cce-41c6-89c1-194595d8b24e/BOD%20SALIK%20%205%20For%202026%20Outcome.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 3.57,
       "open": 5.89,
@@ -294,24 +312,27 @@
       "div": {
         "ps": "2.7 فلس",
         "yld": "~5.2%",
-        "lastEnt": null,
+        "lastEnt": "2026-09-24",
         "exd": "2026-09-25",
-        "rec": null,
+        "rec": "2026-09-28",
         "pay": "2026-10-16",
-        "agm": null,
+        "agm": "2026-09-17",
         "freq": "سنوي",
         "note": "إدراج حديث بالبورصة",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.0608
+        "ttmPs": 0.0608,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Sep/17/2d4810b3-e0d9-449c-a5eb-dbf17f43754f/DFM%20Notice%20%20%20BOD%20005%202026%20%20%20Bypassing%20Meeting%20Resu.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": -0.43,
       "open": 1.175,
@@ -341,23 +362,26 @@
       "div": {
         "ps": "4.4 فلس",
         "yld": "~5.2%",
-        "lastEnt": null,
+        "lastEnt": "2026-09-29",
         "exd": "2026-09-30",
-        "rec": null,
+        "rec": "2026-10-01",
         "pay": "2026-10-15",
-        "agm": null,
+        "agm": "2026-09-21",
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.087
+        "ttmPs": 0.087,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Mar/26/c56d10eb-4cd8-4aab-9949-1f9c628d2d09/EMPOWER%20GARES%2026.03..pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": -0.6,
       "open": 1.67,
@@ -387,23 +411,25 @@
       "div": {
         "ps": "8.8 فلس",
         "yld": "~5.2%",
-        "lastEnt": null,
+        "lastEnt": "2026-08-06",
         "exd": "2026-08-07",
-        "rec": null,
-        "pay": "2026-08-28",
-        "agm": null,
+        "rec": "2026-08-10",
+        "pay": "2026-08-24",
+        "agm": "2026-07-29",
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.176
+        "ttmPs": 0.176,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Jul/29/6c4f7759-0c27-47e0-bfc3-f585a871cf5b/TECOM%20BODRES%2029%2007%202026.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 0,
       "open": 3.4,
@@ -433,9 +459,9 @@
       "div": {
         "ps": "30 فلس (30%)",
         "yld": "~5.6%",
-        "lastEnt": null,
+        "lastEnt": "2026-03-17",
         "exd": "2026-03-18",
-        "rec": null,
+        "rec": "2026-03-23",
         "pay": "2026-04-10",
         "agm": "2026-03-12",
         "freq": "سنوي",
@@ -443,8 +469,6 @@
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "yld"
           ]
         },
@@ -531,17 +555,16 @@
       "div": {
         "ps": "1.00 درهم (100%)",
         "yld": "~6.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-02",
         "exd": "2026-04-03",
-        "rec": null,
-        "pay": null,
+        "rec": "2026-04-06",
+        "pay": "2026-04-15",
         "agm": "2026-03-26",
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
             "yld"
           ]
         },
@@ -580,17 +603,16 @@
       "div": {
         "ps": "6.5 فلس (6.5%)",
         "yld": "~4.2%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-02",
         "exd": "2026-04-03",
         "rec": "2026-04-06",
-        "pay": null,
+        "pay": "2026-04-13",
         "agm": "2026-03-25",
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
             "yld"
           ]
         },
@@ -632,7 +654,7 @@
         "lastEnt": "2026-03-18",
         "exd": "2026-03-19",
         "rec": "2026-03-20",
-        "pay": null,
+        "pay": "2026-03-30",
         "agm": "2026-03-10",
         "freq": "سنوي",
         "auto": {
@@ -678,9 +700,9 @@
       "div": {
         "ps": "25 فلس (25%)",
         "yld": "~6.0%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-30",
         "exd": "2026-05-01",
-        "rec": null,
+        "rec": "2026-05-04",
         "pay": "2026-05-21",
         "agm": "2026-04-23",
         "freq": "نصف سنوي",
@@ -688,8 +710,6 @@
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "yld"
           ]
         },
@@ -822,23 +842,25 @@
       "div": {
         "ps": "3.4 فلس",
         "yld": "~5.7%",
-        "lastEnt": null,
+        "lastEnt": "2026-08-18",
         "exd": "2026-08-19",
-        "rec": null,
+        "rec": "2026-08-20",
         "pay": "2026-09-04",
-        "agm": null,
+        "agm": "2026-08-10",
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.0709
+        "ttmPs": 0.0709,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Aug/10/73d8346c-ed36-4a95-b90b-64298cea73a0/Board%20Meeting%20Results%20Disclosure%2010%20August%202026.Pd.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 1.21,
       "open": 1.24,
@@ -866,25 +888,27 @@
       "net": "267 مليون (+22%)",
       "rev": "380 مليون",
       "div": {
-        "ps": "11.7 فلس",
+        "ps": "11.7125 فلس",
         "yld": "~3.5%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-13",
         "exd": "2026-10-14",
-        "rec": null,
+        "rec": "2026-10-15",
         "pay": "2026-10-27",
-        "agm": null,
+        "agm": "2026-10-05",
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.2331
+        "ttmPs": 0.2331,
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Oct/5/f0c31df0-4b37-4ce4-8b47-23b18d249c51/Dividend%20Bod%20Meeting%20Results%20%205%20Oct%202026.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 0.61,
       "open": 6.6,
@@ -915,23 +939,26 @@
       "div": {
         "ps": "3 فلس",
         "yld": "~6.2%",
-        "lastEnt": null,
+        "lastEnt": "2026-08-20",
         "exd": "2026-08-21",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-08-24",
+        "pay": "2026-09-01",
+        "agm": "2026-08-13",
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.1
+        "ttmPs": 0.1,
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
+        }
       },
       "change": 0,
       "open": 1.615,
@@ -1873,22 +1900,25 @@
       "div": {
         "ps": "50 فلس",
         "yld": "~4.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-09",
         "exd": "2026-04-10",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-04-13",
+        "pay": "2026-04-22",
+        "agm": "2026-04-01",
         "freq": null,
         "ttmPs": 0.5,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Apr/01/1ad7b761-3475-4293-bdd7-21792ee87795/UFC%20-%20GA%20resolutions.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -2195,24 +2225,26 @@
       "net": "175 مليون (+13%)",
       "rev": "1.1 مليار",
       "div": {
-        "ps": "1.10 درهم",
+        "ps": "1.1 درهم",
         "yld": "~4.4%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-13",
         "exd": "2026-10-14",
-        "rec": null,
+        "rec": "2026-10-15",
         "pay": "2026-10-23",
-        "agm": null,
+        "agm": "2026-10-05",
         "freq": null,
         "ttmPs": 1.1044,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Apr/2/f8208f10-52d0-4ee9-89f1-be52e2792e46/Disclosure%20Of%20The%20Ge.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0.4,
@@ -2381,22 +2413,25 @@
       "div": {
         "ps": "45 فلس",
         "yld": "~7.5%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-22",
         "exd": "2026-04-23",
-        "rec": null,
+        "rec": "2026-04-24",
         "pay": "2026-05-04",
-        "agm": null,
+        "agm": "2026-04-14",
         "freq": null,
         "ttmPs": 0.45,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -2463,22 +2498,24 @@
       "div": {
         "ps": "49 فلس",
         "yld": "~34.1%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-30",
         "exd": "2026-05-01",
-        "rec": null,
+        "rec": "2026-05-04",
         "pay": "2026-05-15",
-        "agm": null,
+        "agm": "2026-04-22",
         "freq": null,
         "ttmPs": 0.4798,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": -2.09,
@@ -2868,22 +2905,25 @@
       "div": {
         "ps": "5 فلس",
         "yld": "~3.9%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-28",
         "exd": "2026-04-29",
-        "rec": null,
+        "rec": "2026-04-30",
         "pay": "2026-05-13",
-        "agm": null,
+        "agm": "2026-04-20",
         "freq": null,
         "ttmPs": 0.0441,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 1.36,
@@ -3271,24 +3311,26 @@
       "net": "2.2 مليار (-42%)",
       "rev": "2 مليار",
       "div": {
-        "ps": "4.4 فلس",
+        "ps": "4.4092 فلس",
         "yld": "~6.5%",
-        "lastEnt": null,
+        "lastEnt": "2026-08-11",
         "exd": "2026-08-12",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-08-13",
+        "pay": "2026-08-31",
+        "agm": "2026-08-03",
         "freq": null,
         "ttmPs": 0.086,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -3319,22 +3361,25 @@
       "div": {
         "ps": "14 فلس",
         "yld": "~6.4%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-15",
         "exd": "2026-04-16",
-        "rec": null,
+        "rec": "2026-04-17",
         "pay": "2026-04-28",
-        "agm": null,
+        "agm": "2026-04-07",
         "freq": null,
         "ttmPs": 0.1394,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": -0.45,
@@ -3470,22 +3515,25 @@
       "div": {
         "ps": "7 فلس",
         "yld": "~3.0%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-30",
         "exd": "2026-05-01",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-05-04",
+        "pay": "2026-05-18",
+        "agm": "2026-04-22",
         "freq": null,
         "ttmPs": 0.07,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Apr/22/93ea4cfc-b90e-43a9-add8-6216d198fdcb/AGM%20Meeting%20Results%20.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -3597,22 +3645,25 @@
       "div": {
         "ps": "2 فلس",
         "yld": "~4.9%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-22",
         "exd": "2026-10-23",
-        "rec": null,
+        "rec": "2026-10-26",
         "pay": "2026-10-29",
-        "agm": null,
+        "agm": "2026-10-14",
         "freq": null,
         "ttmPs": 0.0702,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0.35,
@@ -3999,22 +4050,25 @@
       "div": {
         "ps": "2.4 فلس",
         "yld": "~1.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-07-06",
         "exd": "2026-07-07",
-        "rec": null,
+        "rec": "2026-07-08",
         "pay": "2026-07-14",
-        "agm": null,
+        "agm": "2026-05-14",
         "freq": null,
         "ttmPs": 0.029,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/May/14/d5ca71d7-2b3b-4cce-961f-5901314583ce/DFM%20AGM%20Disclosure%2014.05.2026.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -4045,22 +4099,25 @@
       "div": {
         "ps": "58.6 فلس",
         "yld": "~5.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-03-05",
         "exd": "2026-03-06",
-        "rec": null,
+        "rec": "2026-03-09",
         "pay": "2026-03-12",
-        "agm": null,
+        "agm": "2026-02-25",
         "freq": null,
         "ttmPs": 0.5705,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Feb/25/7f549101-e24a-466b-a1ce-4a2c9c2eaf36/Resolutions%20Of%20Gener.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": -2.67,
@@ -4323,22 +4380,25 @@
       "div": {
         "ps": "1.00 درهم",
         "yld": "~5.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-03-24",
         "exd": "2026-03-25",
-        "rec": null,
+        "rec": "2026-03-26",
         "pay": "2026-04-07",
-        "agm": null,
+        "agm": "2026-03-16",
         "freq": null,
         "ttmPs": 1,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Mar/16/2b0d8e0f-a93a-4515-aadd-a36fca84f86e/DIN%20AGM%2016%2003%202026.P.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -4369,22 +4429,25 @@
       "div": {
         "ps": "25 فلس",
         "yld": "~3.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-23",
         "exd": "2026-04-24",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-04-27",
+        "pay": "2026-05-06",
+        "agm": "2026-04-16",
         "freq": null,
         "ttmPs": 0.25,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -4450,22 +4513,24 @@
       "div": {
         "ps": "12 فلس",
         "yld": "~3.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-18",
         "exd": "2026-11-19",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-11-20",
+        "pay": "2026-12-08",
+        "agm": "2026-11-10",
         "freq": null,
         "ttmPs": 0.12,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -4774,22 +4839,25 @@
       "div": {
         "ps": "5 فلس",
         "yld": "~5.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-16",
         "exd": "2026-04-17",
-        "rec": null,
+        "rec": "2026-04-20",
         "pay": "2026-04-29",
-        "agm": null,
+        "agm": "2026-04-08",
         "freq": null,
         "ttmPs": 0.0512,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 2.44,
@@ -4855,22 +4923,24 @@
       "div": {
         "ps": "4 فلس",
         "yld": "~6.9%",
-        "lastEnt": null,
+        "lastEnt": "2026-08-20",
         "exd": "2026-08-21",
-        "rec": null,
-        "pay": "2026-08-28",
-        "agm": null,
+        "rec": "2026-08-24",
+        "pay": "2026-08-31",
+        "agm": "2026-08-14",
         "freq": null,
         "ttmPs": 0.0732,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": -1.85,
@@ -5197,24 +5267,26 @@
       "net": "446 مليون (-9.1%)",
       "rev": "1.8 مليار",
       "div": {
-        "ps": "9.2 فلس",
+        "ps": "9.18 فلس",
         "yld": "~6.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-03-11",
         "exd": "2026-03-12",
-        "rec": null,
+        "rec": "2026-03-13",
         "pay": "2026-03-24",
-        "agm": null,
+        "agm": "2026-03-03",
         "freq": null,
         "ttmPs": 0.0924,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Mar/3/f5e67cd1-b138-4e62-8bd5-6f3b8f5cb729/AJMANBANK%20GARES%2003%200.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0.69,
@@ -5407,22 +5479,25 @@
       "div": {
         "ps": "25 فلس",
         "yld": "~3.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-03-10",
         "exd": "2026-03-11",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-03-12",
+        "pay": "2026-03-26",
+        "agm": "2026-03-02",
         "freq": null,
         "ttmPs": 0.25,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Mar/2/e74ea41b-4481-4e48-a2c8-97f3c6154f03/General%20Assembly%20Res.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -5799,22 +5874,25 @@
       "div": {
         "ps": "15 فلس",
         "yld": "~3.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-23",
         "exd": "2026-04-24",
-        "rec": null,
+        "rec": "2026-04-27",
         "pay": "2026-05-05",
-        "agm": null,
+        "agm": "2026-04-15",
         "freq": null,
         "ttmPs": 0.1504,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+          "label": "ملخص توزيعات الأرباح — سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0.25,
@@ -5845,22 +5923,25 @@
       "div": {
         "ps": "3 فلس",
         "yld": "~4.5%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-15",
         "exd": "2026-04-16",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-04-17",
+        "pay": "2026-04-30",
+        "agm": "2026-04-07",
         "freq": null,
         "ttmPs": 0.0315,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Apr/7/801f8945-6a40-4f1d-9d51-734753143c4d/AGM%20Results%20For%20Year.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 5.15,
@@ -6053,22 +6134,25 @@
       "div": {
         "ps": "2.4 فلس",
         "yld": "~1.5%",
-        "lastEnt": null,
+        "lastEnt": "2026-06-02",
         "exd": "2026-06-03",
-        "rec": null,
+        "rec": "2026-06-04",
         "pay": "2026-06-09",
-        "agm": null,
+        "agm": "2026-05-10",
         "freq": null,
         "ttmPs": 0.0263,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/May/10/81afbcca-4c16-41e3-92ba-9eb923be395a/DFM%20Full%20AGM%2026%20Outcome.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -6215,22 +6299,25 @@
       "div": {
         "ps": "100.00 درهم",
         "yld": "~149.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-22",
         "exd": "2026-04-23",
-        "rec": null,
-        "pay": "2026-05-04",
-        "agm": null,
+        "rec": "2026-04-24",
+        "pay": "2026-05-07",
+        "agm": "2026-04-14",
         "freq": null,
         "ttmPs": 49.4925,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Apr/14/5ab330e1-6d60-4969-afd4-f69c2d44a188/ORIENT%20AGM%20A%2014%2004%202.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
@@ -6307,22 +6394,24 @@
       "div": {
         "ps": "5 فلس",
         "yld": "~4.1%",
-        "lastEnt": null,
+        "lastEnt": "2026-08-18",
         "exd": "2026-08-19",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-08-20",
+        "pay": "2026-09-07",
+        "agm": "2026-08-10",
         "freq": null,
         "ttmPs": 0.1162,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
-            "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents/2026/Aug/10/c76c545f-cbcc-484a-8199-e7444fc6ba46/Post%20Notification%20BOD%20Circulation%20Aug%20%202026.Pdf.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 1.07,
@@ -6353,22 +6442,25 @@
       "div": {
         "ps": "30 فلس",
         "yld": "~7.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-04-23",
         "exd": "2026-04-24",
-        "rec": null,
-        "pay": null,
-        "agm": null,
+        "rec": "2026-04-27",
+        "pay": "2026-05-08",
+        "agm": "2026-04-17",
         "freq": null,
         "ttmPs": 0.3,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-11",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://feeds.dfm.ae/documents//2026/Apr/17/d57b98ff-0c4d-4c41-8066-37b3eccf1971/Results%20Of%20The%20AGM.P.pdf",
+          "label": "إفصاح الشركة على موقع سوق دبي المالي",
+          "asof": "2026-12-11"
         }
       },
       "change": 0,
