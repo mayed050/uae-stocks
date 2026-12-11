@@ -80,6 +80,16 @@ describe('التوجيه', () => {
     expect(links.some((l) => l.classList.contains('active'))).toBe(true)
   })
 
+  it('اسم السهم في جدول التوزيعات زرّ يفتح البطاقة من لوحة المفاتيح', async () => {
+    const router = renderAt('/dividends')
+    const table = await screen.findByRole('region', { name: /جدول التوزيعات/ }, { timeout: 10_000 })
+    const btn = within(table).getAllByRole('button')[0]!
+    btn.focus()
+    expect(document.activeElement).toBe(btn)
+    fireEvent.click(btn)
+    await waitFor(() => expect((router.state.location.search as { stock?: string }).stock).toBeTruthy())
+  })
+
   it('رابط التنقّل للصفحة الحالية يحمل حالة النشاط', async () => {
     renderAt('/dividends')
     const links = await screen.findAllByRole('link', { name: /التوزيعات/ })

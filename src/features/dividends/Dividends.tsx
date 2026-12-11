@@ -231,13 +231,13 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
                 {calc.selected.map((x) => (
                   <tr key={x.stock.sym} onClick={() => onOpen(x.stock)} className="rowlink" style={{ cursor: 'pointer' }}>
                     <td>
-                      <span className="cellname">
+                      <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(x.stock) }}>
                         <Avatar sym={x.stock.sym} size={24} />
                         <span>
                           <span style={{ fontWeight: 700, fontSize: '12px' }}>{x.stock.name.split('—')[0]}</span>
                           <span style={{ fontSize: '9px', color: 'var(--muted)', marginInlineStart: '4px' }}>({x.stock.sym})</span>
                         </span>
-                      </span>
+                      </button>
                     </td>
                     <td style={{ fontWeight: 600 }}>{x.stock.price?.toFixed(2)} د.إ</td>
                     <td style={{ color: 'var(--good)', fontWeight: 700 }}>{x.stock.div.yld}</td>
@@ -288,10 +288,10 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
             {DATA.map((s) => (
               <tr key={s.sym} className="rowlink" onClick={() => onOpen(s)}>
                 <td>
-                  <span className="cellname">
+                  <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(s) }}>
                     <Avatar sym={s.sym} size={28} />
                     <span><span className="cn-name">{s.name}</span><span className="cn-sym">{s.sym}</span></span>
-                  </span>
+                  </button>
                 </td>
                 <td>{cell(s.div.ps)}</td>
                 <td>{cell(s.div.yld)}</td>

@@ -24,6 +24,22 @@ export function NotFound() {
   )
 }
 
+/**
+ * خطأ غير متوقع أثناء عرض صفحة: يبقى الهيكل (الشريط الجانبي والتنقّل) قائمًا بدل صفحة بيضاء،
+ * مع إعادة المحاولة. الخطأ نفسه في وحدة التحكم للتشخيص، لا للمستخدم.
+ */
+export function PageError({ error, reset }: { error: unknown; reset: () => void }) {
+  console.error(error)
+  return (
+    <div className="view" role="alert" style={{ padding: '48px 8px', textAlign: 'center' }}>
+      <h1 style={{ fontSize: 22 }}>تعذّر عرض هذه الصفحة</h1>
+      <p style={{ color: 'var(--muted)' }}>حدث خطأ غير متوقع. بقية المنصة تعمل؛ أعد المحاولة أو انتقل إلى صفحة أخرى.</p>
+      <button className="chip" onClick={reset}>إعادة المحاولة</button>{' '}
+      <Link to="/" className="chip">العودة إلى النظرة العامة</Link>
+    </div>
+  )
+}
+
 /** يظهر فقط إن تأخّر جلب حزمة الصفحة (شبكة بطيئة) أكثر من ثانية. */
 export function PagePending() {
   return (

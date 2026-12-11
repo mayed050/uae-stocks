@@ -109,10 +109,10 @@ export default function Sustainability({ onOpen }: { onOpen: (s: Stock) => void 
               {soon.map(({ s, h, e }) => (
                 <tr key={s.sym} className="rowlink" onClick={() => onOpen(s)}>
                   <td>
-                    <span className="cellname">
+                    <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(s) }}>
                       <Avatar sym={s.sym} size={28} />
                       <span><span className="cn-name">{nameOf(s)}</span><span className="cn-sym">{s.sym}</span></span>
-                    </span>
+                    </button>
                   </td>
                   <td>
                     {e!.date}
@@ -173,10 +173,10 @@ export default function Sustainability({ onOpen }: { onOpen: (s: Stock) => void 
             {visible.map(({ s, h }) => (
               <tr key={s.sym} className="rowlink" onClick={() => onOpen(s)}>
                 <td>
-                  <span className="cellname">
+                  <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(s) }}>
                     <Avatar sym={s.sym} size={28} />
                     <span><span className="cn-name">{nameOf(s)}</span><span className="cn-sym">{s.sym} · {s.ex}</span></span>
-                  </span>
+                  </button>
                 </td>
                 <td><HealthBadge h={h} /></td>
                 <td><ScoreMeter h={h} /></td>
