@@ -8,6 +8,7 @@ import { LazyStockDetail } from './components/lazy'
 import CommandPalette from './components/CommandPalette'
 import SiteFooter from './components/SiteFooter'
 import { useStocks } from './store'
+import { readPref, writePref } from '@/storage'
 
 /** الهيكل العام لكل الصفحات: الشريط الجانبي، المحتوى (Outlet)، الشريط السفلي، وبطاقة السهم من ?stock=. */
 export default function App() {
@@ -48,7 +49,7 @@ export default function App() {
   
   // الوضع الافتراضي يتبع تفضيل النظام عند أول زيارة، ثم يُحترم اختيار المستخدم المحفوظ
   const [dark, setDark] = useState<boolean>(() => {
-    const saved = localStorage.getItem('theme_preference')
+    const saved = readPref('theme_preference')
     if (saved) return saved === 'dark'
     return typeof window !== 'undefined' && window.matchMedia
       ? window.matchMedia('(prefers-color-scheme: dark)').matches
@@ -57,21 +58,21 @@ export default function App() {
 
   // حالة إخفاء التنويه
   const [disclaimerHidden, setDisclaimerHidden] = useState<boolean>(() => {
-    return localStorage.getItem('disclaimer_dismissed') === 'true'
+    return readPref('disclaimer_dismissed') === 'true'
   })
 
   // على الجوال يُعرض التنويه سطرًا واحدًا ويُوسَّع عند الطلب (النص كاملًا متاح دائمًا لقارئ الشاشة)
   const [disclaimerOpen, setDisclaimerOpen] = useState(false)
 
   function dismissDisclaimer() {
-    localStorage.setItem('disclaimer_dismissed', 'true')
+    writePref('disclaimer_dismissed', 'true')
     setDisclaimerHidden(true)
   }
 
   // مزامنة حالة السمة مع عنصر HTML و localStorage
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light')
-    localStorage.setItem('theme_preference', dark ? 'dark' : 'light')
+    writePref('theme_preference', dark ? 'dark' : 'light')
   }, [dark])
 
   function toggleTheme() {

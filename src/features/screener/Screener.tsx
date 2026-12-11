@@ -23,12 +23,13 @@ import ScreenerGrid from './ScreenerGrid'
 import ScreenerCards from './ScreenerCards'
 import { useMediaQuery } from '@/useMediaQuery'
 import type { DisplayMode, ScreenerSearch, SortKey } from '@/search'
+import { readPref, writePref } from '@/storage'
 
 const defaultDir = (k: SortKey): 1 | -1 => (k === 'name' ? 1 : -1)
 
 function savedDisplayMode(): DisplayMode {
   try {
-    const saved = localStorage.getItem('screener_display_mode')
+    const saved = readPref('screener_display_mode')
     return saved === 'sectors' ? 'sectors' : 'list'
   } catch {
     return 'list'
@@ -72,7 +73,7 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
   const changeDisplayMode = (mode: DisplayMode) => {
     update({ view: mode })
     try {
-      localStorage.setItem('screener_display_mode', mode)
+      writePref('screener_display_mode', mode)
     } catch {
       /* التخزين غير متاح */
     }
@@ -273,13 +274,13 @@ export default function Screener({ onOpen }: { onOpen: (s: Stock) => void }) {
                           return (
                             <tr key={s.sym} onClick={() => onOpen(s)} className="rowlink">
                               <td>
-                                <span className="cellname">
+                                <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(s) }}>
                                   <Avatar sym={s.sym} size={28} />
                                   <span>
                                     <span className="cn-name">{s.name.split('—')[0]}</span>
                                     <span className="cn-sym">{s.sym} <span className={'exch ex-' + s.ex} style={{ fontSize: '9px', padding: '1px 5px', borderRadius: '4px' }}>{s.ex}</span></span>
                                   </span>
-                                </span>
+                                </button>
                               </td>
                               <td onClick={(e) => e.stopPropagation()} style={{ textAlign: 'center', verticalAlign: 'middle' }}>
                                 {range ? (

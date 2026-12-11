@@ -223,7 +223,10 @@ a.navitem,a.bottom-navitem{text-decoration:none}
 
 /* ===================== Screener table ===================== */
 .rowlink{cursor:pointer}
-.rowlink:hover{background:#ffffff0a}
+.rowlink:hover{background:color-mix(in srgb, var(--txt) 4%, transparent)}
+/* اسم السهم في صفوف الجداول زرّ حقيقي: يُبلغ بلوحة المفاتيح (Tab ثم Enter) لا بالفأرة وحدها */
+.cell-btn{background:none; border:0; padding:0; font:inherit; color:inherit; text-align:start; cursor:pointer}
+.cell-btn:hover .cn-name{text-decoration:underline}
 .cellname{display:inline-flex; align-items:center; gap:10px}
 .cn-name{display:block; font-weight:600}
 .cn-sym{display:block; color:var(--muted); font-size:11.5px; letter-spacing:.4px}
@@ -435,6 +438,7 @@ th.sortable:hover{color:var(--txt)}
     color: var(--muted);
     cursor: pointer;
     flex: 1;
+    min-width: 0; /* سبعة عناصر على شاشة 360px: لا يدفع أطولها الشريط خارج الشاشة */
     height: 100%;
     gap: 4px;
     font-family: inherit;
@@ -448,6 +452,9 @@ th.sortable:hover{color:var(--txt)}
     font-size: 9.5px;
     font-weight: 850;
     white-space: nowrap;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
   .bottom-navitem.active {
     color: var(--brand);

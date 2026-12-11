@@ -1,11 +1,12 @@
 import { Calculator, Download, CalendarPlus } from 'lucide-react'
 import { useMemo, useState } from 'react'
 import type { Stock } from '@/data'
-import { useStocks } from '@/store'
+import { useAllFinancials, useStocks } from '@/store'
 import { exportCsv, exportIcs } from '@/export'
 import CalendarSubscribe from '@/components/CalendarSubscribe'
 import { dividendEvents, buildIcs } from '@/calendar'
 import { parseISO } from '@/lib'
+import { derivedLastEnt, dividendHealth } from '@/dividendHealth'
 import { MONTHS_AR, parseYield, getAnnualPs } from '@/format'
 import Avatar from '@/components/Avatar'
 import { cell } from '@/components/ui/cell'
@@ -16,9 +17,10 @@ interface Ev { s: Stock; kind: 'ex' | 'pay'; date: Date; raw: string }
 
 export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
   const { stocks: DATA } = useStocks()
+  const { map: finMap, pending: finPending } = useAllFinancials()
   // كل مواعيد التوزيع القادمة (لتصديرها دفعة واحدة إلى التقويم)
   const upcomingEvents = useMemo(() => DATA.flatMap((s) => dividendEvents(s)), [DATA])
-  const [year] = useState(2026)
+  const [year] = useState(() => new Date().getFullYear())
   
   // حاسبة الحرية المالية
   const [targetMonthly, setTargetMonthly] = useState<number>(5000)
@@ -57,9 +59,14 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
     const totalCapital = customAvgYield > 0 ? annualTarget / (customAvgYield / 100) : 0
     
     // تصفية وترتيب الأسهم حسب العوائد الأعلى
+    // العائد المرتفع وحده لا يكفي: تُستبعد الأسهم التي لا تسند الأرباحُ والنقدُ الحر توزيعَها
+    // (تصنيف «مخاطر أعلى» أو «بيانات غير كافية» في صفحة الاستدامة) متى توفرت البيانات المالية.
     const candidates = DATA.filter(s => {
       const y = parseYield(s.div.yld)
-      return y !== null && s.price !== null
+      if (y === null || s.price === null) return false
+      if (finPending) return true
+      const cls = dividendHealth(s, finMap[s.sym] ?? null).cls
+      return cls === 'stable' || cls === 'growth'
     }).map(s => ({
       s,
       yld: parseYield(s.div.yld)!
@@ -100,7 +107,7 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
       annualTarget,
       selected
     }
-  }, [DATA, targetMonthly, customAvgYield])
+  }, [DATA, targetMonthly, customAvgYield, finMap, finPending])
 
   return (
     <div className="view">
@@ -187,14 +194,14 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
         </div>
 
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))', gap: '16px', marginTop: '10px' }}>
-          <div style={{ background: 'rgba(33, 201, 139, 0.05)', border: '1px dashed var(--good)', padding: '16px', borderRadius: '14px' }}>
+          <div style={{ background: 'color-mix(in srgb, var(--good) 5%, transparent)', border: '1px dashed var(--good)', padding: '16px', borderRadius: '14px' }}>
             <div style={{ fontSize: '13px', color: 'var(--muted)', fontWeight: 600 }}>إجمالي رأس المال المطلوب تقريباً</div>
             <div style={{ fontSize: '26px', fontWeight: 800, color: 'var(--good)', marginTop: '4px' }}>
               {Math.round(calc.totalCapital).toLocaleString('en-US')} د.إ
             </div>
             <div style={{ fontSize: '11px', color: 'var(--muted2)', marginTop: '2px' }}>بناءً على عائد مرجح بنسبة {customAvgYield}% سنوياً</div>
           </div>
-          <div style={{ background: 'rgba(58, 160, 255, 0.05)', border: '1px dashed var(--brand)', padding: '16px', borderRadius: '14px' }}>
+          <div style={{ background: 'color-mix(in srgb, var(--brand) 5%, transparent)', border: '1px dashed var(--brand)', padding: '16px', borderRadius: '14px' }}>
             <div style={{ fontSize: '13px', color: 'var(--muted)', fontWeight: 600 }}>الهدف المالي السنوي الإجمالي</div>
             <div style={{ fontSize: '26px', fontWeight: 800, color: 'var(--brand)', marginTop: '4px' }}>
               {calc.annualTarget.toLocaleString('en-US')} د.إ
@@ -205,6 +212,9 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
 
         <div style={{ marginTop: '12px' }}>
           <h4 style={{ margin: '0 0 10px 0', fontSize: '13.5px', color: 'var(--txt)' }}>سلة الاستثمار المقترحة للتنويع الفعال (توزيع تلقائي للميزانية):</h4>
+          <p className="cal-sub-hint" style={{ margin: '0 0 10px' }}>
+            تُختار من الأسهم المصنّفة «دخل نقدي مستقر» أو «نمو مع توزيعات مقبولة» في صفحة استدامة التوزيعات — مثال حسابي للتخطيط، لا توصية.
+          </p>
           <div className="tablewrap" tabIndex={0} role="region" aria-label="سلة الاستثمار المقترحة (قابلة للتمرير)">
             <table style={{ minWidth: '100%', fontSize: '12px' }}>
               <thead>
@@ -221,13 +231,13 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
                 {calc.selected.map((x) => (
                   <tr key={x.stock.sym} onClick={() => onOpen(x.stock)} className="rowlink" style={{ cursor: 'pointer' }}>
                     <td>
-                      <span className="cellname">
+                      <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(x.stock) }}>
                         <Avatar sym={x.stock.sym} size={24} />
                         <span>
                           <span style={{ fontWeight: 700, fontSize: '12px' }}>{x.stock.name.split('—')[0]}</span>
                           <span style={{ fontSize: '9px', color: 'var(--muted)', marginInlineStart: '4px' }}>({x.stock.sym})</span>
                         </span>
-                      </span>
+                      </button>
                     </td>
                     <td style={{ fontWeight: 600 }}>{x.stock.price?.toFixed(2)} د.إ</td>
                     <td style={{ color: 'var(--good)', fontWeight: 700 }}>{x.stock.div.yld}</td>
@@ -278,14 +288,14 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
             {DATA.map((s) => (
               <tr key={s.sym} className="rowlink" onClick={() => onOpen(s)}>
                 <td>
-                  <span className="cellname">
+                  <button type="button" className="cellname cell-btn" onClick={(e) => { e.stopPropagation(); onOpen(s) }}>
                     <Avatar sym={s.sym} size={28} />
                     <span><span className="cn-name">{s.name}</span><span className="cn-sym">{s.sym}</span></span>
-                  </span>
+                  </button>
                 </td>
                 <td>{cell(s.div.ps)}</td>
                 <td>{cell(s.div.yld)}</td>
-                <td>{cell(s.div.lastEnt)}</td>
+                <td>{s.div.lastEnt ?? (derivedLastEnt(s) ? <>{derivedLastEnt(s)}<span className="auto-mark" title="مشتق: يوم التداول السابق لتاريخ الاستبعاد، ويتخطى العطل الرسمية المعروفة — تحقّق من إفصاح السوق">تقديري</span></> : cell(null))}</td>
                 <td>{cell(s.div.exd)}</td>
                 <td>{cell(s.div.rec)}</td>
                 <td>{cell(s.div.pay)}</td>

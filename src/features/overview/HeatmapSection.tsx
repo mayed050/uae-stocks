@@ -62,17 +62,17 @@ export default function HeatmapSection({
             titleText += ` — عائد نقدي: ${s.div.yld ?? 'غير معلن'}`
             if (y !== null && topMaxYield > 0) {
               const ratio = y / topMaxYield
-              cellBg = `rgba(33, 201, 139, ${0.15 + ratio * 0.75})` // تدرج أخضر للتوزيعات
+              cellBg = `color-mix(in srgb, var(--good) ${Math.round((0.15 + ratio * 0.75) * 100)}%, transparent)` // تدرج أخضر للتوزيعات
             }
           }
           else if (heatmapMetric === 'pe') {
             labelText = s.pe !== null ? `P/E ${s.pe.toFixed(1)}` : '—'
             titleText += ` — مكرر ربحية: ${s.pe !== null ? s.pe.toFixed(1) : 'يلزم تحقق'}`
             if (s.pe !== null && s.pe > 0) {
-              if (s.pe <= 8) cellBg = 'rgba(33, 201, 139, 0.9)' // مكرر ممتاز ورخيص (أخضر داكن)
-              else if (s.pe <= 15) cellBg = 'rgba(33, 201, 139, 0.45)' // مكرر جيد ومتوازن (أخضر فاتح)
-              else if (s.pe <= 22) cellBg = 'rgba(255, 176, 32, 0.45)' // مكرر مرتفع نوعا ما (برتقالي فاتح)
-              else cellBg = 'rgba(255, 90, 114, 0.65)' // مكرر متضخم (أحمر ناعم)
+              if (s.pe <= 8) cellBg = 'color-mix(in srgb, var(--good) 90%, transparent)' // مكرر ممتاز ورخيص (أخضر داكن)
+              else if (s.pe <= 15) cellBg = 'color-mix(in srgb, var(--good) 45%, transparent)' // مكرر جيد ومتوازن (أخضر فاتح)
+              else if (s.pe <= 22) cellBg = 'color-mix(in srgb, var(--warn) 45%, transparent)' // مكرر مرتفع نوعا ما (برتقالي فاتح)
+              else cellBg = 'color-mix(in srgb, var(--bad) 65%, transparent)' // مكرر متضخم (أحمر ناعم)
             }
           }
           else if (heatmapMetric === 'mcap') {
@@ -81,7 +81,7 @@ export default function HeatmapSection({
             titleText += ` — القيمة السوقية: ${s.mcap ?? 'غير متوفرة'}`
             if (mc !== null && topMaxMcap > 0) {
               const ratio = mc / topMaxMcap
-              cellBg = `rgba(58, 160, 255, ${0.15 + ratio * 0.75})` // تدرج أزرق للقيمة السوقية
+              cellBg = `color-mix(in srgb, var(--brand) ${Math.round((0.15 + ratio * 0.75) * 100)}%, transparent)` // تدرج أزرق للقيمة السوقية
             }
           }
 

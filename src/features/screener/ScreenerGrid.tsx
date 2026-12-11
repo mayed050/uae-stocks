@@ -23,6 +23,7 @@ import { cell } from '@/components/ui/cell'
 import { usePortfolio, useStocks } from '@/store'
 import { isStale, sessionDate } from '@/lib'
 import type { SortKey } from '@/search'
+import { readPref, writePref } from '@/storage'
 
 // الترتيب يتم مسبقًا في المستكشف (يشترك فيه العرض القطاعي)، فالجدول يعرض الترتيب ويتحكّم به فقط.
 const features = tableFeatures({ rowSortingFeature, columnVisibilityFeature })
@@ -103,7 +104,7 @@ const DEFAULT_VISIBILITY: ColumnVisibilityState = { eps: false, net: false }
 
 function loadVisibility(): ColumnVisibilityState {
   try {
-    const saved = localStorage.getItem(VIS_KEY)
+    const saved = readPref(VIS_KEY)
     if (saved === null) return DEFAULT_VISIBILITY
     const v: unknown = JSON.parse(saved)
     return v && typeof v === 'object' ? (v as ColumnVisibilityState) : DEFAULT_VISIBILITY
@@ -146,7 +147,7 @@ export default function ScreenerGrid({
       setColumnVisibility((prev) => {
         const next = functionalUpdate(updater, prev)
         try {
-          localStorage.setItem(VIS_KEY, JSON.stringify(next))
+          writePref(VIS_KEY, JSON.stringify(next))
         } catch {
           /* التخزين غير متاح */
         }

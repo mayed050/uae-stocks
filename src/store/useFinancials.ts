@@ -7,3 +7,9 @@ export function useFinancials(sym: string): { fin: FinRecord | null; updated: st
   const q = useQuery(financialsQuery)
   return { fin: q.data?.stocks[sym] ?? null, updated: q.data?.updated ?? null, pending: q.isPending, failed: q.isError }
 }
+
+/** كل السجلات المالية (رمز ← سجل) لصفحات المقارنة الشاملة مثل استدامة التوزيعات. */
+export function useAllFinancials(): { map: Record<string, FinRecord>; updated: string | null; pending: boolean; failed: boolean } {
+  const q = useQuery(financialsQuery)
+  return { map: q.data?.stocks ?? {}, updated: q.data?.updated ?? null, pending: q.isPending, failed: q.isError }
+}

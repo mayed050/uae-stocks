@@ -10,7 +10,7 @@ import { createHashHistory, createRootRoute, createRoute, createRouter, lazyRout
 import type { RouterHistory } from '@tanstack/react-router'
 import { validateRootSearch, validateScreenerSearch, validateFinancialsSearch } from '@/search'
 import App from './App'
-import { NotFound, OverviewPage, PagePending } from './routes/overview'
+import { NotFound, OverviewPage, PageError, PagePending } from './routes/overview'
 
 const rootRoute = createRootRoute({
   validateSearch: validateRootSearch,
@@ -44,6 +44,12 @@ const financialsRoute = createRoute({
   component: lazyRouteComponent(() => import('./routes/financials')),
 })
 
+const sustainabilityRoute = createRoute({
+  getParentRoute: () => rootRoute,
+  path: '/sustainability',
+  component: lazyRouteComponent(() => import('./routes/sustainability')),
+})
+
 const compareRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: '/compare',
@@ -66,6 +72,7 @@ const routeTree = rootRoute.addChildren([
   overviewRoute,
   screenerRoute,
   dividendsRoute,
+  sustainabilityRoute,
   financialsRoute,
   compareRoute,
   portfolioRoute,
@@ -74,7 +81,7 @@ const routeTree = rootRoute.addChildren([
 
 /** يُنشئ الموجّه؛ تمرّر الاختبارات سجلًا في الذاكرة بدل سجل الهاش. */
 export function createAppRouter(history: RouterHistory = createHashHistory()) {
-  return createRouter({ routeTree, history, defaultPreload: 'intent', defaultPendingComponent: PagePending })
+  return createRouter({ routeTree, history, defaultPreload: 'intent', defaultPendingComponent: PagePending, defaultErrorComponent: PageError })
 }
 
 declare module '@tanstack/react-router' {
