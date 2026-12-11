@@ -32,16 +32,16 @@ export default function PortfolioIntel({
         <div className="ai-advisor-header">
           <span className="ai-pulse-dot" />
           <span>{advisorOutput.title}</span>
-          <span style={{ fontSize: '11px', background: 'color-mix(in srgb, var(--warn) 10%, transparent)', padding: '2px 8px', borderRadius: '6px', marginInlineStart: 'auto', border: '1px solid color-mix(in srgb, var(--warn) 25%, transparent)' }}>
+          <span className="pi-rating">
             {advisorOutput.rating}
           </span>
         </div>
 
-        <p style={{ margin: 0, fontSize: '13.5px', color: 'var(--txt)', lineHeight: '1.55', fontWeight: 600 }}>
+        <p className="pi-text">
           {advisorOutput.text}
         </p>
 
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '10.5px', color: 'var(--muted2)', marginTop: '16px', borderTop: '1px dashed var(--line)', paddingTop: '8px' }}>
+        <div className="pi-foot">
           <span><Cpu size={11} className="ico" aria-hidden /> تشغيل محلي فوري</span>
           <span>تحليل التنويع القطاعي والعائد</span>
         </div>
@@ -49,11 +49,11 @@ export default function PortfolioIntel({
 
       {/* 2. خريطة أهداف الحياة المغطاة */}
       <div className="roadmap-card">
-        <h3 className="panel-h" style={{ margin: '0 0 14px 0', borderBottom: '1px solid var(--line)', paddingBottom: '8px', fontSize: '14.5px', color: 'var(--good)' }}>
+        <h3 className="panel-h pi-road-h">
           <Target size={16} className="ico" aria-hidden /> أهداف الحياة المغطاة بأرباح محفظتك
         </h3>
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: '8px' }}>
+        <div className="pi-road-list">
           {milestones.map((m) => {
             const Icon = MILESTONE_ICON[m.id] ?? Sparkles
             return (
@@ -62,20 +62,12 @@ export default function PortfolioIntel({
               className={`roadmap-item ${m.unlocked ? 'unlocked' : ''}`}
               title={m.desc}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', width: '100%' }}>
+              <div className="pi-road-row">
                 <Icon size={16} className="ico" color={m.unlocked ? 'var(--good)' : 'var(--muted)'} aria-hidden />
-                <span style={{ fontWeight: 800, fontSize: '12.5px', color: m.unlocked ? 'var(--good)' : 'var(--txt)' }}>
+                <span className="pi-road-name">
                   {m.name}
                 </span>
-                <span style={{
-                  fontSize: '10px',
-                  padding: '1px 7px',
-                  borderRadius: '5px',
-                  background: m.unlocked ? 'color-mix(in srgb, var(--good) 10%, transparent)' : 'var(--line)',
-                  color: m.unlocked ? 'var(--good)' : 'var(--muted2)',
-                  fontWeight: 800,
-                  marginInlineStart: 'auto'
-                }}>
+                <span className="pi-road-tag">
                   {m.unlocked ? <><Check size={11} className="ico" aria-hidden /> مغطى</> : `${m.pct}%`}
                 </span>
               </div>

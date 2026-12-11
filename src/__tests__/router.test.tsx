@@ -10,8 +10,8 @@ import { validateRootSearch, validateScreenerSearch, validateFinancialsSearch } 
 // بطاقة السهم والصفحات حِزم تُجلب عند الطلب، وتحويلها أول مرة في بيئة الاختبار بطيء (مكتبتا الرسم)؛
 // فتُحمَّل مرة واحدة مسبقًا كي تقيس الاختبارات سلوك التوجيه لا زمن التحويل.
 beforeAll(async () => {
-  await Promise.all([LazyStockDetail.preload?.(), import('@/routes/screener'), import('@/routes/dividends')])
-}, 60_000)
+  await Promise.all([LazyStockDetail.preload?.(), import('@/routes/screener'), import('@/routes/dividends'), import('@/routes/financials')])
+}, 120_000)
 
 function renderAt(url: string) {
   const router = createAppRouter(createMemoryHistory({ initialEntries: [url] }))
@@ -89,6 +89,15 @@ describe('التوجيه', () => {
     fireEvent.click(btn)
     await waitFor(() => expect((router.state.location.search as { stock?: string }).stock).toBeTruthy())
   })
+
+  it('قائمة الأسهم في النتائج المالية أزرار تختار السهم من لوحة المفاتيح', async () => {
+    const router = renderAt('/financials?sym=DEWA')
+    const current = await screen.findByRole('button', { current: true }, { timeout: 15_000 })
+    expect(current).toHaveTextContent('DEWA')
+    const other = screen.getAllByRole('button', { name: /^(?!.*DEWA)[A-Z0-9]+/ }).find((b) => b.classList.contains('stock-list-row'))!
+    fireEvent.click(other)
+    await waitFor(() => expect((router.state.location.search as { sym?: string }).sym).not.toBe('DEWA'))
+  }, 20_000)
 
   it('رابط التنقّل للصفحة الحالية يحمل حالة النشاط', async () => {
     renderAt('/dividends')

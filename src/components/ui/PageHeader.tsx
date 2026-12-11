@@ -34,16 +34,7 @@ export default function PageHeader({ title, children }: { title: ReactNode; chil
           {stale && (
             <span
               title={`لم تُحدَّث البيانات منذ ${days} يومًا — قد تكون قديمة. تحقّق من مهمة التحديث اليومي.`}
-              style={{
-                marginInlineStart: 8,
-                fontSize: 11.5,
-                fontWeight: 800,
-                color: 'var(--warn)',
-                background: 'color-mix(in srgb, var(--warn) 12%, transparent)',
-                border: '1px solid color-mix(in srgb, var(--warn) 40%, transparent)',
-                borderRadius: 999,
-                padding: '2px 9px',
-              }}
+              className="stale-badge"
             >
               <TriangleAlert size={12} className="ico" aria-hidden /> بيانات قديمة ({days} يوم)
             </span>

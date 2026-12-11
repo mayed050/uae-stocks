@@ -1,0 +1,33 @@
+/* ===== أصناف مستخرَجة من الأنماط المضمّنة (inline) في Dividends.tsx — القيم نفسها دون تغيير ===== */
+.dv-stats { margin-bottom: 16px; }
+
+/* حاسبة الحرية المالية */
+.panel.dv-calc { display: flex; flex-direction: column; gap: 20px; padding: 22px; border: 1px solid var(--line); background: var(--panel); margin-bottom: 30px; border-radius: 18px; }
+.dv-calc-intro { font-size: 13.5px; color: var(--muted); margin: 0; margin-top: -4px; }
+.dv-fields { display: flex; flex-wrap: wrap; gap: 20px; }
+.dv-field { flex: 1 1 200px; }
+.dv-label { display: block; font-size: 12.5px; font-weight: 800; margin-bottom: 8px; color: var(--muted); }
+.dv-input { width: 100%; padding: 10px 14px; background: var(--chip); color: var(--txt); border: 1px solid var(--line); border-radius: 10px; font-size: 16px; font-weight: 700; outline: none; }
+.dv-input:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
+.dv-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-top: 10px; }
+.dv-result { padding: 16px; border-radius: 14px; border: 1px dashed currentColor; }
+.dv-result-good { color: var(--good); background: color-mix(in srgb, var(--good) 5%, transparent); }
+.dv-result-brand { color: var(--brand); background: color-mix(in srgb, var(--brand) 5%, transparent); }
+.dv-result-l { font-size: 13px; color: var(--muted); font-weight: 600; }
+.dv-result-n { font-size: 26px; font-weight: 800; margin-top: 4px; }
+.dv-result-sub { font-size: 11px; color: var(--muted2); margin-top: 2px; }
+
+/* سلة الاستثمار المقترحة */
+.dv-basket { margin-top: 12px; }
+.dv-basket-h { margin: 0 0 10px 0; font-size: 13.5px; color: var(--txt); }
+.cal-sub-hint.dv-basket-hint { margin: 0 0 10px; }
+.dv-basket-table { min-width: 100%; font-size: 12px; }
+.dv-bk-name { font-weight: 700; font-size: 12px; }
+.dv-bk-sym { font-size: 9px; color: var(--muted); margin-inline-start: 4px; }
+.dv-fw6 { font-weight: 600; }
+.dv-fw7 { font-weight: 700; color: var(--txt); }
+.dv-good { color: var(--good); font-weight: 700; }
+
+/* ترويسة جدول التوزيعات الكامل */
+.dv-table-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px; }
+.dv-table-head .sec { margin: 0; }

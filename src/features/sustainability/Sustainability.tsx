@@ -67,8 +67,8 @@ export default function Sustainability({ onOpen }: { onOpen: (s: Stock) => void 
     return (
       <div className="view" role="status" aria-label="جارٍ تحميل البيانات المالية">
         <PageHeader title="استدامة التوزيعات" />
-        <div className="chart-skeleton" style={{ height: 120 }} />
-        <div className="chart-skeleton" style={{ height: 320 }} />
+        <div className="chart-skeleton skel-sm" />
+        <div className="chart-skeleton skel-lg" />
       </div>
     )
   }
@@ -93,7 +93,7 @@ export default function Sustainability({ onOpen }: { onOpen: (s: Stock) => void 
       </div>
 
       <h2 className="sec">
-        <span className="dot" style={{ background: 'var(--warn)' }} /> <AlarmClock size={16} className="ico" aria-hidden /> نوافذ الاستحقاق القريبة
+        <span className="dot warn" /> <AlarmClock size={16} className="ico" aria-hidden /> نوافذ الاستحقاق القريبة
       </h2>
       {soon.length === 0 ? (
         <p className="sus-empty">لا «آخر يوم شراء» معلن أو مشتق خلال الثلاثين يومًا القادمة.</p>
@@ -189,7 +189,7 @@ export default function Sustainability({ onOpen }: { onOpen: (s: Stock) => void 
         </table>
       </div>
 
-      <h2 className="sec"><span className="dot" style={{ background: 'var(--muted)' }} /> المنهجية</h2>
+      <h2 className="sec"><span className="dot muted" /> المنهجية</h2>
       <div className="panel sus-method">
         <ul>
           <li><b>{FACTOR_LABEL.payout}</b> (25): حتى 60% ممتاز، وفوق 100% يعني أن التوزيع يتجاوز صافي الربح.</li>

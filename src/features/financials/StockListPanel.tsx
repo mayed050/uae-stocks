@@ -57,6 +57,7 @@ export default function StockListPanel({
       <input
         type="text"
         className="search-input"
+        aria-label="ابحث في قائمة الأسهم بالرمز أو اسم الشركة"
         placeholder="بحث في الرمز أو اسم الشركة..."
         value={searchQuery}
         onChange={(e) => setSearchQuery(e.target.value)}
@@ -69,33 +70,31 @@ export default function StockListPanel({
           const chg = stock.change ?? null
 
           return (
-            <div
+            <button
+              type="button"
               key={stock.sym}
               onClick={() => onSelect(stock.sym)}
-              className={`stock-list-row ${isActive ? 'active' : ''}`}
+              className={`stock-list-row cell-btn ${isActive ? 'active' : ''}`}
+              aria-current={isActive ? 'true' : undefined}
             >
               <Avatar sym={stock.sym} size={28} />
-              <div style={{ flex: 1 }}>
-                <span style={{ fontWeight: 800, fontSize: '13px', color: 'var(--txt)', display: 'block' }}>{stock.sym}</span>
-                <span style={{ fontSize: '10px', color: 'var(--muted)', fontWeight: 600 }}>{stock.name.split('—')[0]}</span>
+              <div className="fsl-id">
+                <span className="fsl-sym">{stock.sym}</span>
+                <span className="fsl-name">{stock.name.split('—')[0]}</span>
               </div>
-              <div style={{ textAlign: 'left' }}>
-                <span style={{ fontWeight: 700, fontSize: '12px', display: 'block', color: 'var(--txt)' }}>{stock.price?.toFixed(2)}</span>
+              <div className="fsl-q">
+                <span className="fsl-price">{stock.price?.toFixed(2)}</span>
                 {/* السمة dir لا خاصية direction: الأخيرة لا تعزل نصًا داخل عنصر سطري فتنتقل الإشارة إلى طرفه */}
-                <span dir="ltr" style={{
-                  fontSize: '9.5px',
-                  fontWeight: 800,
-                  color: chg == null || chg === 0 ? 'var(--muted)' : chg > 0 ? 'var(--good)' : 'var(--bad)',
-                }}>
+                <span dir="ltr" className={'fsl-chg' + (chg == null || chg === 0 ? '' : chg > 0 ? ' up' : ' down')}>
                   {chg == null ? '—' : `${chg > 0 ? '+' : ''}${chg.toFixed(2)}%`}
                 </span>
               </div>
-            </div>
+            </button>
           )
         })}
 
         {filteredStocks.length === 0 && (
-          <div style={{ textAlign: 'center', padding: '16px', color: 'var(--muted)', fontSize: '12px' }}>لا توجد أسهم تطابق البحث.</div>
+          <div className="fsl-empty">لا توجد أسهم تطابق البحث.</div>
         )}
       </div>
     </div>
