@@ -9,6 +9,7 @@
 import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
+import { DFM_DIVIDENDS_URL, parseDfmDividends, applyOfficialDfm, dfmCode } from './official.mjs'
 import { num, isoDate, sessionDate, TV_COLS, TV_SCAN_URL, parseTvRow, applyQuote, INDEX_TICKERS, toIndexQuote, mergeDividend, staleStocks, stockKey, discoverStocks } from './lib.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
@@ -181,7 +182,32 @@ async function main() {
     console.warn(`… جلب المؤشرات فشل: ${e.message}`)
   }
 
-  writeReview(staleStocks(data.stocks), divChanges, divConflicts, discovered)
+  // 6) التواريخ الرسمية لأسهم دبي (جدول ملخص التوزيعات في موقع السوق) — غير حاسم: عند الفشل تبقى البيانات كما هي.
+  //    الرسمي يُكمل آخر يوم شراء وإغلاق السجل، ويصحّح الآلي، ويُزيل «يلزم التحقق» عمّا طابقه؛ ولا يطغى على اليدوي.
+  const officialConflicts = []
+  try {
+    const r = await fetch(DFM_DIVIDENDS_URL, { headers: { 'User-Agent': UA, Accept: 'text/html', 'Accept-Language': 'en' } })
+    if (!r.ok) throw new Error(`HTTP ${r.status}`)
+    const rows = parseDfmDividends(await r.text())
+    if (rows.length === 0) throw new Error('لا صفوف في الجدول (تغيّر شكل الصفحة؟)')
+    const byCode = Object.groupBy(rows, (x) => x.code)
+    let filled = 0, verified = 0
+    for (const s of data.stocks) {
+      const own = byCode[dfmCode(s)]
+      if (!own) continue
+      const before = s.div.auto?.fields.length ?? 0
+      const m = applyOfficialDfm(s.div, own, today)
+      s.div = m.div
+      filled += m.changes.filter((c) => c.kind === 'filled').length
+      verified += before - (s.div.auto?.fields.length ?? 0)
+      m.conflicts.forEach((c) => officialConflicts.push({ s, ...c }))
+    }
+    console.log(`✓ سوق دبي (رسمي): ${rows.length} صفًّا — أُكمل ${filled} تاريخًا، وتأكّد ${verified} حقلًا آليًا، و${officialConflicts.length} تعارضًا`)
+  } catch (e) {
+    console.warn(`… جدول توزيعات سوق دبي تعذّر: ${e.message} — بقيت التواريخ كما هي`)
+  }
+
+  writeReview(staleStocks(data.stocks), divChanges, divConflicts, discovered, officialConflicts)
 
   data.lastUpdated = new Date().toISOString()
   data.source = ok > 0 ? 'tradingview+yahoo' : 'manual'
@@ -198,7 +224,7 @@ async function main() {
 /** يكتب تقرير المراجعة البشرية (Markdown) — فارغ إن لم يكن هناك ما يُراجع. */
 const FIELD_AR = { exd: 'تاريخ الاستبعاد', pay: 'تاريخ الدفع', ps: 'مبلغ التوزيع', nextExd: 'استبعاد الشريحة القادمة' }
 
-function writeReview(staleList, changes, conflicts, discovered = []) {
+function writeReview(staleList, changes, conflicts, discovered = [], officialConflicts = []) {
   const name = (s) => `${s.name.split('—')[0].trim()} (${s.sym})`
   const out = []
   const autoCount = changes.filter((c) => c.s.auto).length
@@ -213,6 +239,12 @@ function writeReview(staleList, changes, conflicts, discovered = []) {
     out.push('### تعارضات: أُبقيت القيمة اليدوية — يُرجى التحقق من الإفصاح الرسمي', '',
       '| السهم | الحقل | اليدوي (معروض) | TradingView |', '|---|---|---|---|',
       ...conflicts.map((c) => `| ${name(c.s)} | ${FIELD_AR[c.field] ?? c.field} | ${c.manual} | ${c.auto} |`), '')
+  }
+  if (officialConflicts.length) {
+    out.push('### تعارض مع جدول سوق دبي الرسمي: أُبقيت القيمة اليدوية — صحّحها في data.json إن كان الرسمي هو الصحيح', '',
+      '| السهم | الحقل | اليدوي (معروض) | سوق دبي |', '|---|---|---|---|',
+      ...officialConflicts.map((c) => `| ${name(c.s)} | ${FIELD_AR[c.field] ?? c.field} | ${c.manual} | ${c.official} |`), '',
+      `المصدر: ${DFM_DIVIDENDS_URL}`, '')
   }
   if (discovered.length) {
     out.push(`### أسهم أُضيفت آليًا إلى التغطية (${discovered.length}) — «غير مصنّفة» وبياناتها آلية بالكامل`, '',
