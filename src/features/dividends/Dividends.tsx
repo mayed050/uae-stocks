@@ -118,9 +118,9 @@ export default function Dividends({ onOpen }: { onOpen: (s: Stock) => void }) {
 
       {/* شريط ملخّص التقويم */}
       <div className="stats dv-stats">
-        <StatCard color="var(--brand)" value={summary.total} label={`إجمالي تواريخ ${year}`} sub={`استبعاد ${summary.exTotal} · دفع ${summary.payTotal}`} />
-        <StatCard color="var(--warn)" value={summary.within7} label="قادمة خلال 7 أيام" sub="استبعاد أو دفع" />
-        <StatCard color="var(--good)" value={summary.thisMonth} label="تواريخ الشهر الحالي" sub={summary.currentMonth >= 0 ? MONTHS_AR[summary.currentMonth] : 'خارج السنة'} />
+        <StatCard value={summary.total} label={`إجمالي تواريخ ${year}`} sub={`استبعاد ${summary.exTotal} · دفع ${summary.payTotal}`} />
+        <StatCard color={summary.within7 > 0 ? 'var(--warn)' : undefined} value={summary.within7} label="قادمة خلال 7 أيام" sub="استبعاد أو دفع" />
+        <StatCard value={summary.thisMonth} label="تواريخ الشهر الحالي" sub={summary.currentMonth >= 0 ? MONTHS_AR[summary.currentMonth] : 'خارج السنة'} />
       </div>
 
       <div className="cal-legend">

@@ -1,6 +1,6 @@
 /* صفحة الشروط وإخلاء المسؤولية — عمود نصي بعرض قراءة مريح */
 .legal{max-width:760px; line-height:1.9}
-.legal h2{font-size:17px; font-weight:800; margin:0 0 6px; color:var(--txt)}
+.legal h2{font-size:var(--fs-lg); font-weight:800; margin:0 0 6px; color:var(--txt)}
 .legal p{margin:0 0 10px}
 .legal ul{list-style:disc; margin:0 0 10px; padding-inline-start:20px}
 .legal ul li::marker{color:var(--muted2)}

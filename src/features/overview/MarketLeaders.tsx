@@ -55,7 +55,7 @@ export default function MarketLeaders({
             <Avatar sym={stock.sym} size={26} />
             <span style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.3, textAlign: 'right', minWidth: 0 }}>
               <span style={{ fontWeight: 800, fontSize: 12.5, color: 'var(--txt)' }}>{stock.name.split('—')[0]}</span>
-              <span style={{ fontSize: 10.5, color: 'var(--muted)' }}>{stock.sym}</span>
+              <span style={{ fontSize: 11, color: 'var(--muted)' }}>{stock.sym}</span>
             </span>
             <span className="o-lead-right"><span className={badge}>{value}</span></span>
           </button>

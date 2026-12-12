@@ -7,7 +7,7 @@ export type ViewPath = '/' | '/screener' | '/dividends' | '/financials' | '/comp
 /** عناصر التنقّل — مصدر واحد للمسارات والشريط الجانبي (label) والشريط السفلي للجوال (short). */
 export const NAV: { v: View; to: ViewPath; label: string; short: string; icon: LucideIcon }[] = [
   { v: 'overview', to: '/', label: 'نظرة عامة', short: 'الرئيسية', icon: LayoutDashboard },
-  { v: 'screener', to: '/screener', label: 'مستكشف الأسهم', short: 'المستكشف', icon: Search },
+  { v: 'screener', to: '/screener', label: 'مستكشف الأسهم', short: 'الأسهم', icon: Search },
   { v: 'dividends', to: '/dividends', label: 'التوزيعات', short: 'التوزيعات', icon: Banknote },
   { v: 'sustainability', to: '/sustainability', label: 'استدامة التوزيعات', short: 'الاستدامة', icon: ShieldCheck },
   { v: 'financials', to: '/financials', label: 'النتائج المالية', short: 'النتائج', icon: ChartLine },
