@@ -18,11 +18,12 @@ test('التنقّل بين الصفحات من شريط التنقّل', async 
   await expect(page).toHaveURL(/#\/portfolio/)
 })
 
-test('رابط مباشر يفتح بطاقة السهم ويُغلق بـ Escape', async ({ page }) => {
+test('رابط مباشر يفتح بطاقة السهم مع سجل التوزيعات ويُغلق بـ Escape', async ({ page }) => {
   await page.goto('./#/?stock=DEWA')
   const dialog = page.getByRole('dialog')
   await expect(dialog).toBeVisible({ timeout: 15_000 })
   await expect(dialog.getByText('ديوا').first()).toBeVisible()
+  await expect(dialog.getByText('سجل التوزيعات')).toBeVisible()
   await page.keyboard.press('Escape')
   await expect(dialog).toBeHidden()
   await expect(page).not.toHaveURL(/stock=/)
