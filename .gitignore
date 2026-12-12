@@ -25,3 +25,5 @@ dist-ssr
 
 # تقرير مراجعة خط البيانات (يُنشر في Issue)
 review.md
+test-results/
+playwright-report/
