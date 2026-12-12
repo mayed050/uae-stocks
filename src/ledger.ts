@@ -51,7 +51,7 @@ export function computeLedger(holdings: Holding[], archive: Record<string, Divid
         percentOnly.push({ sym: h.sym, exd: e.exd, ps: e.ps })
         continue
       }
-      rows.push({ sym: h.sym, exd: e.exd, pay: e.pay, ps: e.ps, aed: e.aed, shares: h.shares, amount: e.aed * h.shares, official: e.src === 'dfm' })
+      rows.push({ sym: h.sym, exd: e.exd, pay: e.pay, ps: e.ps, aed: e.aed, shares: h.shares, amount: e.aed * h.shares, official: e.src !== 'site' })
     }
   }
   rows.sort((a, b) => b.pay.localeCompare(a.pay))

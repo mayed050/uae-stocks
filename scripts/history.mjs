@@ -34,11 +34,11 @@ export function eventsFromDiv(div) {
   return out
 }
 
-/** أحداث من صفوف جدول سوق دبي الرسمي (parseDfmDividends). */
-export function eventsFromDfmRows(rows) {
+/** أحداث من صفوف جدول رسمي (parseDfmDividends / parseAdxDividends). src: dfm أو adx. */
+export function eventsFromOfficialRows(rows, src = 'dfm') {
   return rows.map((r) => ({
     exd: r.exd, led: r.ledValid ? r.led : null, rec: r.rec && r.rec >= r.exd ? r.rec : null, pay: r.pay ?? null, agm: r.agm ?? null,
-    ps: r.amount?.text ?? null, aed: r.amount?.aed ?? null, src: 'dfm', url: r.url ?? null, verified: true,
+    ps: r.amount?.text ?? null, aed: r.amount?.aed ?? null, src, url: r.url ?? null, verified: true,
   }))
 }
 
@@ -61,12 +61,12 @@ export function mergeEvents(list, incoming) {
       continue
     }
     const before = JSON.stringify(same)
-    const official = ev.src === 'dfm'
-    const wasOfficial = same.src === 'dfm'
+    const official = ev.src !== 'site'
+    const wasOfficial = same.src !== 'site'
     if (official && !wasOfficial) {
       // الرسمي يحلّ محل قيم المنصة، ويُبقي ما ليس عنده
       for (const f of ['exd', ...FIELDS]) if (ev[f] != null) same[f] = ev[f]
-      same.src = 'dfm'
+      same.src = ev.src
     } else {
       for (const f of FIELDS) if (same[f] == null && ev[f] != null) same[f] = ev[f]
     }
@@ -78,15 +78,15 @@ export function mergeEvents(list, incoming) {
 }
 
 /**
- * يحدّث الأرشيف كله: أحداث المنصة لكل سهم، وصفوف سوق دبي لمن يطابق رمزه.
- * store: { updated, events: { SYM: [...] } }؛ dfmBySym: { SYM: rows }. يُرجع { store, added, updated }.
+ * يحدّث الأرشيف كله: أحداث المنصة لكل سهم، والصفوف الرسمية لمن يطابق رمزه.
+ * store: { updated, events: { SYM: [...] } }؛ officialBySym: { SYM: rows }. يُرجع { store, added, updated }.
  */
-export function updateArchive(store, stocks, dfmBySym, nowIso) {
+export function updateArchive(store, stocks, officialBySym, nowIso, src = 'dfm') {
   const events = { ...(store?.events ?? {}) }
   let added = 0
   let updated = 0
   for (const s of stocks) {
-    const incoming = [...eventsFromDfmRows(dfmBySym[s.sym] ?? []), ...eventsFromDiv(s.div)]
+    const incoming = [...eventsFromOfficialRows(officialBySym[s.sym] ?? [], src), ...eventsFromDiv(s.div)]
     if (!incoming.length && !events[s.sym]) continue
     const m = mergeEvents(events[s.sym] ?? [], incoming)
     if (m.list.length) events[s.sym] = m.list
@@ -96,3 +96,6 @@ export function updateArchive(store, stocks, dfmBySym, nowIso) {
   const sorted = Object.fromEntries(Object.keys(events).sort().map((k) => [k, events[k]]))
   return { store: { updated: nowIso, events: sorted }, added, updated }
 }
+
+/** توافق مع الاستدعاءات القائمة. */
+export const eventsFromDfmRows = (rows) => eventsFromOfficialRows(rows, 'dfm')

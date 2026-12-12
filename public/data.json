@@ -1232,23 +1232,26 @@
       "div": {
         "ps": "4.5 فلس",
         "yld": "~4.8%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-17",
         "exd": "2026-11-18",
-        "rec": null,
+        "rec": "2026-11-19",
         "pay": "2026-12-08",
-        "agm": null,
+        "agm": "2026-11-09",
         "freq": "ربعي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.175
+        "ttmPs": 0.175,
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCGAS&secCode=ADNOCGAS&date=2026-11-09",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
+        }
       },
       "change": -1.62,
       "open": 3.7,
@@ -1279,23 +1282,26 @@
       "div": {
         "ps": "5.1 فلس",
         "yld": "~6.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-12",
         "exd": "2026-11-13",
-        "rec": null,
+        "rec": "2026-11-16",
         "pay": "2026-12-01",
-        "agm": null,
+        "agm": "2026-11-06",
         "freq": "ربعي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.2584
+        "ttmPs": 0.2584,
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDIST&secCode=ADNOCDIST&date=2026-11-06",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
+        }
       },
       "change": 0.49,
       "open": 4.11,
@@ -1326,23 +1332,26 @@
       "div": {
         "ps": "8 فلس",
         "yld": "~4.2%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-03",
         "exd": "2026-11-04",
-        "rec": null,
+        "rec": "2026-11-05",
         "pay": "2026-11-25",
-        "agm": null,
+        "agm": "2026-10-26",
         "freq": "ربعي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.2582
+        "ttmPs": 0.2582,
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDRILL&secCode=ADNOCDRILL&date=2026-10-26",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
+        }
       },
       "change": 0,
       "open": 6.1,
@@ -1555,23 +1564,26 @@
       "div": {
         "ps": "4.2 فلس",
         "yld": "~1.9%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-19",
         "exd": "2026-11-20",
-        "rec": null,
+        "rec": "2026-11-23",
         "pay": "2026-12-09",
-        "agm": null,
+        "agm": "2026-11-11",
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.1633
+        "ttmPs": 0.1633,
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCLS&secCode=ADNOCLS&date=2026-11-11",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
+        }
       },
       "change": -2.31,
       "open": 8.65,
@@ -2275,22 +2287,25 @@
       "div": {
         "ps": "2.7 فلس",
         "yld": "~10.3%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-06",
         "exd": "2026-10-07",
-        "rec": null,
+        "rec": "2026-10-08",
         "pay": "2026-10-27",
-        "agm": null,
+        "agm": "2026-09-28",
         "freq": null,
         "ttmPs": 0.067,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNHC&secCode=ADNHC&date=2026-09-28",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
         }
       },
       "change": 0.62,
@@ -2754,22 +2769,25 @@
       "div": {
         "ps": "2.8 فلس",
         "yld": "~3.5%",
-        "lastEnt": null,
+        "lastEnt": "2026-11-17",
         "exd": "2026-11-18",
-        "rec": null,
+        "rec": "2026-11-19",
         "pay": "2026-12-08",
-        "agm": null,
+        "agm": "2026-11-09",
         "freq": null,
         "ttmPs": 0.056,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=AGILITY&secCode=AGILITY&date=2026-11-09",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
         }
       },
       "change": 0,
@@ -5225,20 +5243,23 @@
       "div": {
         "ps": "6.5 فلس",
         "yld": null,
-        "lastEnt": null,
+        "lastEnt": "2026-10-15",
         "exd": "2026-10-16",
-        "rec": null,
+        "rec": "2026-10-19",
         "pay": "2026-10-31",
-        "agm": null,
+        "agm": "2026-10-08",
         "freq": null,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps"
           ]
+        },
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ALPHADATA&secCode=ALPHADATA&date=2026-10-08",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
         }
       },
       "change": -2.03,
@@ -5398,22 +5419,25 @@
       "div": {
         "ps": "6.7 فلس",
         "yld": "~5.4%",
-        "lastEnt": null,
+        "lastEnt": "2026-10-07",
         "exd": "2026-10-08",
-        "rec": null,
+        "rec": "2026-10-09",
         "pay": "2026-10-29",
-        "agm": null,
+        "agm": "2026-09-29",
         "freq": null,
         "ttmPs": 0.1267,
         "auto": {
           "src": "tradingview",
           "asof": "2026-12-12",
           "fields": [
-            "exd",
-            "pay",
             "ps",
             "yld"
           ]
+        },
+        "src": {
+          "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=FERTIGLB&secCode=FERTIGLB&date=2026-09-29",
+          "label": "الجمعية العمومية على موقع سوق أبوظبي",
+          "asof": "2026-12-12"
         }
       },
       "change": -0.84,

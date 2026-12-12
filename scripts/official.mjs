@@ -1,14 +1,20 @@
 // توزيعات الأرباح من المصدر الرسمي: جدول «ملخص توزيعات الأرباح» في موقع سوق دبي المالي.
 // دوال نقية (لا شبكة ولا ملفات) لتُختبر — الجلب في update-data.mjs.
 //
-// لماذا سوق دبي وحده؟ فحصٌ من خوادم GitHub (probe.yml): صفحة سوق دبي تُجيب 200 بالجدول كاملًا في HTML
-// المولَّد على الخادم، وصفحة سوق أبوظبي تُجيب 403 لخوادم مراكز البيانات.
+// سوق دبي يُجلب في التحديث اليومي على GitHub (صفحته تُجيب 200 بالجدول كاملًا). سوق أبوظبي يُجيب 403
+// لخوادم مراكز البيانات، فتجلبه مهمة مجدولة بـ Firecrawl ثم تطبّقه scripts/apply-adx.mjs بالمنطق نفسه.
 
 import { stockKey } from './lib.mjs'
 
 export const DFM_DIVIDENDS_URL = 'https://www.dfm.ae/investing/services/dividends-distribution-summary'
 export const DFM_SOURCE_LABEL = 'ملخص توزيعات الأرباح — سوق دبي المالي'
-const DISCLOSURE_LABEL = 'إفصاح الشركة على موقع سوق دبي المالي'
+export const ADX_DIVIDENDS_URL = 'https://www.adx.ae/en/investors/investors-information/dividend-distribution'
+
+/** مصدر رسمي: رابط الجدول، وتسمية الجدول، وتسمية الرابط الخاص بالحدث. */
+export const SOURCES = {
+  dfm: { url: DFM_DIVIDENDS_URL, label: DFM_SOURCE_LABEL, rowLabel: 'إفصاح الشركة على موقع سوق دبي المالي' },
+  adx: { url: ADX_DIVIDENDS_URL, label: 'توزيعات الأرباح — سوق أبوظبي للأوراق المالية', rowLabel: 'الجمعية العمومية على موقع سوق أبوظبي' },
+}
 
 const DAY = 86400000
 const days = (a, b) => Math.round((Date.parse(a) - Date.parse(b)) / DAY)
@@ -73,8 +79,43 @@ export function parseDfmDividends(html) {
 
 /** رمز السهم في سوق دبي (MASHREQ ← MASQ عبر حقل tradingview)، أو null لسهم أبوظبي. */
 export const dfmCode = (s) => (s.ex === 'DFM' ? stockKey(s).replace(/^DFM-/, '') : null)
+/** رمز السهم في سوق أبوظبي، أو null لسهم دبي. */
+export const adxCode = (s) => (s.ex === 'ADX' ? stockKey(s).replace(/^ADX-/, '') : null)
 
-const srcOf = (row, today) => ({ url: row.url ?? DFM_DIVIDENDS_URL, label: row.url ? DISCLOSURE_LABEL : DFM_SOURCE_LABEL, asof: today })
+/**
+ * صفوف جدول «Dividend Distribution» في موقع سوق أبوظبي (آخر الإعلانات). الخلايا بلا data-label، فتُربط
+ * الأعمدة بأسماء صف الترويسة. **المبلغ لا يُعتمد**: الجدول يقرّبه إلى منزلتين (5.1425 فلس ← 0.05)، فيُترك
+ * لمصدر أدق — التواريخ وحدها تُؤخذ.
+ */
+export function parseAdxDividends(html) {
+  const trs = [...html.matchAll(/<tr[^>]*>([\s\S]*?)<\/tr>/g)].map((m) => [...m[1].matchAll(/<t[dh][^>]*>([\s\S]*?)<\/t[dh]>/g)].map((c) => c[1]))
+  const head = trs.find((cells) => cells.some((c) => /Last Date Participate/i.test(strip(c))))
+  if (!head) return []
+  const col = (re) => head.findIndex((c) => re.test(strip(c)))
+  const ix = { co: col(/^Company/i), agm: col(/Meeting/i), led: col(/Last Date Participate/i), exd: col(/^Ex Date/i), rec: col(/Registry/i), pay: col(/Payment/i) }
+  if (Object.values(ix).some((i) => i < 0)) return []
+  const rows = []
+  for (const cells of trs) {
+    if (cells === head || cells.length < head.length) continue
+    const href = /href="(https:\/\/[^"]+)"/.exec(cells[ix.co])?.[1]?.replace(/&amp;/g, '&') ?? null
+    const row = {
+      code: strip(cells[ix.co]),
+      agm: dmyToIso(strip(cells[ix.agm])),
+      led: dmyToIso(strip(cells[ix.led])),
+      exd: dmyToIso(strip(cells[ix.exd])),
+      rec: dmyToIso(strip(cells[ix.rec])),
+      pay: dmyToIso(strip(cells[ix.pay])),
+      amount: null,
+      url: href,
+    }
+    if (!row.code || !row.exd) continue
+    row.ledValid = Boolean(row.led && row.led < row.exd && days(row.exd, row.led) <= 5)
+    rows.push(row)
+  }
+  return rows
+}
+
+const srcOf = (row, today, source) => ({ url: row.url ?? source.url, label: row.url ? source.rowLabel : source.label, asof: today })
 
 /**
  * يدمج صفوف سوق دبي الرسمية لسهم واحد في سجل توزيعه. الرسمي يعلو على الآلي (TradingView) ولا يطغى على اليدوي:
@@ -84,7 +125,7 @@ const srcOf = (row, today) => ({ url: row.url ?? DFM_DIVIDENDS_URL, label: row.u
  * - حدث رسمي قادم: يُكتب في خانة الشريحة القادمة ما لم يكن فيها قادم يدوي مختلف.
  * يُرجع { div, changes, conflicts }.
  */
-export function applyOfficialDfm(div, rows, today) {
+export function applyOfficial(div, rows, today, source = SOURCES.dfm) {
   const out = { ...div }
   const changes = []
   const conflicts = []
@@ -122,7 +163,7 @@ export function applyOfficialDfm(div, rows, today) {
       if (out.exd === match.exd) auto.delete('exd')
       if (match.pay && out.pay === match.pay) auto.delete('pay')
       if (match.amount?.aed != null) auto.delete('ps')
-      if (!out.src) out.src = srcOf(match, today)
+      if (!out.src) out.src = srcOf(match, today, source)
     }
   } else {
     // 2) حدث رسمي أحدث من الأخير المعروض ومضى تاريخه
@@ -130,9 +171,10 @@ export function applyOfficialDfm(div, rows, today) {
     if (newer) {
       if (!out.exd || auto.has('exd')) {
         Object.assign(out, { exd: newer.exd, pay: newer.pay, lastEnt: null, rec: null, agm: null })
-        if (newer.amount) out.ps = newer.amount.text
+        // مصدر بلا مبلغ موثوق (سوق أبوظبي): لا يبقى مبلغ الحدث السابق منسوبًا إلى الجديد
+        out.ps = newer.amount ? newer.amount.text : null
         ;['exd', 'pay', 'ps'].forEach((f) => auto.delete(f))
-        out.src = srcOf(newer, today)
+        out.src = srcOf(newer, today, source)
         fill(newer)
         changes.push({ kind: 'new', field: 'exd', value: newer.exd })
       } else {
@@ -160,3 +202,6 @@ export function applyOfficialDfm(div, rows, today) {
   else delete out.auto
   return { div: out, changes, conflicts }
 }
+
+/** توافق مع الاستدعاءات القائمة: الدمج بمصدر سوق دبي. */
+export const applyOfficialDfm = (div, rows, today) => applyOfficial(div, rows, today, SOURCES.dfm)
