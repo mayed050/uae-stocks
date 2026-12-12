@@ -10,6 +10,9 @@ import './index.css'
 import { RouterProvider } from '@tanstack/react-router'
 import { createAppRouter } from './router'
 import { AppProviders } from './store'
+import { installErrorLog } from './errorLog'
+
+installErrorLog()
 
 const router = createAppRouter()
 
@@ -34,3 +37,12 @@ createRoot(document.getElementById('root')!).render(
     </AppProviders>
   </StrictMode>,
 )
+
+// العمل بلا اتصال: في نسخة النشر فقط (في التطوير يتعارض التخزين مع التحديث الفوري للملفات).
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register(`${import.meta.env.BASE_URL}sw.js`, { scope: import.meta.env.BASE_URL }).catch(() => {
+      // متصفح يمنع Service Worker (تصفح خاص مثلًا): تعمل المنصة كالمعتاد بلا وضع عدم الاتصال
+    })
+  })
+}
