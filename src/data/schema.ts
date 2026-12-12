@@ -136,3 +136,22 @@ export const HoldingsSchema = z.array(
     cost: z.optional(z.number().check(z.nonnegative())), // الحيازات القديمة بلا تكلفة تُرحَّل: التكلفة = المبلغ
   }),
 )
+
+/** حدث توزيع واحد في الأرشيف التاريخي. src: dfm = جدول سوق دبي الرسمي، site = سجل المنصة (data.json). */
+export const DividendEventSchema = z.object({
+  exd: isoDate,
+  led: nullable(isoDate),
+  rec: nullable(isoDate),
+  pay: nullable(isoDate),
+  agm: nullable(isoDate),
+  ps: nullable(z.string()),
+  aed: nullable(z.number().check(z.nonnegative())), // المبلغ بالدرهم؛ null حين يُعلن نسبةً من القيمة الاسمية
+  src: z.enum(['dfm', 'site']),
+  url: nullable(z.string().check(z.regex(/^https:\/\//))),
+  verified: z.boolean(),
+})
+/** أرشيف التوزيعات (dividends-history.json): يتراكم يوميًا ولا يُحذف منه — الرمز → أحداث من الأحدث للأقدم. */
+export const DividendArchiveSchema = z.object({
+  updated: z.iso.datetime(),
+  events: z.record(z.string(), z.array(DividendEventSchema)),
+})

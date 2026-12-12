@@ -10,6 +10,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs'
 import { dirname, resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { DFM_DIVIDENDS_URL, parseDfmDividends, applyOfficialDfm, dfmCode } from './official.mjs'
+import { updateArchive } from './history.mjs'
 import { num, isoDate, sessionDate, TV_COLS, TV_SCAN_URL, parseTvRow, applyQuote, INDEX_TICKERS, toIndexQuote, mergeDividend, staleStocks, stockKey, discoverStocks } from './lib.mjs'
 
 const __dirname = dirname(fileURLToPath(import.meta.url))
@@ -18,6 +19,7 @@ const OUT = resolve(ROOT, 'public/data.json')
 const SEED = resolve(ROOT, 'src/data/seed.json')
 // تقرير المراجعة البشرية (غير مُلتزَم): يُنشر في Issue من سير العمل على main
 const REVIEW = resolve(ROOT, 'review.md')
+const ARCHIVE = resolve(ROOT, 'public/dividends-history.json')
 
 const UA =
   'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'
@@ -185,6 +187,7 @@ async function main() {
   // 6) التواريخ الرسمية لأسهم دبي (جدول ملخص التوزيعات في موقع السوق) — غير حاسم: عند الفشل تبقى البيانات كما هي.
   //    الرسمي يُكمل آخر يوم شراء وإغلاق السجل، ويصحّح الآلي، ويُزيل «يلزم التحقق» عمّا طابقه؛ ولا يطغى على اليدوي.
   const officialConflicts = []
+  const dfmBySym = {} // للأرشيف التاريخي: الرمز ← صفوف سوق دبي الرسمية
   try {
     const r = await fetch(DFM_DIVIDENDS_URL, { headers: { 'User-Agent': UA, Accept: 'text/html', 'Accept-Language': 'en' } })
     if (!r.ok) throw new Error(`HTTP ${r.status}`)
@@ -195,6 +198,7 @@ async function main() {
     for (const s of data.stocks) {
       const own = byCode[dfmCode(s)]
       if (!own) continue
+      dfmBySym[s.sym] = own
       const before = s.div.auto?.fields.length ?? 0
       const m = applyOfficialDfm(s.div, own, today)
       s.div = m.div
@@ -208,6 +212,16 @@ async function main() {
   }
 
   writeReview(staleStocks(data.stocks), divChanges, divConflicts, discovered, officialConflicts)
+
+  // 7) الأرشيف التاريخي للتوزيعات: يتراكم ولا يُحذف منه — أحداث المنصة وصفوف سوق دبي الرسمية
+  try {
+    const prev = existsSync(ARCHIVE) ? JSON.parse(readFileSync(ARCHIVE, 'utf8')) : null
+    const a = updateArchive(prev, data.stocks, dfmBySym, new Date().toISOString())
+    writeFileSync(ARCHIVE, JSON.stringify(a.store, null, 1) + '\n', 'utf8')
+    console.log(`✓ أرشيف التوزيعات: +${a.added} حدثًا جديدًا، و${a.updated} حدثًا اكتمل — ${Object.keys(a.store.events).length} سهمًا`)
+  } catch (e) {
+    console.warn(`… أرشيف التوزيعات تعذّر تحديثه: ${e.message} — بقي كما هو`)
+  }
 
   data.lastUpdated = new Date().toISOString()
   data.source = ok > 0 ? 'tradingview+yahoo' : 'manual'

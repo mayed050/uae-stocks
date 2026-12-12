@@ -1,0 +1,1613 @@
+{
+ "updated": "2026-12-12T10:48:26.494Z",
+ "events": {
+  "ADAVIATION": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-11",
+    "agm": null,
+    "ps": "30 فلس",
+    "aed": 0.3,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADCB": [
+   {
+    "exd": "2026-03-12",
+    "led": null,
+    "rec": "2026-03-13",
+    "pay": "2026-04-02",
+    "agm": "2026-03-03",
+    "ps": "0.63 درهم",
+    "aed": 0.63,
+    "src": "site",
+    "url": null,
+    "verified": true
+   }
+  ],
+  "ADIB": [
+   {
+    "exd": "2026-03-13",
+    "led": "2026-03-12",
+    "rec": "2026-03-16",
+    "pay": "2026-04-03",
+    "agm": "2026-03-04",
+    "ps": "97.05 فلس",
+    "aed": 0.9704999999999999,
+    "src": "site",
+    "url": "https://www.adib.ae/-/media/project/adib/adibsite/docs/investor-relations/agm/2026/agm-invitation.pdf",
+    "verified": true
+   }
+  ],
+  "ADNH": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-11",
+    "agm": null,
+    "ps": "3 فلس",
+    "aed": 0.03,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADNHC": [
+   {
+    "exd": "2026-10-07",
+    "led": null,
+    "rec": null,
+    "pay": "2026-10-27",
+    "agm": null,
+    "ps": "2.7 فلس",
+    "aed": 0.027000000000000003,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADNIC": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-09",
+    "agm": null,
+    "ps": "0.47 درهم (47%)",
+    "aed": null,
+    "src": "site",
+    "url": "https://adnic.ae/-/adnic-shareholders-approve-cash-dividends-of-47-at-the-annual-general-meeting",
+    "verified": false
+   }
+  ],
+  "ADNOCDIST": [
+   {
+    "exd": "2026-11-13",
+    "led": null,
+    "rec": null,
+    "pay": "2026-12-01",
+    "agm": null,
+    "ps": "5.1 فلس",
+    "aed": 0.051,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADNOCDRILL": [
+   {
+    "exd": "2026-11-04",
+    "led": null,
+    "rec": null,
+    "pay": "2026-11-25",
+    "agm": null,
+    "ps": "8 فلس",
+    "aed": 0.08,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADNOCGAS": [
+   {
+    "exd": "2026-11-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-12-08",
+    "agm": null,
+    "ps": "4.5 فلس",
+    "aed": 0.045,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADNOCLS": [
+   {
+    "exd": "2026-11-20",
+    "led": null,
+    "rec": null,
+    "pay": "2026-12-09",
+    "agm": null,
+    "ps": "4.2 فلس",
+    "aed": 0.042,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ADSB": [
+   {
+    "exd": "2026-05-06",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-26",
+    "agm": null,
+    "ps": "19 فلس",
+    "aed": 0.19,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "AGILITY": [
+   {
+    "exd": "2026-11-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-12-08",
+    "agm": null,
+    "ps": "2.8 فلس",
+    "aed": 0.027999999999999997,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "AGTHIA": [
+   {
+    "exd": "2026-09-25",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "11.8 فلس",
+    "aed": 0.11800000000000001,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "AIRARABIA": [
+   {
+    "exd": "2026-03-18",
+    "led": "2026-03-17",
+    "rec": "2026-03-23",
+    "pay": "2026-04-10",
+    "agm": "2026-03-12",
+    "ps": "30% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/efsah/2026/Mar/12/ebd3f406-b575-4447-b87e-69fd53196a1f/Disclosing%20AGM%20Minut.pdf",
+    "verified": true
+   }
+  ],
+  "AJMANBANK": [
+   {
+    "exd": "2026-03-12",
+    "led": "2026-03-11",
+    "rec": "2026-03-13",
+    "pay": "2026-03-24",
+    "agm": "2026-03-03",
+    "ps": "9.18 فلس",
+    "aed": 0.09179999999999999,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/3/f5e67cd1-b138-4e62-8bd5-6f3b8f5cb729/AJMANBANK%20GARES%2003%200.pdf",
+    "verified": true
+   }
+  ],
+  "ALAIN": [
+   {
+    "exd": "2026-05-01",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "2.00 درهم",
+    "aed": 2,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ALANSARI": [
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-17",
+    "agm": "2026-03-26",
+    "ps": "1.98 فلس",
+    "aed": 0.019799999999999998,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/26/abc86f75-8afb-4363-b25f-581370834a2d/AAFS%20%20AGM%20Resolution.pdf",
+    "verified": true
+   }
+  ],
+  "ALDAR": [
+   {
+    "exd": "2026-04-10",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "20.5 فلس",
+    "aed": 0.205,
+    "src": "site",
+    "url": "https://www.aldar.com/en/news-and-media/aldar-q1-fy-2026-financial-results",
+    "verified": false
+   }
+  ],
+  "ALEC": [
+   {
+    "exd": "2026-10-23",
+    "led": "2026-10-22",
+    "rec": "2026-10-26",
+    "pay": "2026-10-29",
+    "agm": "2026-10-14",
+    "ps": "2 فلس",
+    "aed": 0.02,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-02",
+    "led": "2026-04-01",
+    "rec": "2026-04-03",
+    "pay": "2026-04-24",
+    "agm": "2026-03-24",
+    "ps": null,
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/25/7d2f0e89-a2b6-421e-9b4c-f73943c36b56/AGM%20Iresult%20Ar.Pdf.pdf",
+    "verified": true
+   }
+  ],
+  "ALEFEDT": [
+   {
+    "exd": "2026-08-14",
+    "led": null,
+    "rec": null,
+    "pay": "2026-09-02",
+    "agm": null,
+    "ps": "3 فلس",
+    "aed": 0.03,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ALPHADATA": [
+   {
+    "exd": "2026-10-16",
+    "led": null,
+    "rec": null,
+    "pay": "2026-10-31",
+    "agm": null,
+    "ps": "6.5 فلس",
+    "aed": 0.065,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ALPHADHABI": [
+   {
+    "exd": "2026-03-25",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-15",
+    "agm": null,
+    "ps": "20 فلس",
+    "aed": 0.2,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ALRAMZ": [
+   {
+    "exd": "2026-05-01",
+    "led": "2026-04-30",
+    "rec": "2026-05-04",
+    "pay": "2026-05-18",
+    "agm": "2026-04-22",
+    "ps": "7% من القيمة الاسمية",
+    "aed": 0.07,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/22/93ea4cfc-b90e-43a9-add8-6216d198fdcb/AGM%20Meeting%20Results%20.pdf",
+    "verified": true
+   }
+  ],
+  "AMANAT": [
+   {
+    "exd": "2026-08-21",
+    "led": "2026-08-20",
+    "rec": "2026-08-24",
+    "pay": "2026-09-01",
+    "agm": "2026-08-13",
+    "ps": "3% من القيمة الاسمية",
+    "aed": 0.03,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-09",
+    "led": "2026-04-08",
+    "rec": "2026-04-10",
+    "pay": "2026-04-17",
+    "agm": "2026-03-31",
+    "ps": "7% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/31/c828fa8b-3b38-40f5-9140-be99fcc88b4e/2026.03.31%20Amanat%20AG.pdf",
+    "verified": true
+   }
+  ],
+  "AMCREIT": [
+   {
+    "exd": "2026-08-21",
+    "led": "2026-08-20",
+    "rec": "2026-08-24",
+    "pay": "2026-08-31",
+    "agm": "2026-08-14",
+    "ps": "4 فلس",
+    "aed": 0.04,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   },
+   {
+    "exd": "2026-03-24",
+    "led": "2026-03-23",
+    "rec": "2026-03-25",
+    "pay": "2026-04-09",
+    "agm": "2026-03-16",
+    "ps": "3.75% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/23/ebf3fbdf-bfbf-44b9-bb77-72ed112a65f6/AMCREIT%20%20%20Notificati.pdf",
+    "verified": true
+   }
+  ],
+  "AMLAK": [
+   {
+    "exd": "2026-05-01",
+    "led": "2026-04-30",
+    "rec": "2026-05-04",
+    "pay": "2026-05-15",
+    "agm": "2026-04-22",
+    "ps": "49 فلس",
+    "aed": 0.49,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "AMR": [
+   {
+    "exd": "2026-08-05",
+    "led": null,
+    "rec": null,
+    "pay": "2026-08-18",
+    "agm": null,
+    "ps": "4.4 فلس",
+    "aed": 0.044000000000000004,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "AWNIC": [
+   {
+    "exd": "2026-04-29",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-30",
+    "agm": null,
+    "ps": "25 فلس",
+    "aed": 0.25,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "BHMCAPITAL": [
+   {
+    "exd": "2026-04-29",
+    "led": "2026-04-28",
+    "rec": "2026-04-30",
+    "pay": "2026-05-13",
+    "agm": "2026-04-20",
+    "ps": "5% من القيمة الاسمية",
+    "aed": 0.05,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "BOROUGE": [
+   {
+    "exd": "2026-08-31",
+    "led": null,
+    "rec": null,
+    "pay": "2026-09-18",
+    "agm": null,
+    "ps": "8.1 فلس",
+    "aed": 0.081,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "BOS": [
+   {
+    "exd": "2026-05-08",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-29",
+    "agm": null,
+    "ps": "6.5 فلس",
+    "aed": 0.065,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "BURJEEL": [
+   {
+    "exd": "2026-04-24",
+    "led": null,
+    "rec": "2026-04-27",
+    "pay": null,
+    "agm": "2026-04-17",
+    "ps": "2 فلس",
+    "aed": 0.02,
+    "src": "site",
+    "url": "https://burjeelholdings.com/wp-content/uploads/2026/03/Invitation-to-Attend-AGM.pdf",
+    "verified": false
+   }
+  ],
+  "CBD": [
+   {
+    "exd": "2026-03-06",
+    "led": "2026-03-05",
+    "rec": "2026-03-09",
+    "pay": "2026-03-12",
+    "agm": "2026-02-25",
+    "ps": "58.62% من القيمة الاسمية",
+    "aed": 0.586,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Feb/25/7f549101-e24a-466b-a1ce-4a2c9c2eaf36/Resolutions%20Of%20Gener.pdf",
+    "verified": true
+   }
+  ],
+  "DANA": [
+   {
+    "exd": "2026-04-30",
+    "led": null,
+    "rec": "2026-05-01",
+    "pay": "2026-05-20",
+    "agm": "2026-04-21",
+    "ps": "6.5 فلس",
+    "aed": 0.065,
+    "src": "site",
+    "url": "https://www.danagas.com/?p=6424",
+    "verified": false
+   }
+  ],
+  "DEWA": [
+   {
+    "exd": "2026-10-15",
+    "led": "2026-10-14",
+    "rec": "2026-10-16",
+    "pay": "2026-10-28",
+    "agm": "2026-08-12",
+    "ps": "6.2 فلس",
+    "aed": 0.062,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/efsah/2026/Aug/12/e82cca07-74c9-4d8e-b16b-ef961fcc9d52/DEWA.DFM.Circular.Aug.12.2026.Vupload.Pdf.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-10",
+    "led": "2026-04-09",
+    "rec": "2026-04-13",
+    "pay": "2026-04-20",
+    "agm": "2026-04-02",
+    "ps": "6.2 فلس",
+    "aed": 0.062,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/efsah/2026/Apr/2/5400d414-0aeb-4bac-9e46-242ca0a2a94b/DEWA.AGM.Circular.Ap.pdf",
+    "verified": true
+   }
+  ],
+  "DEYAAR": [
+   {
+    "exd": "2026-04-17",
+    "led": "2026-04-16",
+    "rec": "2026-04-20",
+    "pay": "2026-04-29",
+    "agm": "2026-04-08",
+    "ps": "5% من القيمة الاسمية",
+    "aed": 0.05,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "DFM": [
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-13",
+    "agm": "2026-03-25",
+    "ps": "6.5% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/25/5e24148b-7f1d-403e-a3fd-25f885808d55/Resolutions%20Of%20Gener.pdf",
+    "verified": true
+   }
+  ],
+  "DHAFRA": [
+   {
+    "exd": "2026-04-03",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-25",
+    "agm": null,
+    "ps": "35 فلس",
+    "aed": 0.35,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "DIB": [
+   {
+    "exd": "2026-04-10",
+    "led": "2026-04-09",
+    "rec": "2026-04-13",
+    "pay": "2026-04-16",
+    "agm": "2026-04-01",
+    "ps": "35% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/1/519e0ac9-753e-4c62-8a12-bd7792a9da58/DIB%20BODRES%2001%2004%20202.pdf",
+    "verified": true
+   }
+  ],
+  "DIC": [
+   {
+    "exd": "2026-05-01",
+    "led": "2026-04-30",
+    "rec": "2026-05-04",
+    "pay": "2026-05-21",
+    "agm": "2026-04-23",
+    "ps": "25% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Apr/24/71f8a401-06a0-46dc-bdca-166b40b1bb6e/DIC%20PR%20E%2024%2004%202026..pdf",
+    "verified": true
+   }
+  ],
+  "DIN": [
+   {
+    "exd": "2026-03-25",
+    "led": "2026-03-24",
+    "rec": "2026-03-26",
+    "pay": "2026-04-07",
+    "agm": "2026-03-16",
+    "ps": "100% من القيمة الاسمية",
+    "aed": 1,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/16/2b0d8e0f-a93a-4515-aadd-a36fca84f86e/DIN%20AGM%2016%2003%202026.P.pdf",
+    "verified": true
+   }
+  ],
+  "DNIR": [
+   {
+    "exd": "2026-04-24",
+    "led": "2026-04-23",
+    "rec": "2026-04-27",
+    "pay": "2026-05-05",
+    "agm": "2026-04-15",
+    "ps": "15% من القيمة الاسمية",
+    "aed": 0.15,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "DRC": [
+   {
+    "exd": "2026-10-14",
+    "led": "2026-10-13",
+    "rec": "2026-10-15",
+    "pay": "2026-10-23",
+    "agm": "2026-10-05",
+    "ps": "1.1 درهم",
+    "aed": 1.1,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Apr/2/f8208f10-52d0-4ee9-89f1-be52e2792e46/Disclosure%20Of%20The%20Ge.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-10",
+    "led": "2026-04-09",
+    "rec": "2026-04-13",
+    "pay": "2026-04-28",
+    "agm": "2026-04-02",
+    "ps": "1.1 درهم",
+    "aed": 1.1,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/2/f8208f10-52d0-4ee9-89f1-be52e2792e46/Disclosure%20Of%20The%20Ge.pdf",
+    "verified": true
+   }
+  ],
+  "DTC": [
+   {
+    "exd": "2026-04-16",
+    "led": "2026-04-15",
+    "rec": "2026-04-17",
+    "pay": "2026-04-28",
+    "agm": "2026-04-07",
+    "ps": "5.68 فلس",
+    "aed": 0.056799999999999996,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/7/549fb1c3-510f-437d-bb45-18e1ae969ae8/DTC%20BODRES%2008%2004%20202.pdf",
+    "verified": true
+   }
+  ],
+  "DU": [
+   {
+    "exd": "2026-07-31",
+    "led": null,
+    "rec": "2026-08-03",
+    "pay": "2026-08-21",
+    "agm": "2026-07-22",
+    "ps": "26 فلس",
+    "aed": 0.26,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Jul/22/e6ee3121-df18-43d0-895e-e05d5b39bfd6/RME14%202026%2007%2022%20Notification%20Of%20The%20Results%20Of%20Th.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-08",
+    "led": "2026-04-07",
+    "rec": "2026-04-09",
+    "pay": "2026-04-29",
+    "agm": "2026-03-30",
+    "ps": "40 فلس",
+    "aed": 0.4,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/30/94637426-ba3c-45a1-9e13-c4d07ea770b4/RME7%202026%2003%2030%20Noti.pdf",
+    "verified": true
+   }
+  ],
+  "DUBAIRESI": [
+   {
+    "exd": "2026-08-12",
+    "led": "2026-08-11",
+    "rec": "2026-08-13",
+    "pay": "2026-08-31",
+    "agm": "2026-08-03",
+    "ps": "4.4092 فلس",
+    "aed": 0.044092,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   },
+   {
+    "exd": "2026-03-18",
+    "led": "2026-03-17",
+    "rec": "2026-03-23",
+    "pay": "2026-04-01",
+    "agm": "2026-03-09",
+    "ps": "4.2308 فلس",
+    "aed": 0.042308000000000005,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/efsah/2026/Mar/9/afef66ff-3fb4-41f3-8a7b-cec13004eaae/Dubairesidential%20%20Ag.pdf",
+    "verified": true
+   }
+  ],
+  "E7": [
+   {
+    "exd": "2026-05-07",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "10 فلس",
+    "aed": 0.1,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "EAND": [
+   {
+    "exd": "2026-08-07",
+    "led": null,
+    "rec": null,
+    "pay": "2026-08-20",
+    "agm": null,
+    "ps": "47.5 فلس",
+    "aed": 0.475,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "EIC": [
+   {
+    "exd": "2026-04-17",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-08",
+    "agm": null,
+    "ps": "60 فلس",
+    "aed": 0.6,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "EMAAR": [
+   {
+    "exd": "2026-11-13",
+    "led": "2026-11-12",
+    "rec": "2026-11-16",
+    "pay": "2026-11-27",
+    "agm": "2026-11-04",
+    "ps": "50 فلس",
+    "aed": 0.5,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Nov/4/bd7523db-e2b6-48b4-82fa-f191cfb6cb9a/EP%20General%20Assembly%20Results%204%20Nov%2026.Pdf.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-22",
+    "agm": "2026-03-25",
+    "ps": "1 درهم",
+    "aed": 1,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/26/c2ede98b-9e85-4c08-9f2a-4d92fb7f5a57/EP%20AGM%20Minutes%2025%20Ma.pdf",
+    "verified": true
+   }
+  ],
+  "EMAARDEV": [
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-15",
+    "agm": "2026-03-26",
+    "ps": "1 درهم",
+    "aed": 1,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/26/048749e9-7ea9-4943-8f9c-0e0e9bebb109/ED%20AGM%20Results%2026%20Ma.pdf",
+    "verified": true
+   }
+  ],
+  "EMIRATESNBD": [
+   {
+    "exd": "2026-02-26",
+    "led": "2026-02-25",
+    "rec": "2026-02-27",
+    "pay": "2026-03-02",
+    "agm": "2026-02-17",
+    "ps": "1 درهم",
+    "aed": 1,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Feb/17/bd7e4dbd-587e-4724-90ca-12cff8f6efe6/ENBD%20GAM%20Results%2017..pdf",
+    "verified": true
+   }
+  ],
+  "EMOBILITY": [
+   {
+    "exd": "2026-04-02",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-21",
+    "agm": null,
+    "ps": "20 فلس",
+    "aed": 0.2,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "EMPOWER": [
+   {
+    "exd": "2026-09-30",
+    "led": "2026-09-29",
+    "rec": "2026-10-01",
+    "pay": "2026-10-15",
+    "agm": "2026-09-21",
+    "ps": "43.75% من القيمة الاسمية",
+    "aed": 0.044000000000000004,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/26/c56d10eb-4cd8-4aab-9949-1f9c628d2d09/EMPOWER%20GARES%2026.03..pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-23",
+    "agm": "2026-03-28",
+    "ps": "43.75% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": null,
+    "verified": true
+   }
+  ],
+  "FAB": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-10",
+    "agm": "2026-03-11",
+    "ps": "0.80 درهم (80%)",
+    "aed": null,
+    "src": "site",
+    "url": "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-shareholders-approve-record-dividend-agm",
+    "verified": false
+   }
+  ],
+  "FBI": [
+   {
+    "exd": "2026-04-17",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-07",
+    "agm": null,
+    "ps": "30 فلس",
+    "aed": 0.3,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "FERTIGLB": [
+   {
+    "exd": "2026-10-08",
+    "led": null,
+    "rec": null,
+    "pay": "2026-10-29",
+    "agm": null,
+    "ps": "6.7 فلس",
+    "aed": 0.067,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "GFH": [
+   {
+    "exd": "2026-03-31",
+    "led": "2026-03-30",
+    "rec": "2026-04-01",
+    "pay": "2026-04-15",
+    "agm": "2026-03-25",
+    "ps": "8.11% من القيمة الاسمية",
+    "aed": 0.079,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/25/be7d3236-75d8-4b5c-b087-d246a37d44aa/Announcement%20Form%20%20%20.pdf",
+    "verified": true
+   }
+  ],
+  "GMPC": [
+   {
+    "exd": "2026-04-03",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-24",
+    "agm": null,
+    "ps": "17 فلس",
+    "aed": 0.17,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ICAP": [
+   {
+    "exd": "2026-09-30",
+    "led": null,
+    "rec": null,
+    "pay": "2026-10-21",
+    "agm": null,
+    "ps": "9.2 فلس",
+    "aed": 0.092,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "INVICTUS": [
+   {
+    "exd": "2026-04-10",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-03",
+    "agm": null,
+    "ps": "3.6 فلس",
+    "aed": 0.036000000000000004,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "LULU": [
+   {
+    "exd": "2026-08-21",
+    "led": null,
+    "rec": null,
+    "pay": "2026-09-10",
+    "agm": null,
+    "ps": "3 فلس",
+    "aed": 0.03,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "MAIR": [
+   {
+    "exd": "2026-05-08",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "4.3 فلس",
+    "aed": 0.043,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "MASHREQ": [
+   {
+    "exd": "2026-03-18",
+    "led": "2026-03-17",
+    "rec": "2026-03-23",
+    "pay": "2026-03-30",
+    "agm": "2026-03-10",
+    "ps": "10.2 درهم",
+    "aed": 10.2,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/10/44759a42-9c79-406d-80ed-d17700be08fd/AGM%20Results%2010.3.202.pdf",
+    "verified": true
+   }
+  ],
+  "MKHZN": [
+   {
+    "exd": "2026-06-03",
+    "led": "2026-06-02",
+    "rec": "2026-06-04",
+    "pay": "2026-06-09",
+    "agm": "2026-05-10",
+    "ps": "2% من القيمة الاسمية",
+    "aed": 0.024,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/May/10/81afbcca-4c16-41e3-92ba-9eb923be395a/DFM%20Full%20AGM%2026%20Outcome.Pdf.pdf",
+    "verified": true
+   }
+  ],
+  "NBF": [
+   {
+    "exd": "2026-04-02",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-24",
+    "agm": null,
+    "ps": "20 فلس",
+    "aed": 0.2,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "NBQ": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-08",
+    "agm": null,
+    "ps": "20 فلس",
+    "aed": 0.2,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "NCC": [
+   {
+    "exd": "2026-04-24",
+    "led": "2026-04-23",
+    "rec": "2026-04-27",
+    "pay": "2026-05-06",
+    "agm": "2026-04-16",
+    "ps": "25% من القيمة الاسمية",
+    "aed": 0.25,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "NCTH": [
+   {
+    "exd": "2026-05-08",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-28",
+    "agm": null,
+    "ps": "2.1 فلس",
+    "aed": 0.021,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "NGI": [
+   {
+    "exd": "2026-04-23",
+    "led": "2026-04-22",
+    "rec": "2026-04-24",
+    "pay": "2026-05-04",
+    "agm": "2026-04-14",
+    "ps": "45% من القيمة الاسمية",
+    "aed": 0.45,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "NIH": [
+   {
+    "exd": "2026-07-07",
+    "led": "2026-07-06",
+    "rec": "2026-07-08",
+    "pay": "2026-07-14",
+    "agm": "2026-05-14",
+    "ps": "2% من القيمة الاسمية",
+    "aed": 0.024,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/May/14/d5ca71d7-2b3b-4cce-961f-5901314583ce/DFM%20AGM%20Disclosure%2014.05.2026.Pdf.pdf",
+    "verified": true
+   }
+  ],
+  "NMDC": [
+   {
+    "exd": "2026-03-13",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-04",
+    "agm": null,
+    "ps": "1.00 درهم",
+    "aed": 1,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "NMDCENR": [
+   {
+    "exd": "2026-03-12",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-02",
+    "agm": null,
+    "ps": "16 فلس",
+    "aed": 0.16,
+    "src": "site",
+    "url": "https://www.nmdc-energy.com/en/investor-relations/share-information/dividends/",
+    "verified": true
+   }
+  ],
+  "ORDS": [
+   {
+    "exd": "2026-03-09",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "75.7 فلس",
+    "aed": 0.757,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "ORIENT": [
+   {
+    "exd": "2026-04-23",
+    "led": "2026-04-22",
+    "rec": "2026-04-24",
+    "pay": "2026-05-07",
+    "agm": "2026-04-14",
+    "ps": "100% من القيمة الاسمية",
+    "aed": 100,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/14/5ab330e1-6d60-4969-afd4-f69c2d44a188/ORIENT%20AGM%20A%2014%2004%202.pdf",
+    "verified": true
+   }
+  ],
+  "PALMS": [
+   {
+    "exd": "2026-03-13",
+    "led": null,
+    "rec": null,
+    "pay": "2026-03-31",
+    "agm": null,
+    "ps": "56.7 فلس",
+    "aed": 0.5670000000000001,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "PARKINS": [
+   {
+    "exd": "2026-10-14",
+    "led": "2026-10-13",
+    "rec": "2026-10-15",
+    "pay": "2026-10-27",
+    "agm": "2026-10-05",
+    "ps": "11.7125 فلس",
+    "aed": 0.117125,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Oct/5/f0c31df0-4b37-4ce4-8b47-23b18d249c51/Dividend%20Bod%20Meeting%20Results%20%205%20Oct%202026.Pdf.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-24",
+    "agm": "2026-03-26",
+    "ps": "11.4574 فلس",
+    "aed": 0.114574,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/26/c625cf8d-6c2b-4016-9ed3-d3eaaa0e88ae/2026%20Post%20AGM%20Disclo.pdf",
+    "verified": true
+   }
+  ],
+  "PUREHEALTH": [
+   {
+    "exd": "2026-04-10",
+    "led": null,
+    "rec": null,
+    "pay": "2026-08-31",
+    "agm": null,
+    "ps": "5.4 فلس",
+    "aed": 0.054000000000000006,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "QIC": [
+   {
+    "exd": "2026-04-24",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-15",
+    "agm": null,
+    "ps": "8 فلس",
+    "aed": 0.08,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "RAKBANK": [
+   {
+    "exd": "2026-03-11",
+    "led": null,
+    "rec": null,
+    "pay": "2026-03-16",
+    "agm": null,
+    "ps": "63 فلس",
+    "aed": 0.63,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "RAKCEC": [
+   {
+    "exd": "2026-08-14",
+    "led": null,
+    "rec": null,
+    "pay": "2026-09-04",
+    "agm": null,
+    "ps": "10 فلس",
+    "aed": 0.1,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "RAKWCT": [
+   {
+    "exd": "2026-07-22",
+    "led": null,
+    "rec": null,
+    "pay": null,
+    "agm": null,
+    "ps": "2 فلس",
+    "aed": 0.02,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "RPM": [
+   {
+    "exd": "2026-08-06",
+    "led": null,
+    "rec": null,
+    "pay": "2026-08-27",
+    "agm": null,
+    "ps": "6 فلس",
+    "aed": 0.06,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "SALAM": [
+   {
+    "exd": "2026-03-16",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-05",
+    "agm": null,
+    "ps": "7.8 فلس",
+    "aed": 0.078,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "SALIK": [
+   {
+    "exd": "2026-10-15",
+    "led": "2026-10-14",
+    "rec": "2026-10-16",
+    "pay": "2026-10-30",
+    "agm": "2026-10-06",
+    "ps": "9.3872 فلس",
+    "aed": 0.093872,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Oct/6/c9b066be-9cce-41c6-89c1-194595d8b24e/BOD%20SALIK%20%205%20For%202026%20Outcome.Pdf.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-17",
+    "led": "2026-04-16",
+    "rec": "2026-04-20",
+    "pay": "2026-04-27",
+    "agm": "2026-04-09",
+    "ps": "11.8712 فلس",
+    "aed": 0.118712,
+    "src": "dfm",
+    "url": null,
+    "verified": true
+   }
+  ],
+  "SCIDC": [
+   {
+    "exd": "2026-04-17",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-07",
+    "agm": null,
+    "ps": "10 فلس",
+    "aed": 0.1,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "SIB": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-07",
+    "agm": null,
+    "ps": "20 فلس",
+    "aed": 0.2,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "SPINNEYS": [
+   {
+    "exd": "2026-08-19",
+    "led": "2026-08-18",
+    "rec": "2026-08-20",
+    "pay": "2026-09-04",
+    "agm": "2026-08-10",
+    "ps": "3.4 فلس",
+    "aed": 0.034,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Aug/10/73d8346c-ed36-4a95-b90b-64298cea73a0/Board%20Meeting%20Results%20Disclosure%2010%20August%202026.Pd.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-03-25",
+    "led": "2026-03-24",
+    "rec": "2026-03-26",
+    "pay": "2026-04-06",
+    "agm": "2026-03-16",
+    "ps": "3.6 فلس",
+    "aed": 0.036000000000000004,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/16/9da98f15-e6bb-415e-b460-9b41d989ee19/Spinneys%201961%20AGM%20Re.pdf",
+    "verified": true
+   }
+  ],
+  "SUDATEL": [
+   {
+    "exd": "2026-07-14",
+    "led": null,
+    "rec": null,
+    "pay": "2026-08-14",
+    "agm": null,
+    "ps": "9.8 فلس",
+    "aed": 0.098,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "SUKOON": [
+   {
+    "exd": "2026-03-11",
+    "led": "2026-03-10",
+    "rec": "2026-03-12",
+    "pay": "2026-03-26",
+    "agm": "2026-03-02",
+    "ps": "25% من القيمة الاسمية",
+    "aed": 0.25,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/2/e74ea41b-4481-4e48-a2c8-97f3c6154f03/General%20Assembly%20Res.pdf",
+    "verified": true
+   }
+  ],
+  "TAALEEM": [
+   {
+    "exd": "2026-11-19",
+    "led": "2026-11-18",
+    "rec": "2026-11-20",
+    "pay": "2026-12-08",
+    "agm": "2026-11-10",
+    "ps": "12 فلس",
+    "aed": 0.12,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "TABREED": [
+   {
+    "exd": "2026-08-19",
+    "led": "2026-08-18",
+    "rec": "2026-08-20",
+    "pay": "2026-09-07",
+    "agm": "2026-08-10",
+    "ps": "5 فلس",
+    "aed": 0.05,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Aug/10/c76c545f-cbcc-484a-8199-e7444fc6ba46/Post%20Notification%20BOD%20Circulation%20Aug%20%202026.Pdf.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-03",
+    "led": "2026-04-02",
+    "rec": "2026-04-06",
+    "pay": "2026-04-15",
+    "agm": "2026-03-25",
+    "ps": "6.5 فلس",
+    "aed": 0.065,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Mar/25/11e488d5-643b-4dda-a996-2f4cb3768df9/Tabreed%20Post%20Disclos.pdf",
+    "verified": true
+   }
+  ],
+  "TALABAT": [
+   {
+    "exd": "2026-09-25",
+    "led": "2026-09-24",
+    "rec": "2026-09-28",
+    "pay": "2026-10-16",
+    "agm": "2026-09-17",
+    "ps": "66.5% من القيمة الاسمية",
+    "aed": 0.027000000000000003,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Sep/17/2d4810b3-e0d9-449c-a5eb-dbf17f43754f/DFM%20Notice%20%20%20BOD%20005%202026%20%20%20Bypassing%20Meeting%20Resu.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-04-22",
+    "led": "2026-04-21",
+    "rec": "2026-04-23",
+    "pay": "2026-05-12",
+    "agm": "2026-04-13",
+    "ps": "86.25% من القيمة الاسمية",
+    "aed": null,
+    "src": "dfm",
+    "url": null,
+    "verified": true
+   }
+  ],
+  "TECOM": [
+   {
+    "exd": "2026-08-07",
+    "led": "2026-08-06",
+    "rec": "2026-08-10",
+    "pay": "2026-08-24",
+    "agm": "2026-07-29",
+    "ps": "8.8 فلس",
+    "aed": 0.08800000000000001,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents/2026/Jul/29/6c4f7759-0c27-47e0-bfc3-f585a871cf5b/TECOM%20BODRES%2029%2007%202026.Pdf.pdf",
+    "verified": true
+   },
+   {
+    "exd": "2026-03-18",
+    "led": "2026-03-17",
+    "rec": "2026-03-23",
+    "pay": "2026-03-27",
+    "agm": "2026-03-10",
+    "ps": "8.8 فلس",
+    "aed": 0.08800000000000001,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Mar/10/15475387-2ad0-43dc-852a-8e5f1b903725/TECOM%20GARES%2010%2003%2020.pdf",
+    "verified": true
+   }
+  ],
+  "TKFL": [
+   {
+    "exd": "2026-04-24",
+    "led": null,
+    "rec": null,
+    "pay": "2026-05-15",
+    "agm": null,
+    "ps": "28.6 فلس",
+    "aed": 0.28600000000000003,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "UAB": [
+   {
+    "exd": "2026-03-12",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-02",
+    "agm": null,
+    "ps": "3.5 فلس",
+    "aed": 0.035,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "UFC": [
+   {
+    "exd": "2026-04-10",
+    "led": "2026-04-09",
+    "rec": "2026-04-13",
+    "pay": "2026-04-22",
+    "agm": "2026-04-01",
+    "ps": "50% من القيمة الاسمية",
+    "aed": 0.5,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/01/1ad7b761-3475-4293-bdd7-21792ee87795/UFC%20-%20GA%20resolutions.pdf",
+    "verified": true
+   }
+  ],
+  "UNIKAI": [
+   {
+    "exd": "2026-04-24",
+    "led": "2026-04-23",
+    "rec": "2026-04-27",
+    "pay": "2026-05-08",
+    "agm": "2026-04-17",
+    "ps": "30% من القيمة الاسمية",
+    "aed": 0.3,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/17/d57b98ff-0c4d-4c41-8066-37b3eccf1971/Results%20Of%20The%20AGM.P.pdf",
+    "verified": true
+   }
+  ],
+  "UNION": [
+   {
+    "exd": "2026-03-27",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-16",
+    "agm": null,
+    "ps": "4 فلس",
+    "aed": 0.04,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ],
+  "UNIONCOOP": [
+   {
+    "exd": "2026-04-16",
+    "led": "2026-04-15",
+    "rec": "2026-04-17",
+    "pay": "2026-04-28",
+    "agm": "2026-04-07",
+    "ps": "14% من القيمة الاسمية",
+    "aed": 0.14,
+    "src": "dfm",
+    "url": "https://www.dfm.ae/investing/services/dividends-distribution-summary",
+    "verified": true
+   }
+  ],
+  "UPP": [
+   {
+    "exd": "2026-04-16",
+    "led": "2026-04-15",
+    "rec": "2026-04-17",
+    "pay": "2026-04-30",
+    "agm": "2026-04-07",
+    "ps": "4.5% من القيمة الاسمية",
+    "aed": 0.03,
+    "src": "dfm",
+    "url": "https://feeds.dfm.ae/documents//2026/Apr/7/801f8945-6a40-4f1d-9d51-734753143c4d/AGM%20Results%20For%20Year.pdf",
+    "verified": true
+   }
+  ],
+  "WAHAT": [
+   {
+    "exd": "2026-03-18",
+    "led": null,
+    "rec": null,
+    "pay": "2026-04-28",
+    "agm": null,
+    "ps": "10 فلس",
+    "aed": 0.1,
+    "src": "site",
+    "url": null,
+    "verified": false
+   }
+  ]
+ }
+}

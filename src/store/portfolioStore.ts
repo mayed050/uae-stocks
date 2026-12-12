@@ -15,6 +15,8 @@ interface PortfolioState extends Persisted {
   setAmount: (sym: string, amount: number, price: number) => void
   setShares: (sym: string, shares: number, price: number) => void
   setCost: (sym: string, cost: number) => void
+  /** استبدال المحفظة كلها (استيراد ملف أو رابط مشاركة). */
+  replaceAll: (portfolio: Holding[], goal: number) => void
 }
 
 // المفاتيح القديمة نفسها في localStorage — فتبقى محافظ المستخدمين الحالية كما هي دون ترحيل يدوي.
@@ -94,6 +96,7 @@ export const usePortfolioStore = create<PortfolioState>()(
         set((s) => ({ portfolio: s.portfolio.map((p) => (p.sym === sym ? { ...p, shares, amount: shares * price } : p)) })),
       // أساس التكلفة لا يمسّ الكمية ولا القيمة السوقية
       setCost: (sym, cost) => set((s) => ({ portfolio: s.portfolio.map((p) => (p.sym === sym ? { ...p, cost } : p)) })),
+      replaceAll: (portfolio, goal) => set({ portfolio, goal }),
     }),
     {
       name: KEY_PORTFOLIO,

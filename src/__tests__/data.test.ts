@@ -1,7 +1,8 @@
 import { describe, it, expect } from 'vitest'
-import { parseDataset, HistorySchema, FinancialsSchema } from '@/data/schema'
+import { parseDataset, HistorySchema, FinancialsSchema, DividendArchiveSchema } from '@/data/schema'
 import historyData from '../../public/history.json'
 import financialsData from '../../public/financials.json'
+import archiveData from '../../public/dividends-history.json'
 import publicData from '../../public/data.json'
 import seedData from '../data/seed.json'
 import { makeStock } from './factory'
@@ -34,6 +35,18 @@ describe('ملفات البيانات المُلتزَمة', () => {
     )
     expect(bad).toEqual([])
   })
+  it('public/dividends-history.json يطابق عقد الأرشيف، وكل سجل مرتّب من الأحدث بلا تكرار للحدث نفسه', () => {
+    const r = DividendArchiveSchema.safeParse(archiveData)
+    expect(r.success, r.success ? '' : r.error.message).toBe(true)
+    for (const [sym, list] of Object.entries(r.data!.events)) {
+      const exds = list.map((e) => e.exd)
+      expect([...exds].sort().reverse(), sym).toEqual(exds)
+      for (let i = 1; i < exds.length; i++) {
+        expect(Math.abs(Date.parse(exds[i - 1]!) - Date.parse(exds[i]!)) / 86400000, sym).toBeGreaterThan(5)
+      }
+    }
+  })
+
   it('public/financials.json يطابق عقد البيانات المالية', () => {
     const r = FinancialsSchema.safeParse(financialsData)
     if (!r.success) throw new Error(r.error.message)
