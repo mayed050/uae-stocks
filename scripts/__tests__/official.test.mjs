@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest'
-import { parseDfmDividends, dmyToIso, dfmAmount, dfmCode, applyOfficialDfm, DFM_DIVIDENDS_URL } from '../official.mjs'
+import { parseDfmDividends, parseAdxDividends, dmyToIso, dfmAmount, dfmCode, adxCode, applyOfficial, applyOfficialDfm, DFM_DIVIDENDS_URL, SOURCES } from '../official.mjs'
 
 /** صف بنية جدول سوق دبي: خلايا تحمل data-label، واسم الشركة رابط إلى الإفصاح أحيانًا. */
 const tr = ({ code, url, agm = '--', led, exd, rec = '--', amount = '--', pay = '--' }) =>
@@ -85,5 +85,31 @@ describe('applyOfficialDfm', () => {
   it('لا صفوف ← السجل كما هو', () => {
     const d = autoDiv()
     expect(applyOfficialDfm(d, [], TODAY).div).toBe(d)
+  })
+})
+
+/** بنية جدول سوق أبوظبي: ترويسة بالأسماء، وخلايا بلا data-label، ومبلغ مقرّب برمز الدرهم. */
+const adxPage = (rows) =>
+  '<table><tr><th>Company</th><th>Meeting Date</th><th>Dividend Per Share/Unit</th><th>Last Date Participate</th><th>Ex Date</th><th>Registry Closing Date</th><th>Payment Date</th></tr>' +
+  rows.map(([co, agm, led, exd, rec, pay]) => `<tr><td><a href="https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=${co}&amp;date=x" class="company-link">${co}</a></td><td>${agm}</td><td><div><span class="dirham-symbol">ê</span> 0.05</div></td><td>${led}</td><td>${exd}</td><td>${rec}</td><td>${pay}</td></tr>`).join('') +
+  '</table>'
+
+describe('parseAdxDividends', () => {
+  it('يربط الأعمدة بالترويسة، ولا يعتمد المبلغ المقرّب', () => {
+    const [r] = parseAdxDividends(adxPage([['ADNOCDIST', '06/11/2026', '12/11/2026', '13/11/2026', '16/11/2026', '01/12/2026']]))
+    expect(r).toEqual({ code: 'ADNOCDIST', agm: '2026-11-06', led: '2026-11-12', exd: '2026-11-13', rec: '2026-11-16', pay: '2026-12-01', amount: null, url: 'https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDIST&date=x', ledValid: true })
+  })
+
+  it('صفحة بلا جدول التوزيعات ← لا صفوف', () => {
+    expect(parseAdxDividends('<table><tr><th>Other</th></tr></table>')).toEqual([])
+  })
+
+  it('رمز أبوظبي، والدمج يُبقي مبلغ المنصة ويربط مصدر سوق أبوظبي', () => {
+    expect(adxCode({ ex: 'ADX', sym: 'FAB' })).toBe('FAB')
+    expect(adxCode({ ex: 'DFM', sym: 'DEWA' })).toBeNull()
+    const [r] = parseAdxDividends(adxPage([['ADNOCDIST', '06/11/2026', '12/11/2026', '13/11/2026', '16/11/2026', '01/12/2026']]))
+    const { div } = applyOfficial(autoDiv({ exd: '2026-11-13', pay: '2026-12-01', ps: '5.1425 فلس' }), [r], TODAY, SOURCES.adx)
+    expect(div).toMatchObject({ ps: '5.1425 فلس', lastEnt: '2026-11-12', rec: '2026-11-16', src: { label: SOURCES.adx.rowLabel } })
+    expect(div.auto.fields).toEqual(['ps', 'yld'])
   })
 })

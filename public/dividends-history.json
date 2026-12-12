@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T10:48:26.494Z",
+ "updated": "2026-12-12T10:57:40.234Z",
  "events": {
   "ADAVIATION": [
    {
@@ -60,15 +60,15 @@
   "ADNHC": [
    {
     "exd": "2026-10-07",
-    "led": null,
-    "rec": null,
+    "led": "2026-10-06",
+    "rec": "2026-10-08",
     "pay": "2026-10-27",
-    "agm": null,
+    "agm": "2026-09-28",
     "ps": "2.7 فلس",
     "aed": 0.027000000000000003,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNHC&secCode=ADNHC&date=2026-09-28",
+    "verified": true
    }
   ],
   "ADNIC": [
@@ -88,57 +88,57 @@
   "ADNOCDIST": [
    {
     "exd": "2026-11-13",
-    "led": null,
-    "rec": null,
+    "led": "2026-11-12",
+    "rec": "2026-11-16",
     "pay": "2026-12-01",
-    "agm": null,
+    "agm": "2026-11-06",
     "ps": "5.1 فلس",
     "aed": 0.051,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDIST&secCode=ADNOCDIST&date=2026-11-06",
+    "verified": true
    }
   ],
   "ADNOCDRILL": [
    {
     "exd": "2026-11-04",
-    "led": null,
-    "rec": null,
+    "led": "2026-11-03",
+    "rec": "2026-11-05",
     "pay": "2026-11-25",
-    "agm": null,
+    "agm": "2026-10-26",
     "ps": "8 فلس",
     "aed": 0.08,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDRILL&secCode=ADNOCDRILL&date=2026-10-26",
+    "verified": true
    }
   ],
   "ADNOCGAS": [
    {
     "exd": "2026-11-18",
-    "led": null,
-    "rec": null,
+    "led": "2026-11-17",
+    "rec": "2026-11-19",
     "pay": "2026-12-08",
-    "agm": null,
+    "agm": "2026-11-09",
     "ps": "4.5 فلس",
     "aed": 0.045,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCGAS&secCode=ADNOCGAS&date=2026-11-09",
+    "verified": true
    }
   ],
   "ADNOCLS": [
    {
     "exd": "2026-11-20",
-    "led": null,
-    "rec": null,
+    "led": "2026-11-19",
+    "rec": "2026-11-23",
     "pay": "2026-12-09",
-    "agm": null,
+    "agm": "2026-11-11",
     "ps": "4.2 فلس",
     "aed": 0.042,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCLS&secCode=ADNOCLS&date=2026-11-11",
+    "verified": true
    }
   ],
   "ADSB": [
@@ -158,15 +158,15 @@
   "AGILITY": [
    {
     "exd": "2026-11-18",
-    "led": null,
-    "rec": null,
+    "led": "2026-11-17",
+    "rec": "2026-11-19",
     "pay": "2026-12-08",
-    "agm": null,
+    "agm": "2026-11-09",
     "ps": "2.8 فلس",
     "aed": 0.027999999999999997,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=AGILITY&secCode=AGILITY&date=2026-11-09",
+    "verified": true
    }
   ],
   "AGTHIA": [
@@ -296,15 +296,15 @@
   "ALPHADATA": [
    {
     "exd": "2026-10-16",
-    "led": null,
-    "rec": null,
+    "led": "2026-10-15",
+    "rec": "2026-10-19",
     "pay": "2026-10-31",
-    "agm": null,
+    "agm": "2026-10-08",
     "ps": "6.5 فلس",
     "aed": 0.065,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ALPHADATA&secCode=ALPHADATA&date=2026-10-08",
+    "verified": true
    }
   ],
   "ALPHADHABI": [
@@ -896,15 +896,15 @@
   "FERTIGLB": [
    {
     "exd": "2026-10-08",
-    "led": null,
-    "rec": null,
+    "led": "2026-10-07",
+    "rec": "2026-10-09",
     "pay": "2026-10-29",
-    "agm": null,
+    "agm": "2026-09-29",
     "ps": "6.7 فلس",
     "aed": 0.067,
-    "src": "site",
-    "url": null,
-    "verified": false
+    "src": "adx",
+    "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=FERTIGLB&secCode=FERTIGLB&date=2026-09-29",
+    "verified": true
    }
   ],
   "GFH": [

@@ -258,8 +258,8 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
                           <td>{v(e.ps)}</td>
                           <td>
                             {e.url ? (
-                              <a href={e.url} target="_blank" rel="noopener noreferrer">{e.src === 'dfm' ? 'سوق دبي' : 'إفصاح'}</a>
-                            ) : e.src === 'dfm' ? 'سوق دبي' : e.verified ? 'المنصة' : <span className="auto-mark" title="تاريخ آلي من TradingView — تحقّق من إفصاح الشركة">يلزم التحقق</span>}
+                              <a href={e.url} target="_blank" rel="noopener noreferrer">{e.src === 'dfm' ? 'سوق دبي' : e.src === 'adx' ? 'سوق أبوظبي' : 'إفصاح'}</a>
+                            ) : e.src === 'dfm' ? 'سوق دبي' : e.src === 'adx' ? 'سوق أبوظبي' : e.verified ? 'المنصة' : <span className="auto-mark" title="تاريخ آلي من TradingView — تحقّق من إفصاح الشركة">يلزم التحقق</span>}
                           </td>
                         </tr>
                       ))}

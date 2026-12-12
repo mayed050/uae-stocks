@@ -137,7 +137,7 @@ export const HoldingsSchema = z.array(
   }),
 )
 
-/** حدث توزيع واحد في الأرشيف التاريخي. src: dfm = جدول سوق دبي الرسمي، site = سجل المنصة (data.json). */
+/** حدث توزيع واحد في الأرشيف التاريخي. src: dfm/adx = جدول السوق الرسمي، site = سجل المنصة (data.json). */
 export const DividendEventSchema = z.object({
   exd: isoDate,
   led: nullable(isoDate),
@@ -146,7 +146,7 @@ export const DividendEventSchema = z.object({
   agm: nullable(isoDate),
   ps: nullable(z.string()),
   aed: nullable(z.number().check(z.nonnegative())), // المبلغ بالدرهم؛ null حين يُعلن نسبةً من القيمة الاسمية
-  src: z.enum(['dfm', 'site']),
+  src: z.enum(['dfm', 'adx', 'site']),
   url: nullable(z.string().check(z.regex(/^https:\/\//))),
   verified: z.boolean(),
 })
