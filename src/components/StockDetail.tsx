@@ -6,7 +6,7 @@ import { upcoming, isAlert, isStale, sessionDate } from '../lib'
 import { parseGrowth, symColor } from '../format'
 import Avatar from './Avatar'
 import Snowflake from './Snowflake'
-import { usePortfolio, useHistory, useUiStore, useStocks, useFinancials } from '../store'
+import { usePortfolio, useHistory, useUiStore, useStocks, useFinancials, useDividendArchive } from '../store'
 import { periodSeries } from '@/market'
 import type { Timeframe } from '@/market'
 import PriceChart from './PriceChart'
@@ -57,6 +57,8 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
   const { fin, pending: finPending } = useFinancials(item.sym)
   const health = useMemo(() => dividendHealth(item, fin), [item, fin])
   const ledDerived = derivedLastEnt(item)
+  const { events: archive, pending: archivePending } = useDividendArchive()
+  const past = archive[item.sym] ?? []
   const { history: histMap, pending: histPending } = useHistory()
   const [tfSel, setTfSel] = useState<Extract<Timeframe, '1M' | '3M' | '6M' | '1Y'>>('1Y')
   const [showTv, setShowTv] = useState(false)
@@ -236,6 +238,38 @@ export default function StockDetail({ item, onClose }: { item: Stock; onClose: (
             )}
             <CalendarSubscribe sym={item.sym} />
           </section>
+          {(past.length > 0 || archivePending) && (
+            <section className="modal-card wide" aria-labelledby="sd-hist-h">
+              <h3 id="sd-hist-h">سجل التوزيعات</h3>
+              {archivePending ? (
+                <span className="na">جارٍ التحميل…</span>
+              ) : (
+                <div className="tablewrap sd-hist" tabIndex={0} role="region" aria-label="سجل توزيعات السهم (قابل للتمرير)">
+                  <table>
+                    <thead>
+                      <tr><th>الاستبعاد</th><th>آخر يوم شراء</th><th>الدفع</th><th>المبلغ</th><th>المصدر</th></tr>
+                    </thead>
+                    <tbody>
+                      {past.slice(0, 12).map((e) => (
+                        <tr key={e.exd}>
+                          <td>{e.exd}</td>
+                          <td>{v(e.led)}</td>
+                          <td>{v(e.pay)}</td>
+                          <td>{v(e.ps)}</td>
+                          <td>
+                            {e.url ? (
+                              <a href={e.url} target="_blank" rel="noopener noreferrer">{e.src === 'dfm' ? 'سوق دبي' : 'إفصاح'}</a>
+                            ) : e.src === 'dfm' ? 'سوق دبي' : e.verified ? 'المنصة' : <span className="auto-mark" title="تاريخ آلي من TradingView — تحقّق من إفصاح الشركة">يلزم التحقق</span>}
+                          </td>
+                        </tr>
+                      ))}
+                    </tbody>
+                  </table>
+                </div>
+              )}
+              <p className="modal-note">يتراكم السجل مع كل تحديث يومي منذ ديسمبر 2026 (ومعه جدول سوق دبي الرسمي لسنة 2026 كاملة).</p>
+            </section>
+          )}
           {health.cls !== 'none' && (
             <section className="modal-card wide" aria-labelledby="sd-sus-h">
               <div className="sus-card-head">

@@ -10,6 +10,8 @@ import PortfolioCharts from './PortfolioCharts'
 import DripSimulator from './DripSimulator'
 import AddStockControls from './AddStockControls'
 import HoldingsTable from './HoldingsTable'
+import ReceivedLedger from './ReceivedLedger'
+import PortfolioBackup from './PortfolioBackup'
 import {
   computeSectorData,
   computeAdvisorOutput,
@@ -113,6 +115,9 @@ export default function Portfolio({ onOpen }: { onOpen: (s: Stock) => void }) {
         <PortfolioIntel advisorOutput={advisorOutput} milestones={lifestyleMilestones} />
       )}
 
+      {/* دفتر التوزيعات المستلمة فعلًا (من الأرشيف التاريخي) */}
+      {items.length > 0 && tab === 'overview' && <ReceivedLedger holdings={items} />}
+
       {/* قسم تتبع الهدف المالي للمستثمر */}
       {tab === 'overview' && (
         <GoalTracker goal={goal} setGoal={setGoal} monthlyAverage={monthlyAverage} weightedYield={weightedYield} />
@@ -146,6 +151,7 @@ export default function Portfolio({ onOpen }: { onOpen: (s: Stock) => void }) {
           updateCost={updateCost}
           deleteStock={deleteStock}
         />
+        <PortfolioBackup />
       </>)}
     </div>
   )

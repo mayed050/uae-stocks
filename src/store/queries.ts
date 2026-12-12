@@ -1,6 +1,6 @@
 import { QueryClient, queryOptions } from '@tanstack/react-query'
 import { SEED } from '@/data'
-import { parseDataset, HistorySchema, FinancialsSchema } from '@/data/schema'
+import { parseDataset, HistorySchema, FinancialsSchema, DividendArchiveSchema } from '@/data/schema'
 
 /** عميل الاستعلامات للتطبيق: البيانات تتحدّث يوميًا، فلا داعي لإعادة الجلب المتكررة. */
 export function createQueryClient(): QueryClient {
@@ -43,5 +43,12 @@ export const historyQuery = queryOptions({
 export const financialsQuery = queryOptions({
   queryKey: ['financials'],
   queryFn: async ({ signal }) => FinancialsSchema.parse(await getJson('financials.json', signal)),
+  staleTime: 30 * 60_000,
+})
+
+/** أرشيف التوزيعات التاريخي (dividends-history.json) — يُجلب عند فتح سجل سهم أو دفتر المحفظة. */
+export const dividendArchiveQuery = queryOptions({
+  queryKey: ['dividend-archive'],
+  queryFn: async ({ signal }) => DividendArchiveSchema.parse(await getJson('dividends-history.json', signal)),
   staleTime: 30 * 60_000,
 })

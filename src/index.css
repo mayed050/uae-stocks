@@ -639,3 +639,8 @@ th.sortable:hover{color:var(--txt)}
 h2.sec .dot.warn { background: var(--warn); }
 h2.sec .dot.muted { background: var(--muted); }
 .stale-badge { margin-inline-start: 8px; font-size: var(--fs-xs); font-weight: 800; color: var(--warn); background: color-mix(in srgb, var(--warn) 12%, transparent); border: 1px solid color-mix(in srgb, var(--warn) 40%, transparent); border-radius: var(--r-pill); padding: 2px 9px; }
+
+/* سجل التوزيعات في بطاقة السهم: جدول مدمج لا يحتاج عرض الجداول الكاملة */
+.tablewrap.sd-hist { box-shadow: none; }
+.sd-hist table { min-width: 0; font-size: var(--fs-sm); }
+.sd-hist th, .sd-hist td { padding: 8px 10px; }

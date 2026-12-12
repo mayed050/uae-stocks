@@ -304,3 +304,30 @@
 .pi-road-tag { font-size: var(--fs-2xs); padding: 1px 7px; border-radius: var(--r-xs); background: var(--line); color: var(--muted2); font-weight: 800; margin-inline-start: auto; }
 .roadmap-item.unlocked .pi-road-name { color: var(--good); }
 .roadmap-item.unlocked .pi-road-tag { background: color-mix(in srgb, var(--good) 10%, transparent); color: var(--good); }
+
+/* ===== دفتر التوزيعات المستلمة ===== */
+.panel.pl-panel { margin: 18px 0; }
+.pl-kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 14px; }
+.pl-kpis > div { background: var(--chip); border: 1px solid var(--line); border-radius: var(--r-md); padding: 10px 14px; display: flex; flex-direction: column; gap: 2px; }
+.pl-kpis b { font-size: var(--fs-lg); font-weight: 800; color: var(--txt); }
+.pl-k { font-size: var(--fs-xs); color: var(--muted); }
+.pl-months { display: flex; align-items: stretch; gap: 6px; block-size: 110px; margin: 6px 0 14px; }
+.pl-col { flex: 1; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; gap: 4px; }
+.pl-bar { inline-size: 100%; max-inline-size: 22px; min-block-size: 2px; border-radius: var(--r-xs) var(--r-xs) 0 0; background: var(--good); }
+.pl-col small { font-size: var(--fs-2xs); color: var(--muted); }
+.pl-col.now small { color: var(--brand); font-weight: 800; }
+.tablewrap.pl-table { box-shadow: none; }
+.pl-table table { min-width: 0; font-size: var(--fs-sm); }
+.pl-amt { font-weight: 800; color: var(--good); }
+.pl-note { font-size: var(--fs-xs); color: var(--muted); margin: 10px 0 0; }
+
+/* ===== نقل المحفظة ونسخها احتياطيًا ===== */
+.panel.pb-panel { margin: 18px 0; }
+.pb-note { font-size: var(--fs-sm); color: var(--muted); margin: 0 0 12px; }
+.pb-actions { display: flex; flex-wrap: wrap; gap: 8px; }
+.pb-confirm { border: 1px solid var(--edge-warn); background: var(--tint-warn); border-radius: var(--r-md); padding: 12px 14px; margin-bottom: 12px; }
+.pb-confirm p { margin: 0 0 10px; font-size: var(--fs-sm); }
+.chip.pb-primary { background: var(--brand-fill); color: #fff; border-color: transparent; }
+.pb-msg { min-block-size: 1.4em; margin: 10px 0 0; font-size: var(--fs-xs); color: var(--good); }
+.pb-msg.bad { color: var(--bad); }
+@media print { .pb-panel { display: none; } }
