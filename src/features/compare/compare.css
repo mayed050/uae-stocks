@@ -1,18 +1,18 @@
 /* ===== أصناف مستخرَجة من الأنماط المضمّنة (inline) في Compare.tsx — القيم نفسها دون تغيير ===== */
-.cmp-note { white-space: normal; min-width: 160px; display: inline-block; font-size: 12px; color: var(--muted); }
+.cmp-note { white-space: normal; min-width: 160px; display: inline-block; font-size: var(--fs-xs); color: var(--muted); }
 .panel.cmp-leader { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; padding: 14px 18px; margin-bottom: 18px; }
-.cmp-leader-h { font-weight: 800; font-size: 14px; color: var(--txt); }
+.cmp-leader-h { font-weight: 800; font-size: var(--fs-base); color: var(--txt); }
 .cmp-good { color: var(--good); }
-.cmp-leader-sub { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+.cmp-leader-sub { font-size: var(--fs-xs); color: var(--muted); margin-top: 3px; }
 .panel.cmp-radar { display: flex; flex-direction: column; align-items: center; }
 .panel-h.cmp-radar-h { width: 100%; text-align: right; }
 .cmp-radar-chart { width: 100%; max-width: 500px; }
 .legend.cmp-legend { margin-top: 14px; }
-.legend-item.cmp-legend-item { font-size: 13.5px; font-weight: 600; }
+.legend-item.cmp-legend-item { font-size: var(--fs-base); font-weight: 600; }
 .tablewrap thead th.cmp-th-k { background: var(--chip); color: var(--txt); font-weight: 800; }
 .tablewrap thead th.cmp-th { text-align: center; background: var(--chip); }
 .cellname.cmp-th-name { justify-content: center; }
 .tablewrap td.cmp-td-k { font-weight: 600; color: var(--muted); width: 220px; }
 .tablewrap td.cmp-td { text-align: center; }
 .tablewrap td.cmp-td.best { color: var(--good); font-weight: 800; background: color-mix(in srgb, var(--good) 8%, transparent); }
-.cmp-star { margin-inline-end: 4px; color: var(--warn); font-size: 13px; }
+.cmp-star { margin-inline-end: 4px; color: var(--warn); font-size: var(--fs-sm); }

@@ -11,6 +11,9 @@ import CalendarSubscribe from '@/components/CalendarSubscribe'
 
 const WINDOW_DAYS = 30
 const SHOWN = 8
+/** حين تخلو الأيام الثلاثون القادمة: ما صُرف خلال هذه المدة الأخيرة (للتأكد من وصوله). */
+const RECENT_DAYS = 21
+const RECENT_SHOWN = 4
 
 const STEP_LABEL: Record<EventStep, string> = {
   lastEnt: 'آخر يوم شراء',
@@ -60,6 +63,22 @@ export default function UpcomingDividends({
 
   const visible = scope === 'portfolio' ? rows.filter((r) => isInPortfolio(r.stock.sym)) : rows
 
+  // حالة فارغة مفيدة: آخر ما صُرف من توزيعات (موعد الدفع خلال الأيام الـ21 الماضية)
+  const recent = useMemo(() => {
+    if (visible.length) return []
+    const today = new Date()
+    const start = new Date(today.getFullYear(), today.getMonth(), today.getDate())
+    return stocks
+      .filter((s) => scope === 'all' || isInPortfolio(s.sym))
+      .flatMap((s) => {
+        const d = s.div.pay ? new Date(`${s.div.pay}T00:00:00`) : null
+        const ago = d ? Math.round((start.getTime() - d.getTime()) / 86400000) : -1
+        return d && ago >= 0 && ago <= RECENT_DAYS ? [{ stock: s, date: d, ago }] : []
+      })
+      .sort((a, b) => a.ago - b.ago)
+      .slice(0, RECENT_SHOWN)
+  }, [visible.length, stocks, scope, isInPortfolio])
+
   return (
     <section className="panel ov-agenda" aria-labelledby="ov-agenda-h">
       <div className="ov-agenda-head">
@@ -78,9 +97,39 @@ export default function UpcomingDividends({
       </div>
 
       {visible.length === 0 ? (
-        <p className="ov-agenda-empty">
-          {scope === 'portfolio' ? 'لا مواعيد توزيع لأسهم محفظتك خلال الثلاثين يومًا القادمة.' : 'لا مواعيد توزيع معلنة خلال الثلاثين يومًا القادمة.'}
-        </p>
+        <div className="ov-agenda-empty">
+          <p>
+            {scope === 'portfolio' ? 'لا مواعيد توزيع لأسهم محفظتك خلال الثلاثين يومًا القادمة.' : 'لا مواعيد توزيع معلنة خلال الثلاثين يومًا القادمة.'}{' '}
+            <span className="ov-agenda-season">أغلب إعلانات التوزيعات السنوية تصدر مع الجمعيات العمومية بين فبراير وأبريل.</span>
+          </p>
+          {recent.length > 0 && (
+            <>
+              <h3 className="ov-agenda-sub">صُرف مؤخرًا — تأكّد من وصوله إلى حسابك</h3>
+              <ul className="ov-agenda-list">
+                {recent.map((r) => (
+                  <li key={r.stock.sym}>
+                    <button className="ov-ag-item step-pay" onClick={() => onOpen(r.stock)}>
+                      <span className="ov-ag-date">
+                        <b>{r.date.getDate()}</b>
+                        <small>{MONTHS_AR[r.date.getMonth()]}</small>
+                      </span>
+                      <Avatar sym={r.stock.sym} size={30} />
+                      <span className="ov-ag-stock">
+                        <span className="ov-ag-name">{r.stock.name.split('—')[0]?.trim()}</span>
+                        <span className="ov-ag-sym">{r.stock.sym}</span>
+                      </span>
+                      <span className="ov-ag-detail">
+                        <span className="ov-ag-step">{STEP_LABEL.pay}</span>
+                        <span className="ov-ag-ps">{r.stock.div.ps ?? '—'}</span>
+                      </span>
+                      <span className="ov-ag-when">{r.ago === 0 ? 'اليوم' : r.ago === 1 ? 'أمس' : r.ago === 2 ? 'قبل يومين' : `قبل ${r.ago} ${r.ago <= 10 ? 'أيام' : 'يومًا'}`}</span>
+                    </button>
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+        </div>
       ) : (
         <ul className="ov-agenda-list">
           {visible.slice(0, SHOWN).map((r) => (

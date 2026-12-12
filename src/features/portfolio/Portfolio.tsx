@@ -70,19 +70,16 @@ export default function Portfolio({ onOpen }: { onOpen: (s: Stock) => void }) {
       {/* بطاقات الإحصائيات الكلية للمحفظة */}
       <div className="stats">
         <StatCard
-          color="var(--brand)"
           value={`${totalInvested.toLocaleString('en-US')} درهم`}
           label="إجمالي المبالغ المستثمرة"
           sub={`${items.length} شركات مضافة`}
         />
         <StatCard
-          color="var(--good)"
           value={`${Math.round(totalAnnualDividends).toLocaleString('en-US')} درهم`}
           label="الأرباح السنوية المتوقعة"
           sub={`بمتوسط ${Math.round(monthlyAverage).toLocaleString('en-US')} درهم شهرياً`}
         />
         <StatCard
-          color="var(--warn)"
           value={`${weightedYield.toFixed(2)}%`}
           label="عائد توزيعات المحفظة الإجمالي"
           sub="متوسط مرجح للعائد النقدي"

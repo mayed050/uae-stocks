@@ -89,7 +89,7 @@ export default function Sustainability({ onOpen }: { onOpen: (s: Stock) => void 
         <StatCard color="var(--good)" value={counts.stable} label={CLASS_LABEL.stable} sub="عائد ≥ 4% بدرجة ≥ 60" />
         <StatCard color="var(--brand)" value={counts.growth} label={CLASS_LABEL.growth} sub="عائد أدنى بأساس مالي مقبول" />
         <StatCard color="var(--bad)" value={counts.risk} label={CLASS_LABEL.risk} sub="عائد لا تسنده الأرباح أو النقد" />
-        <StatCard color="var(--warn)" value={soon.length} label="آخر يوم شراء خلال 30 يومًا" sub={`منها ${soon.filter((r) => r.e!.window === 7).length} خلال 7 أيام`} />
+        <StatCard color={soon.length > 0 ? 'var(--warn)' : undefined} value={soon.length} label="آخر يوم شراء خلال 30 يومًا" sub={`منها ${soon.filter((r) => r.e!.window === 7).length} خلال 7 أيام`} />
       </div>
 
       <h2 className="sec">
