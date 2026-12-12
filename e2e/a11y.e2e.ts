@@ -10,6 +10,8 @@ for (const theme of ['light', 'dark'] as const) {
       await setTheme(page, theme)
       await page.goto(route)
       await page.waitForLoadState('networkidle')
+      if (route.includes('stock=')) await page.getByRole('dialog').waitFor()
+      await page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished)))
       const { violations } = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa']).analyze()
       const summary = violations.map((v) => `${v.id} (${v.impact}) × ${v.nodes.length}: ${v.nodes[0]?.target.join(' ')}`)
       expect(summary).toEqual([])

@@ -18,6 +18,8 @@ export default defineConfig({
     baseURL: `http://localhost:${PORT}${BASE_PATH}`,
     locale: 'ar-AE',
     timezoneId: 'Asia/Dubai',
+    // بلا حركات انتقال: فحص التباين أثناء ظهور النافذة تدريجيًا يقرأ ألوانًا نصف شفافة فيفشل عشوائيًا
+    reducedMotion: 'reduce',
     trace: 'retain-on-failure',
     // يتيح تشغيلها محليًا بمتصفح Chromium مثبّت مسبقًا بدل تنزيل نسخة Playwright
     launchOptions: process.env.PW_CHROMIUM ? { executablePath: process.env.PW_CHROMIUM } : {},
