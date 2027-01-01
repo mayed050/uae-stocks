@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T19:32:25.615Z",
+  "lastUpdated": "2027-01-01T19:29:20.892Z",
   "source": "tradingview+yahoo",
   "stocks": [
     {
@@ -11,8 +11,8 @@
       "yahoo": "DEWA.AE",
       "priceAuto": true,
       "price": 2.97,
-      "asof": "2026-12-31",
-      "mcap": "147 مليار",
+      "asof": "2027-01-01",
+      "mcap": "149 مليار",
       "pe": 16.3,
       "eps": "0.17",
       "roe": "14%",
@@ -30,12 +30,12 @@
         "note": "التزام سنوي ~6.2 مليار درهم",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.1885,
+        "ttmPs": 0.186,
         "src": {
           "url": "https://feeds.dfm.ae/documents/efsah/2026/Aug/12/e82cca07-74c9-4d8e-b16b-ef961fcc9d52/DEWA.DFM.Circular.Aug.12.2026.Vupload.Pdf.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -60,8 +60,8 @@
       "yahoo": "EMIRATESNBD.AE",
       "priceAuto": true,
       "price": 38.8,
-      "asof": "2026-12-31",
-      "mcap": "243 مليار",
+      "asof": "2027-01-01",
+      "mcap": "245 مليار",
       "pe": 10.3,
       "eps": "3.71",
       "roe": "22%",
@@ -78,12 +78,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 1.0078,
+        "ttmPs": 1,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Feb/17/bd7e4dbd-587e-4724-90ca-12cff8f6efe6/ENBD%20GAM%20Results%2017..pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -108,8 +108,8 @@
       "yahoo": "DIB.AE",
       "priceAuto": true,
       "price": 11.28,
-      "asof": "2026-12-31",
-      "mcap": "83.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "81.5 مليار",
       "pe": 11.4,
       "eps": "0.98",
       "roe": "16%",
@@ -117,7 +117,7 @@
       "rev": "12.8 مليار",
       "div": {
         "ps": "0.35 درهم (35%)",
-        "yld": "~3.0%",
+        "yld": "~3.1%",
         "lastEnt": "2026-04-09",
         "exd": "2026-04-10",
         "rec": "2026-04-13",
@@ -126,12 +126,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.3433,
+        "ttmPs": 0.35,
         "src": {
           "url": "https://feeds.dfm.ae/documents//2026/Apr/1/519e0ac9-753e-4c62-8a12-bd7792a9da58/DIB%20BODRES%2001%2004%20202.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -156,7 +156,7 @@
       "yahoo": "EMAAR.AE",
       "priceAuto": true,
       "price": 14.54,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "129 مليار",
       "pe": 6.6,
       "eps": "2.14",
@@ -165,7 +165,7 @@
       "rev": "49.6 مليار",
       "div": {
         "ps": "50 فلس",
-        "yld": "~6.8%",
+        "yld": "~6.9%",
         "lastEnt": "2026-11-12",
         "exd": "2026-11-13",
         "rec": "2026-11-16",
@@ -175,12 +175,12 @@
         "note": "توزيع مرتفع حساس للدورة العقارية",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.9959,
+        "ttmPs": 1,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Nov/4/bd7523db-e2b6-48b4-82fa-f191cfb6cb9a/EP%20General%20Assembly%20Results%204%20Nov%2026.Pdf.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -205,8 +205,8 @@
       "yahoo": "DU.AE",
       "priceAuto": true,
       "price": 15.48,
-      "asof": "2026-12-31",
-      "mcap": "69.3 مليار",
+      "asof": "2027-01-01",
+      "mcap": "70.2 مليار",
       "pe": 22.3,
       "eps": "0.64",
       "roe": "19%",
@@ -223,12 +223,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.6686,
+        "ttmPs": 0.66,
         "src": {
           "url": "https://feeds.dfm.ae/documents//2026/Jul/22/e6ee3121-df18-43d0-895e-e05d5b39bfd6/RME14%202026%2007%2022%20Notification%20Of%20The%20Results%20Of%20Th.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -253,8 +253,8 @@
       "yahoo": "SALIK.AE",
       "priceAuto": true,
       "price": 6.14,
-      "asof": "2026-12-31",
-      "mcap": "46.2 مليار",
+      "asof": "2027-01-01",
+      "mcap": "46 مليار",
       "pe": 31.6,
       "eps": "0.20",
       "roe": "42%",
@@ -272,12 +272,12 @@
         "note": "إجمالي سنوي ~22 فلس",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.1848,
+        "ttmPs": 0.1854,
         "src": {
           "url": "https://feeds.dfm.ae/documents//2026/Oct/6/c9b066be-9cce-41c6-89c1-194595d8b24e/BOD%20SALIK%20%205%20For%202026%20Outcome.Pdf.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -302,8 +302,8 @@
       "yahoo": "TALABAT.AE",
       "priceAuto": true,
       "price": 1.17,
-      "asof": "2026-12-31",
-      "mcap": "27.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "27.2 مليار",
       "pe": 13.5,
       "eps": "0.08",
       "roe": "24%",
@@ -321,13 +321,13 @@
         "note": "إدراج حديث بالبورصة",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.0614,
+        "ttmPs": 0.0611,
         "src": {
           "url": "https://feeds.dfm.ae/documents//2026/Sep/17/2d4810b3-e0d9-449c-a5eb-dbf17f43754f/DFM%20Notice%20%20%20BOD%20005%202026%20%20%20Bypassing%20Meeting%20Resu.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -352,8 +352,8 @@
       "yahoo": "EMPOWER.AE",
       "priceAuto": true,
       "price": 1.7,
-      "asof": "2026-12-31",
-      "mcap": "16.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "17 مليار",
       "pe": 15.9,
       "eps": "0.10",
       "roe": "14%",
@@ -361,7 +361,7 @@
       "rev": "3.42 مليار",
       "div": {
         "ps": "4.4 فلس",
-        "yld": "~5.2%",
+        "yld": "~5.1%",
         "lastEnt": "2026-09-29",
         "exd": "2026-09-30",
         "rec": "2026-10-01",
@@ -370,13 +370,13 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.0883,
+        "ttmPs": 0.0875,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Mar/26/c56d10eb-4cd8-4aab-9949-1f9c628d2d09/EMPOWER%20GARES%2026.03..pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -401,8 +401,8 @@
       "yahoo": "TECOM.AE",
       "priceAuto": true,
       "price": 3.57,
-      "asof": "2026-12-31",
-      "mcap": "17.5 مليار",
+      "asof": "2027-01-01",
+      "mcap": "17.8 مليار",
       "pe": 8.1,
       "eps": "0.21",
       "roe": "12%",
@@ -410,7 +410,7 @@
       "rev": "2.2 مليار",
       "div": {
         "ps": "8.8 فلس",
-        "yld": "~5.0%",
+        "yld": "~4.9%",
         "lastEnt": "2026-08-06",
         "exd": "2026-08-07",
         "rec": "2026-08-10",
@@ -419,12 +419,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.18,
+        "ttmPs": 0.176,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Jul/29/6c4f7759-0c27-47e0-bfc3-f585a871cf5b/TECOM%20BODRES%2029%2007%202026.Pdf.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -449,8 +449,8 @@
       "yahoo": "AIRARABIA.AE",
       "priceAuto": true,
       "price": 5.2,
-      "asof": "2026-12-31",
-      "mcap": "24.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "24.3 مليار",
       "pe": 22.6,
       "eps": "0.32",
       "roe": "18%",
@@ -467,12 +467,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.3023,
+        "ttmPs": 0.3,
         "src": {
           "url": "https://press.airarabia.com/air-arabia-shareholders-approve-30-dividend-distribution-at-annual-general-meeting/",
           "label": "بيان العربية للطيران: إقرار الجمعية العمومية توزيع 30% (12 مارس 2026)",
@@ -497,8 +497,8 @@
       "yahoo": "DTC.AE",
       "priceAuto": true,
       "price": 2.45,
-      "asof": "2026-12-31",
-      "mcap": "6.2 مليار",
+      "asof": "2027-01-01",
+      "mcap": "6.1 مليار",
       "pe": 29.3,
       "eps": "0.14",
       "roe": "22%",
@@ -515,12 +515,12 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.1206,
+        "ttmPs": 0.1211,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Apr/7/549fb1c3-510f-437d-bb45-18e1ae969ae8/DTC%20BODRES%2008%2004%20202.pdf",
           "label": "إفصاح تاكسي دبي لسوق دبي المالي: نتائج الجمعية العمومية (7 أبريل 2026)",
@@ -545,8 +545,8 @@
       "yahoo": "EMAARDEV.AE",
       "priceAuto": true,
       "price": 14.7,
-      "asof": "2026-12-31",
-      "mcap": "58.7 مليار",
+      "asof": "2027-01-01",
+      "mcap": "58.8 مليار",
       "pe": 4.4,
       "eps": "1.65",
       "roe": "32%",
@@ -563,12 +563,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 1.0014,
+        "ttmPs": 1,
         "src": {
           "url": "https://www.emaar.com/en/press-release-listing/emaar-development-announces-100-dividend-payout-of-aed-4-billion-us-1-1-billion",
           "label": "بيان إعمار: إقرار توزيع 4 مليارات درهم = 100% من رأس المال (26 مارس 2026)",
@@ -593,7 +593,7 @@
       "yahoo": "DFM.AE",
       "priceAuto": true,
       "price": 1.58,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "12.6 مليار",
       "pe": 19.3,
       "eps": "0.04",
@@ -611,12 +611,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.0654,
+        "ttmPs": 0.065,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Mar/03/f46fe01e-87a3-473f-a4f4-cf4e38297300/AGM_PressAd_EN2026_web.pdf",
           "label": "دعوة الجمعية العمومية لسوق دبي المالي (25 مارس 2026): الأحقية لمسجّلي 6 أبريل 2026",
@@ -641,8 +641,8 @@
       "yahoo": "MASQ.AE",
       "priceAuto": true,
       "price": 304,
-      "asof": "2026-12-31",
-      "mcap": "63.2 مليار",
+      "asof": "2027-01-01",
+      "mcap": "61 مليار",
       "pe": 8.5,
       "eps": "43.00",
       "roe": "24%",
@@ -650,7 +650,7 @@
       "rev": "11.50 مليار",
       "div": {
         "ps": "10.20 درهم (102%)",
-        "yld": "~3.2%",
+        "yld": "~3.4%",
         "lastEnt": "2026-03-18",
         "exd": "2026-03-19",
         "rec": "2026-03-20",
@@ -659,12 +659,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 9.8501,
+        "ttmPs": 10.2,
         "src": {
           "url": "https://www.mashreq.com/-/jssmedia/pdfs/aboutus/investors/2026/AGM-Results-2026.ashx",
           "label": "نتائج الجمعية العمومية للمشرق (10 مارس 2026)",
@@ -690,7 +690,7 @@
       "yahoo": "DIC.AE",
       "priceAuto": true,
       "price": 4.18,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "17.8 مليار",
       "pe": 11.3,
       "eps": "0.26",
@@ -708,7 +708,7 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -738,7 +738,7 @@
       "yahoo": "GFH.AE",
       "priceAuto": true,
       "price": 1.65,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "7.4 مليار",
       "pe": 10.1,
       "eps": "0.026",
@@ -756,7 +756,7 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -787,8 +787,8 @@
       "yahoo": "ALANSARI.AE",
       "priceAuto": true,
       "price": 0.964,
-      "asof": "2026-12-31",
-      "mcap": "7 مليار",
+      "asof": "2027-01-01",
+      "mcap": "7.2 مليار",
       "pe": 22,
       "eps": "0.066",
       "roe": "38%",
@@ -796,7 +796,7 @@
       "rev": "1.10 مليار",
       "div": {
         "ps": "2 فلس",
-        "yld": "~6.3%",
+        "yld": "~6.2%",
         "lastEnt": null,
         "exd": "2026-04-03",
         "rec": null,
@@ -805,13 +805,13 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "yld"
           ]
         },
-        "ttmPs": 0.0609,
+        "ttmPs": 0.0594,
         "note": "الإجمالي عن 2025: 4 فلوس على شريحتين متساويتين"
       },
       "change": 2.55,
@@ -832,7 +832,7 @@
       "yahoo": "SPINNEYS.AE",
       "priceAuto": true,
       "price": 1.335,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "4.8 مليار",
       "pe": 13.4,
       "eps": "0.076",
@@ -841,7 +841,7 @@
       "rev": "3.00 مليار",
       "div": {
         "ps": "3.4 فلس",
-        "yld": "~5.3%",
+        "yld": "~5.2%",
         "lastEnt": "2026-08-18",
         "exd": "2026-08-19",
         "rec": "2026-08-20",
@@ -850,12 +850,12 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.0703,
+        "ttmPs": 0.07,
         "src": {
           "url": "https://feeds.dfm.ae/documents/2026/Aug/10/73d8346c-ed36-4a95-b90b-64298cea73a0/Board%20Meeting%20Results%20Disclosure%2010%20August%202026.Pd.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -880,7 +880,7 @@
       "yahoo": "PARKIN.AE",
       "priceAuto": true,
       "price": 6.71,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "20.1 مليار",
       "pe": 27.4,
       "eps": "0.088",
@@ -898,12 +898,12 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.232,
+        "ttmPs": 0.2317,
         "src": {
           "url": "https://feeds.dfm.ae/documents//2026/Oct/5/f0c31df0-4b37-4ce4-8b47-23b18d249c51/Dividend%20Bod%20Meeting%20Results%20%205%20Oct%202026.Pdf.pdf",
           "label": "إفصاح الشركة على موقع سوق دبي المالي",
@@ -929,7 +929,7 @@
       "yahoo": "AMANAT.AE",
       "priceAuto": true,
       "price": 1.69,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "4.2 مليار",
       "pe": 25,
       "eps": "0.065",
@@ -947,7 +947,7 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -979,8 +979,8 @@
       "priceAuto": true,
       "tradingview": "ADX-FAB",
       "price": 22.5,
-      "asof": "2026-12-31",
-      "mcap": "245 مليار",
+      "asof": "2027-01-01",
+      "mcap": "248 مليار",
       "pe": 11.9,
       "eps": "1.90",
       "roe": "14%",
@@ -997,14 +997,14 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
             "yld"
           ]
         },
-        "ttmPs": 0.8108,
+        "ttmPs": 0.8,
         "src": {
           "url": "https://www.bankfab.com/en-ae/about-fab/group/in-the-media/fab-shareholders-approve-record-dividend-agm",
           "label": "بيان بنك أبوظبي الأول: إقرار توزيع 80 فلسًا للسهم (11 مارس 2026)",
@@ -1030,8 +1030,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADCB",
       "price": 19.62,
-      "asof": "2026-12-31",
-      "mcap": "154 مليار",
+      "asof": "2027-01-01",
+      "mcap": "155 مليار",
       "pe": 11.9,
       "eps": "1.05",
       "roe": "15%",
@@ -1048,12 +1048,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.6358
+        "ttmPs": 0.63
       },
       "change": 0.93,
       "open": 19.36,
@@ -1074,8 +1074,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADIB",
       "price": 24.2,
-      "asof": "2026-12-31",
-      "mcap": "89.6 مليار",
+      "asof": "2027-01-01",
+      "mcap": "90.5 مليار",
       "pe": 13.4,
       "eps": "1.74",
       "roe": "18%",
@@ -1092,13 +1092,13 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "pay",
             "yld"
           ]
         },
-        "ttmPs": 0.9736,
+        "ttmPs": 0.9647,
         "src": {
           "url": "https://www.adib.ae/-/media/project/adib/adibsite/docs/investor-relations/agm/2026/agm-invitation.pdf",
           "label": "دعوة الجمعية العمومية لمصرف أبوظبي الإسلامي (مارس 2026) — الأحقية والاستبعاد",
@@ -1124,8 +1124,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADNIC",
       "price": 8.3,
-      "asof": "2026-12-31",
-      "mcap": "4.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "4.7 مليار",
       "pe": 9.7,
       "eps": "0.83",
       "roe": "12%",
@@ -1133,7 +1133,7 @@
       "rev": "1.8 مليار",
       "div": {
         "ps": "0.47 درهم (47%)",
-        "yld": "~5.6%",
+        "yld": "~5.7%",
         "lastEnt": null,
         "exd": "2026-03-18",
         "rec": null,
@@ -1142,14 +1142,14 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
             "yld"
           ]
         },
-        "ttmPs": 0.4661,
+        "ttmPs": 0.47,
         "src": {
           "url": "https://adnic.ae/-/adnic-shareholders-approve-cash-dividends-of-47-at-the-annual-general-meeting",
           "label": "بيان أدنيك: إقرار توزيع 47% (13 مارس 2026)",
@@ -1175,7 +1175,7 @@
       "priceAuto": true,
       "tradingview": "ADX-ETISALAT",
       "price": 26,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "226 مليار",
       "pe": 11.4,
       "eps": "1.32",
@@ -1193,7 +1193,7 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -1222,8 +1222,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADNOCGAS",
       "price": 3.96,
-      "asof": "2026-12-31",
-      "mcap": "302 مليار",
+      "asof": "2027-01-01",
+      "mcap": "304 مليار",
       "pe": 19.4,
       "eps": "0.24",
       "roe": "16%",
@@ -1240,13 +1240,13 @@
         "freq": "ربعي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.1788,
+        "ttmPs": 0.1779,
         "src": {
           "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCGAS&secCode=ADNOCGAS&date=2026-11-09",
           "label": "الجمعية العمومية على موقع سوق أبوظبي",
@@ -1272,8 +1272,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADNOCDIST",
       "price": 4.02,
-      "asof": "2026-12-31",
-      "mcap": "50.4 مليار",
+      "asof": "2027-01-01",
+      "mcap": "50.2 مليار",
       "pe": 14.1,
       "eps": "0.22",
       "roe": "21%",
@@ -1290,13 +1290,13 @@
         "freq": "ربعي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.2565,
+        "ttmPs": 0.2571,
         "src": {
           "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDIST&secCode=ADNOCDIST&date=2026-11-06",
           "label": "الجمعية العمومية على موقع سوق أبوظبي",
@@ -1322,8 +1322,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADNOCDRILL",
       "price": 6.05,
-      "asof": "2026-12-31",
-      "mcap": "96 مليار",
+      "asof": "2027-01-01",
+      "mcap": "96.8 مليار",
       "pe": 18.1,
       "eps": "0.32",
       "roe": "20%",
@@ -1340,13 +1340,13 @@
         "freq": "ربعي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.2603,
+        "ttmPs": 0.2582,
         "src": {
           "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCDRILL&secCode=ADNOCDRILL&date=2026-10-26",
           "label": "الجمعية العمومية على موقع سوق أبوظبي",
@@ -1372,8 +1372,8 @@
       "priceAuto": true,
       "tradingview": "ADX-NMDCENR",
       "price": 2.59,
-      "asof": "2026-12-31",
-      "mcap": "13 مليار",
+      "asof": "2027-01-01",
+      "mcap": "12.9 مليار",
       "pe": 12.1,
       "eps": "0.31",
       "roe": "15%",
@@ -1390,12 +1390,12 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
         },
-        "ttmPs": 0.1594,
+        "ttmPs": 0.1601,
         "src": {
           "url": "https://www.nmdc-energy.com/en/investor-relations/share-information/dividends/",
           "label": "صفحة التوزيعات لدى إن إم دي سي إنرجي: الاستبعاد 12 مارس والدفع 2 أبريل 2026",
@@ -1421,7 +1421,7 @@
       "priceAuto": true,
       "tradingview": "ADX-IHC",
       "price": 308,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "676 مليار",
       "pe": 20.5,
       "eps": "14.20",
@@ -1457,8 +1457,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ALDAR",
       "price": 9.9,
-      "asof": "2026-12-31",
-      "mcap": "77.4 مليار",
+      "asof": "2027-01-01",
+      "mcap": "77.8 مليار",
       "pe": 9.1,
       "eps": "0.56",
       "roe": "12%",
@@ -1475,13 +1475,13 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "yld"
           ]
         },
-        "ttmPs": 0.206,
+        "ttmPs": 0.205,
         "src": {
           "url": "https://www.aldar.com/en/news-and-media/aldar-q1-fy-2026-financial-results",
           "label": "بيان ألدار للربع الأول 2026: توزيع 0.205 درهم للسهم في أبريل",
@@ -1507,8 +1507,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ALPHADHABI",
       "price": 7.49,
-      "asof": "2026-12-31",
-      "mcap": "74.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "74.9 مليار",
       "pe": 7.3,
       "eps": "1.30",
       "roe": "17%",
@@ -1525,7 +1525,7 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -1533,7 +1533,7 @@
             "yld"
           ]
         },
-        "ttmPs": 0.2003
+        "ttmPs": 0.2
       },
       "change": 0.13,
       "open": 7.5,
@@ -1554,8 +1554,8 @@
       "priceAuto": true,
       "tradingview": "ADX-ADNOCLS",
       "price": 9.68,
-      "asof": "2026-12-31",
-      "mcap": "69.5 مليار",
+      "asof": "2027-01-01",
+      "mcap": "71.6 مليار",
       "pe": 8.9,
       "eps": "0.26",
       "roe": "21%",
@@ -1563,7 +1563,7 @@
       "rev": "9.50 مليار",
       "div": {
         "ps": "4.2 فلس",
-        "yld": "~1.8%",
+        "yld": "~1.7%",
         "lastEnt": "2026-11-19",
         "exd": "2026-11-20",
         "rec": "2026-11-23",
@@ -1572,13 +1572,13 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
           ]
         },
-        "ttmPs": 0.1722,
+        "ttmPs": 0.1672,
         "src": {
           "url": "https://www.adx.ae/main-market/company-profile/assembly-meetings?symbols=ADNOCLS&secCode=ADNOCLS&date=2026-11-11",
           "label": "الجمعية العمومية على موقع سوق أبوظبي",
@@ -1604,8 +1604,8 @@
       "priceAuto": true,
       "tradingview": "ADX-2POINTZERO",
       "price": 2.03,
-      "asof": "2026-12-31",
-      "mcap": "70.5 مليار",
+      "asof": "2027-01-01",
+      "mcap": "70.2 مليار",
       "pe": 7.4,
       "eps": "0.12",
       "roe": "9%",
@@ -1640,8 +1640,8 @@
       "priceAuto": true,
       "tradingview": "ADX-BOROUGE",
       "price": 2.59,
-      "asof": "2026-12-31",
-      "mcap": "78.5 مليار",
+      "asof": "2027-01-01",
+      "mcap": "77.8 مليار",
       "pe": 27,
       "eps": "0.12",
       "roe": "15%",
@@ -1649,7 +1649,7 @@
       "rev": "21.00 مليار",
       "div": {
         "ps": "8.1 فلس",
-        "yld": "~6.2%",
+        "yld": "~6.3%",
         "lastEnt": null,
         "exd": "2026-08-31",
         "rec": null,
@@ -1658,7 +1658,7 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -1666,7 +1666,7 @@
             "yld"
           ]
         },
-        "ttmPs": 0.1608
+        "ttmPs": 0.162
       },
       "change": -0.77,
       "open": 2.61,
@@ -1687,7 +1687,7 @@
       "priceAuto": true,
       "tradingview": "ADX-WAHA",
       "price": 2.18,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "4.1 مليار",
       "pe": 3.9,
       "eps": "0.18",
@@ -1705,7 +1705,7 @@
         "freq": "سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "yld"
@@ -1732,7 +1732,7 @@
       "priceAuto": true,
       "tradingview": "ADX-DANA",
       "price": 0.847,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "5.9 مليار",
       "pe": 9,
       "eps": "0.08",
@@ -1750,7 +1750,7 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "yld"
@@ -1782,7 +1782,7 @@
       "priceAuto": true,
       "tradingview": "ADX-BURJEEL",
       "price": 1.37,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "7.1 مليار",
       "pe": 14.5,
       "eps": "0.10",
@@ -1800,7 +1800,7 @@
         "freq": "نصف سنوي",
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "yld"
@@ -1832,8 +1832,8 @@
       "priceAuto": true,
       "tradingview": "ADX-PHX",
       "price": 0.395,
-      "asof": "2026-12-31",
-      "mcap": "2.3 مليار",
+      "asof": "2027-01-01",
+      "mcap": "2.4 مليار",
       "pe": 18,
       "eps": "0.06",
       "roe": "15%",
@@ -1867,8 +1867,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.2,
-      "asof": "2026-12-31",
-      "mcap": "11.3 مليار",
+      "asof": "2027-01-01",
+      "mcap": "11.4 مليار",
       "pe": null,
       "eps": "-0.01",
       "roe": "-1.1%",
@@ -1902,8 +1902,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 10.12,
-      "asof": "2026-12-31",
-      "mcap": "303 مليون",
+      "asof": "2027-01-01",
+      "mcap": "306 مليون",
       "pe": 5.9,
       "eps": "1.72",
       "roe": "14.8%",
@@ -1911,17 +1911,17 @@
       "rev": "863 مليون",
       "div": {
         "ps": "50 فلس",
-        "yld": "~5.0%",
+        "yld": "~4.9%",
         "lastEnt": "2026-04-09",
         "exd": "2026-04-10",
         "rec": "2026-04-13",
         "pay": "2026-04-22",
         "agm": "2026-04-01",
         "freq": null,
-        "ttmPs": 0.506,
+        "ttmPs": 0.5,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -1951,8 +1951,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 20.8,
-      "asof": "2026-12-31",
-      "mcap": "623 مليون",
+      "asof": "2027-01-01",
+      "mcap": "624 مليون",
       "pe": 5.5,
       "eps": "3.78",
       "roe": "40.1%",
@@ -1986,7 +1986,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.32,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "14.3 مليار",
       "pe": 9.5,
       "eps": "0.35",
@@ -2002,10 +2002,10 @@
         "pay": "2026-04-07",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.1839,
+        "ttmPs": 0.1833,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2032,7 +2032,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.382,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "136 مليون",
       "pe": null,
       "eps": "-0.08",
@@ -2067,8 +2067,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.249,
-      "asof": "2026-12-31",
-      "mcap": "716 مليون",
+      "asof": "2027-01-01",
+      "mcap": "713 مليون",
       "pe": 14.7,
       "eps": "0.02",
       "roe": null,
@@ -2102,8 +2102,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.312,
-      "asof": "2026-12-31",
-      "mcap": "819 مليون",
+      "asof": "2027-01-01",
+      "mcap": "811 مليون",
       "pe": null,
       "eps": "-0.11",
       "roe": "-10%",
@@ -2137,8 +2137,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 14.1,
-      "asof": "2026-12-31",
-      "mcap": "45.7 مليار",
+      "asof": "2027-01-01",
+      "mcap": "45.9 مليار",
       "pe": 12.1,
       "eps": "1.17",
       "roe": "12.5%",
@@ -2153,10 +2153,10 @@
         "pay": null,
         "agm": null,
         "freq": null,
-        "ttmPs": 0.7473,
+        "ttmPs": 0.7447,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2183,8 +2183,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 24.84,
-      "asof": "2026-12-31",
-      "mcap": "21.2 مليار",
+      "asof": "2027-01-01",
+      "mcap": "21 مليار",
       "pe": 6.3,
       "eps": "3.97",
       "roe": "23%",
@@ -2199,10 +2199,10 @@
         "pay": "2026-04-04",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.9904,
+        "ttmPs": 1,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2229,8 +2229,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 32,
-      "asof": "2026-12-31",
-      "mcap": "2.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "2.9 مليار",
       "pe": 16.5,
       "eps": "1.94",
       "roe": "15.9%",
@@ -2238,17 +2238,17 @@
       "rev": "1.1 مليار",
       "div": {
         "ps": "1.1 درهم",
-        "yld": "~3.5%",
+        "yld": "~3.4%",
         "lastEnt": "2026-10-13",
         "exd": "2026-10-14",
         "rec": "2026-10-15",
         "pay": "2026-10-23",
         "agm": "2026-10-05",
         "freq": null,
-        "ttmPs": 1.1182,
+        "ttmPs": 1.1,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -2277,7 +2277,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.68,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.5 مليار",
       "pe": 11,
       "eps": "0.06",
@@ -2286,17 +2286,17 @@
       "rev": "1.9 مليار",
       "div": {
         "ps": "2.7 فلس",
-        "yld": "~10.1%",
+        "yld": "~9.8%",
         "lastEnt": "2026-10-06",
         "exd": "2026-10-07",
         "rec": "2026-10-08",
         "pay": "2026-10-27",
         "agm": "2026-09-28",
         "freq": null,
-        "ttmPs": 0.0685,
+        "ttmPs": 0.0666,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -2326,8 +2326,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.88,
-      "asof": "2026-12-31",
-      "mcap": "4.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "4.2 مليار",
       "pe": 15.2,
       "eps": "0.26",
       "roe": "20.5%",
@@ -2335,17 +2335,17 @@
       "rev": "745 مليون",
       "div": {
         "ps": "20 فلس",
-        "yld": "~5.3%",
+        "yld": "~5.2%",
         "lastEnt": null,
         "exd": "2026-04-02",
         "rec": null,
         "pay": "2026-04-21",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.2042,
+        "ttmPs": 0.2,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2372,7 +2372,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.91,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "5.8 مليار",
       "pe": 11.8,
       "eps": "0.25",
@@ -2391,7 +2391,7 @@
         "ttmPs": 0.2,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2418,7 +2418,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 5.95,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "981 مليون",
       "pe": 9.6,
       "eps": "0.62",
@@ -2437,7 +2437,7 @@
         "ttmPs": 0.45,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -2468,8 +2468,8 @@
       "tradingview": "DFM-TAKAFUL_EM",
       "priceAuto": true,
       "price": 1.76,
-      "asof": "2026-12-31",
-      "mcap": "369 مليون",
+      "asof": "2027-01-01",
+      "mcap": "371 مليون",
       "pe": 32.9,
       "eps": "0.05",
       "roe": "5.4%",
@@ -2503,7 +2503,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.395,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2.1 مليار",
       "pe": 1.2,
       "eps": "-0.25",
@@ -2522,7 +2522,7 @@
         "ttmPs": 0.49,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -2551,7 +2551,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.59,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "488 مليون",
       "pe": 9.4,
       "eps": "0.38",
@@ -2570,7 +2570,7 @@
         "ttmPs": 0.3,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2597,8 +2597,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.55,
-      "asof": "2026-12-31",
-      "mcap": "3.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "3.4 مليار",
       "pe": 27.1,
       "eps": "0.06",
       "roe": "2.5%",
@@ -2606,17 +2606,17 @@
       "rev": "312 مليون",
       "div": {
         "ps": "9.2 فلس",
-        "yld": "~12.9%",
+        "yld": "~11.9%",
         "lastEnt": null,
         "exd": "2026-09-30",
         "rec": null,
         "pay": "2026-10-21",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.1994,
+        "ttmPs": 0.184,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2643,8 +2643,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.68,
-      "asof": "2026-12-31",
-      "mcap": "653 مليون",
+      "asof": "2027-01-01",
+      "mcap": "670 مليون",
       "pe": 11.2,
       "eps": "0.24",
       "roe": "10.7%",
@@ -2713,8 +2713,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.28,
-      "asof": "2026-12-31",
-      "mcap": "2.9 مليار",
+      "asof": "2027-01-01",
+      "mcap": "2.8 مليار",
       "pe": 12.4,
       "eps": "0.1",
       "roe": "4.5%",
@@ -2729,10 +2729,10 @@
         "pay": "2026-05-28",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0201,
+        "ttmPs": 0.021,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -2759,7 +2759,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.59,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "15.1 مليار",
       "pe": 17.2,
       "eps": "0.09",
@@ -2778,7 +2778,7 @@
         "ttmPs": 0.056,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -2808,7 +2808,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.08,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "3.2 مليار",
       "pe": null,
       "eps": "0.1",
@@ -2843,8 +2843,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.665,
-      "asof": "2026-12-31",
-      "mcap": "1.3 مليار",
+      "asof": "2027-01-01",
+      "mcap": "1.4 مليار",
       "pe": 29.8,
       "eps": "0.06",
       "roe": "10.8%",
@@ -2878,7 +2878,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.918,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "433 مليون",
       "pe": null,
       "eps": "-0.01",
@@ -2913,8 +2913,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.1,
-      "asof": "2026-12-31",
-      "mcap": "522 مليون",
+      "asof": "2027-01-01",
+      "mcap": "506 مليون",
       "pe": 10.3,
       "eps": "0.11",
       "roe": "11.5%",
@@ -2922,17 +2922,17 @@
       "rev": "235 مليون",
       "div": {
         "ps": "5 فلس",
-        "yld": "~3.8%",
+        "yld": "~4.0%",
         "lastEnt": "2026-04-28",
         "exd": "2026-04-29",
         "rec": "2026-04-30",
         "pay": "2026-05-13",
         "agm": "2026-04-20",
         "freq": null,
-        "ttmPs": 0.0421,
+        "ttmPs": 0.0435,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -2962,7 +2962,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 11.44,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "23 مليار",
       "pe": 7.6,
       "eps": "1.51",
@@ -2981,7 +2981,7 @@
         "ttmPs": 0.63,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3008,7 +3008,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 8.66,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.3 مليار",
       "pe": 12.4,
       "eps": "0.7",
@@ -3017,17 +3017,17 @@
       "rev": "1.2 مليار",
       "div": {
         "ps": "56.7 فلس",
-        "yld": "~6.7%",
+        "yld": "~6.5%",
         "lastEnt": null,
         "exd": "2026-03-13",
         "rec": null,
         "pay": "2026-03-31",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.5767,
+        "ttmPs": 0.5667,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3054,7 +3054,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 5.95,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2.8 مليار",
       "pe": 50.5,
       "eps": "0.12",
@@ -3089,8 +3089,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.382,
-      "asof": "2026-12-31",
-      "mcap": "114 مليون",
+      "asof": "2027-01-01",
+      "mcap": "113 مليون",
       "pe": null,
       "eps": "-0.01",
       "roe": "-15.4%",
@@ -3124,8 +3124,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.515,
-      "asof": "2026-12-31",
-      "mcap": "488 مليون",
+      "asof": "2027-01-01",
+      "mcap": "485 مليون",
       "pe": null,
       "eps": "-0.04",
       "roe": "-3.3%",
@@ -3159,7 +3159,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.45,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "225 مليون",
       "pe": 9.7,
       "eps": "0.25",
@@ -3194,8 +3194,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.21,
-      "asof": "2026-12-31",
-      "mcap": "450 مليون",
+      "asof": "2027-01-01",
+      "mcap": "442 مليون",
       "pe": 6.3,
       "eps": "0.35",
       "roe": "26.7%",
@@ -3210,10 +3210,10 @@
         "pay": "2026-08-27",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0589,
+        "ttmPs": 0.06,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3240,8 +3240,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.56,
-      "asof": "2026-12-31",
-      "mcap": "19.9 مليار",
+      "asof": "2027-01-01",
+      "mcap": "20 مليار",
       "pe": 31.1,
       "eps": "0.11",
       "roe": "15.6%",
@@ -3275,7 +3275,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.76,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2 مليار",
       "pe": 12,
       "eps": "0.15",
@@ -3294,7 +3294,7 @@
         "ttmPs": 0.0357,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3321,8 +3321,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.36,
-      "asof": "2026-12-31",
-      "mcap": "17.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "17.7 مليار",
       "pe": 8.1,
       "eps": "0.17",
       "roe": "9.9%",
@@ -3337,10 +3337,10 @@
         "pay": "2026-08-31",
         "agm": "2026-08-03",
         "freq": null,
-        "ttmPs": 0.0854,
+        "ttmPs": 0.086,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -3369,7 +3369,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.15,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "3.8 مليار",
       "pe": 10.6,
       "eps": "0.2",
@@ -3385,10 +3385,10 @@
         "pay": "2026-04-28",
         "agm": "2026-04-07",
         "freq": null,
-        "ttmPs": 0.1394,
+        "ttmPs": 0.14,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -3418,8 +3418,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.41,
-      "asof": "2026-12-31",
-      "mcap": "571 مليون",
+      "asof": "2027-01-01",
+      "mcap": "579 مليون",
       "pe": 24.2,
       "eps": "0.06",
       "roe": "4.9%",
@@ -3453,8 +3453,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.29,
-      "asof": "2026-12-31",
-      "mcap": "7.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "7.6 مليار",
       "pe": null,
       "eps": "0.02",
       "roe": "4%",
@@ -3488,8 +3488,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 4.48,
-      "asof": "2026-12-31",
-      "mcap": "446 مليون",
+      "asof": "2027-01-01",
+      "mcap": "470 مليون",
       "pe": 8.9,
       "eps": "0.51",
       "roe": "17.7%",
@@ -3523,7 +3523,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.6,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.4 مليار",
       "pe": 22.6,
       "eps": "0.12",
@@ -3542,7 +3542,7 @@
         "ttmPs": 0.07,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -3572,8 +3572,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 12.32,
-      "asof": "2026-12-31",
-      "mcap": "3 مليار",
+      "asof": "2027-01-01",
+      "mcap": "3.1 مليار",
       "pe": 9,
       "eps": "1.38",
       "roe": "13.7%",
@@ -3607,7 +3607,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.73,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "30.3 مليار",
       "pe": 14.1,
       "eps": "0.19",
@@ -3626,7 +3626,7 @@
         "ttmPs": 0.0541,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3653,8 +3653,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.48,
-      "asof": "2026-12-31",
-      "mcap": "7.3 مليار",
+      "asof": "2027-01-01",
+      "mcap": "7.4 مليار",
       "pe": 8.8,
       "eps": "0.17",
       "roe": "58%",
@@ -3662,17 +3662,17 @@
       "rev": "17.6 مليار",
       "div": {
         "ps": "2 فلس",
-        "yld": "~4.8%",
+        "yld": "~4.7%",
         "lastEnt": "2026-10-22",
         "exd": "2026-10-23",
         "rec": "2026-10-26",
         "pay": "2026-10-29",
         "agm": "2026-10-14",
         "freq": null,
-        "ttmPs": 0.071,
+        "ttmPs": 0.07,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -3702,7 +3702,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 6.6,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "693 مليون",
       "pe": 4.8,
       "eps": "1.38",
@@ -3721,7 +3721,7 @@
         "ttmPs": 0.2857,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3736,7 +3736,7 @@
       "low": 6.6,
       "volume": 500,
       "high52": 6.6,
-      "low52": 4.02,
+      "low52": 4.47,
       "logo": "https://s3-symbol-logo.tradingview.com/abu-dhabi-national-takaful-co--big.svg"
     },
     {
@@ -3748,8 +3748,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.17,
-      "asof": "2026-12-31",
-      "mcap": "3.2 مليار",
+      "asof": "2027-01-01",
+      "mcap": "3.3 مليار",
       "pe": null,
       "eps": "-0.06",
       "roe": "-6.7%",
@@ -3783,7 +3783,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.28,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "8.8 مليار",
       "pe": 8.9,
       "eps": "0.14",
@@ -3818,8 +3818,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.9,
-      "asof": "2026-12-31",
-      "mcap": "14.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "13.8 مليار",
       "pe": null,
       "eps": "-0.06",
       "roe": "-3.9%",
@@ -3853,7 +3853,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 49.24,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "5.9 مليار",
       "pe": 5.3,
       "eps": "9.31",
@@ -3869,10 +3869,10 @@
         "pay": null,
         "agm": null,
         "freq": null,
-        "ttmPs": 1.7348,
+        "ttmPs": 1.7263,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -3896,8 +3896,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.523,
-      "asof": "2026-12-31",
-      "mcap": "6.5 مليار",
+      "asof": "2027-01-01",
+      "mcap": "6.6 مليار",
       "pe": 7.7,
       "eps": "0.07",
       "roe": "8.3%",
@@ -3905,17 +3905,17 @@
       "rev": "3.3 مليار",
       "div": {
         "ps": "3 فلس",
-        "yld": "~5.8%",
+        "yld": "~5.7%",
         "lastEnt": null,
         "exd": "2026-03-18",
         "rec": null,
         "pay": "2026-04-11",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0304,
+        "ttmPs": 0.03,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -3942,8 +3942,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.79,
-      "asof": "2026-12-31",
-      "mcap": "556 مليون",
+      "asof": "2027-01-01",
+      "mcap": "558 مليون",
       "pe": 149.2,
       "eps": "0.02",
       "roe": "3.1%",
@@ -3977,8 +3977,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.07,
-      "asof": "2026-12-31",
-      "mcap": "3.2 مليار",
+      "asof": "2027-01-01",
+      "mcap": "3.1 مليار",
       "pe": null,
       "eps": "-0.23",
       "roe": "-5.7%",
@@ -4012,8 +4012,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 6.23,
-      "asof": "2026-12-31",
-      "mcap": "6.9 مليار",
+      "asof": "2027-01-01",
+      "mcap": "6.8 مليار",
       "pe": 10.2,
       "eps": "0.61",
       "roe": "8.7%",
@@ -4028,10 +4028,10 @@
         "pay": "2026-04-11",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.2971,
+        "ttmPs": 0.3,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -4058,8 +4058,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.82,
-      "asof": "2026-12-31",
-      "mcap": "413 مليون",
+      "asof": "2027-01-01",
+      "mcap": "410 مليون",
       "pe": 472.7,
       "eps": "-0.06",
       "roe": "-3.1%",
@@ -4074,10 +4074,10 @@
         "pay": "2026-07-14",
         "agm": "2026-05-14",
         "freq": null,
-        "ttmPs": 0.0232,
+        "ttmPs": 0.0234,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -4107,8 +4107,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 10.1,
-      "asof": "2026-12-31",
-      "mcap": "30.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "30.2 مليار",
       "pe": 8.7,
       "eps": "1.16",
       "roe": "20.6%",
@@ -4123,10 +4123,10 @@
         "pay": "2026-03-12",
         "agm": "2026-02-25",
         "freq": null,
-        "ttmPs": 0.5874,
+        "ttmPs": 0.5862,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -4156,8 +4156,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.217,
-      "asof": "2026-12-31",
-      "mcap": "805 مليون",
+      "asof": "2027-01-01",
+      "mcap": "794 مليون",
       "pe": null,
       "eps": "-0.02",
       "roe": "-9.6%",
@@ -4191,7 +4191,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.815,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2.7 مليار",
       "pe": 22.2,
       "eps": "0.08",
@@ -4226,7 +4226,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.34,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "206 مليون",
       "pe": 5.2,
       "eps": "0.26",
@@ -4261,8 +4261,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.5,
-      "asof": "2026-12-31",
-      "mcap": "4.9 مليار",
+      "asof": "2027-01-01",
+      "mcap": "4.8 مليار",
       "pe": 25,
       "eps": "0.06",
       "roe": "11.7%",
@@ -4296,8 +4296,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.57,
-      "asof": "2026-12-31",
-      "mcap": "805 مليون",
+      "asof": "2027-01-01",
+      "mcap": "792 مليون",
       "pe": 3.2,
       "eps": "0.18",
       "roe": "34.2%",
@@ -4305,17 +4305,17 @@
       "rev": "2.1 مليار",
       "div": {
         "ps": "9.8 فلس",
-        "yld": "~16.8%",
+        "yld": "~17.1%",
         "lastEnt": null,
         "exd": "2026-07-14",
         "rec": null,
         "pay": "2026-08-14",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0959,
+        "ttmPs": 0.0976,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -4342,8 +4342,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.44,
-      "asof": "2026-12-31",
-      "mcap": "882 مليون",
+      "asof": "2027-01-01",
+      "mcap": "876 مليون",
       "pe": 5.1,
       "eps": "0.28",
       "roe": "11.8%",
@@ -4358,10 +4358,10 @@
         "pay": "2026-05-07",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0993,
+        "ttmPs": 0.1,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -4388,7 +4388,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 19,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.9 مليار",
       "pe": 8.2,
       "eps": "2.32",
@@ -4407,7 +4407,7 @@
         "ttmPs": 1,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -4437,7 +4437,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 9.75,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "3.5 مليار",
       "pe": 23.7,
       "eps": "0.41",
@@ -4456,7 +4456,7 @@
         "ttmPs": 0.25,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -4486,7 +4486,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.33,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "54.4 مليار",
       "pe": 13.3,
       "eps": "0.25",
@@ -4521,8 +4521,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.19,
-      "asof": "2026-12-31",
-      "mcap": "3.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "3.2 مليار",
       "pe": 25.1,
       "eps": "0.13",
       "roe": "7.2%",
@@ -4537,10 +4537,10 @@
         "pay": "2026-12-08",
         "agm": "2026-11-10",
         "freq": null,
-        "ttmPs": 0.1204,
+        "ttmPs": 0.12,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -4569,8 +4569,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.588,
-      "asof": "2026-12-31",
-      "mcap": "72 مليون",
+      "asof": "2027-01-01",
+      "mcap": "71 مليون",
       "pe": 2,
       "eps": "0.3",
       "roe": "5.6%",
@@ -4604,7 +4604,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.94,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.6 مليار",
       "pe": 6.2,
       "eps": "0.15",
@@ -4639,7 +4639,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.945,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "6.6 مليار",
       "pe": 13.2,
       "eps": "0.07",
@@ -4655,10 +4655,10 @@
         "pay": "2026-09-02",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0963,
+        "ttmPs": 0.0964,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -4685,8 +4685,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 70,
-      "asof": "2026-12-31",
-      "mcap": "709 مليون",
+      "asof": "2027-01-01",
+      "mcap": "700 مليون",
       "pe": 23.6,
       "eps": "2.97",
       "roe": "2%",
@@ -4720,7 +4720,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.01,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2 مليار",
       "pe": 14.9,
       "eps": "0.07",
@@ -4729,17 +4729,17 @@
       "rev": "747 مليون",
       "div": {
         "ps": "10 فلس",
-        "yld": "~10.0%",
+        "yld": "~9.9%",
         "lastEnt": null,
         "exd": "2026-05-07",
         "rec": null,
         "pay": null,
         "agm": null,
         "freq": null,
-        "ttmPs": 0.101,
+        "ttmPs": 0.1,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -4766,7 +4766,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.45,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "363 مليون",
       "pe": 7.1,
       "eps": "0.2",
@@ -4785,7 +4785,7 @@
         "ttmPs": 0.0368,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -4812,8 +4812,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.85,
-      "asof": "2026-12-31",
-      "mcap": "159 مليون",
+      "asof": "2027-01-01",
+      "mcap": "160 مليون",
       "pe": null,
       "eps": null,
       "roe": null,
@@ -4847,7 +4847,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.925,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "4 مليار",
       "pe": 6.3,
       "eps": "0.15",
@@ -4863,10 +4863,10 @@
         "pay": "2026-04-29",
         "agm": "2026-04-08",
         "freq": null,
-        "ttmPs": 0.0501,
+        "ttmPs": 0.05,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -4896,7 +4896,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.592,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.6 مليار",
       "pe": 9.4,
       "eps": "0.06",
@@ -4931,8 +4931,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.17,
-      "asof": "2026-12-31",
-      "mcap": "813 مليون",
+      "asof": "2027-01-01",
+      "mcap": "820 مليون",
       "pe": null,
       "eps": null,
       "roe": null,
@@ -4947,10 +4947,10 @@
         "pay": "2026-08-31",
         "agm": "2026-08-14",
         "freq": null,
-        "ttmPs": 0.0752,
+        "ttmPs": 0.0745,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -4979,7 +4979,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 7.28,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "728 مليون",
       "pe": 14.1,
       "eps": "0.52",
@@ -4998,7 +4998,7 @@
         "ttmPs": 0.35,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5025,7 +5025,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.25,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2.7 مليار",
       "pe": 14.7,
       "eps": "0.22",
@@ -5034,17 +5034,17 @@
       "rev": "5.2 مليار",
       "div": {
         "ps": "11.8 فلس",
-        "yld": "~7.2%",
+        "yld": "~7.3%",
         "lastEnt": null,
         "exd": "2026-09-25",
         "rec": null,
         "pay": null,
         "agm": null,
         "freq": null,
-        "ttmPs": 0.2337,
+        "ttmPs": 0.2358,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5071,8 +5071,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.54,
-      "asof": "2026-12-31",
-      "mcap": "1.7 مليار",
+      "asof": "2027-01-01",
+      "mcap": "1.8 مليار",
       "pe": 16.6,
       "eps": "0.15",
       "roe": "9.4%",
@@ -5080,17 +5080,17 @@
       "rev": "807 مليون",
       "div": {
         "ps": "17 فلس",
-        "yld": "~6.9%",
+        "yld": "~6.7%",
         "lastEnt": null,
         "exd": "2026-04-03",
         "rec": null,
         "pay": "2026-04-24",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.1748,
+        "ttmPs": 0.17,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5117,8 +5117,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.266,
-      "asof": "2026-12-31",
-      "mcap": "158 مليون",
+      "asof": "2027-01-01",
+      "mcap": "160 مليون",
       "pe": null,
       "eps": "0",
       "roe": "0%",
@@ -5152,7 +5152,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.65,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "5.1 مليار",
       "pe": 11.2,
       "eps": "0.15",
@@ -5168,10 +5168,10 @@
         "pay": "2026-04-02",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0352,
+        "ttmPs": 0.035,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5198,8 +5198,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.14,
-      "asof": "2026-12-31",
-      "mcap": "302 مليون",
+      "asof": "2027-01-01",
+      "mcap": "297 مليون",
       "pe": 8.3,
       "eps": "0.14",
       "roe": "13.4%",
@@ -5233,7 +5233,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.52,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.5 مليار",
       "pe": 9.6,
       "eps": "0.16",
@@ -5251,7 +5251,7 @@
         "freq": null,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps"
           ]
@@ -5280,7 +5280,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.555,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "4.2 مليار",
       "pe": 9.5,
       "eps": "0.16",
@@ -5296,10 +5296,10 @@
         "pay": "2026-03-24",
         "agm": "2026-03-03",
         "freq": null,
-        "ttmPs": 0.0921,
+        "ttmPs": 0.0918,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -5328,8 +5328,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.67,
-      "asof": "2026-12-31",
-      "mcap": "215 مليون",
+      "asof": "2027-01-01",
+      "mcap": "211 مليون",
       "pe": 18.7,
       "eps": "0.14",
       "roe": "7.4%",
@@ -5363,8 +5363,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.33,
-      "asof": "2026-12-31",
-      "mcap": "505 مليون",
+      "asof": "2027-01-01",
+      "mcap": "483 مليون",
       "pe": 9.7,
       "eps": "0.14",
       "roe": "6.5%",
@@ -5372,17 +5372,17 @@
       "rev": "57 مليون",
       "div": {
         "ps": "8 فلس",
-        "yld": "~5.8%",
+        "yld": "~6.0%",
         "lastEnt": null,
         "exd": "2026-04-24",
         "rec": null,
         "pay": "2026-05-15",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0765,
+        "ttmPs": 0.08,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5409,8 +5409,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.37,
-      "asof": "2026-12-31",
-      "mcap": "20 مليار",
+      "asof": "2027-01-01",
+      "mcap": "19.7 مليار",
       "pe": 12,
       "eps": "0.2",
       "roe": "31.6%",
@@ -5418,17 +5418,17 @@
       "rev": "13.6 مليار",
       "div": {
         "ps": "6.7 فلس",
-        "yld": "~5.3%",
+        "yld": "~5.4%",
         "lastEnt": "2026-10-07",
         "exd": "2026-10-08",
         "rec": "2026-10-09",
         "pay": "2026-10-29",
         "agm": "2026-09-29",
         "freq": null,
-        "ttmPs": 0.1257,
+        "ttmPs": 0.1278,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -5458,8 +5458,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.97,
-      "asof": "2026-12-31",
-      "mcap": "2.5 مليار",
+      "asof": "2027-01-01",
+      "mcap": "2.4 مليار",
       "pe": 22.3,
       "eps": "0.04",
       "roe": "7.9%",
@@ -5493,7 +5493,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 7.15,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "3.3 مليار",
       "pe": 6.9,
       "eps": "1.04",
@@ -5512,7 +5512,7 @@
         "ttmPs": 0.25,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -5542,7 +5542,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.08,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "638 مليون",
       "pe": 3.6,
       "eps": "0.85",
@@ -5561,7 +5561,7 @@
         "ttmPs": 0.25,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5588,7 +5588,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 12.6,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2.7 مليار",
       "pe": null,
       "eps": "-0.31",
@@ -5604,10 +5604,10 @@
         "pay": "2026-05-26",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.1885,
+        "ttmPs": 0.19,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5634,7 +5634,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 7.05,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.1 مليار",
       "pe": 7.7,
       "eps": "0.91",
@@ -5653,7 +5653,7 @@
         "ttmPs": 0.6,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5680,7 +5680,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.21,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "137 مليون",
       "pe": 12.5,
       "eps": "0.1",
@@ -5715,7 +5715,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.998,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "499 مليون",
       "pe": 18.4,
       "eps": "0.05",
@@ -5734,7 +5734,7 @@
         "ttmPs": 0.02,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5761,7 +5761,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.657,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "161 مليون",
       "pe": null,
       "eps": "-0.69",
@@ -5796,7 +5796,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "10.3 مليار",
       "pe": 17.6,
       "eps": "0.06",
@@ -5812,10 +5812,10 @@
         "pay": "2026-09-10",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0654,
+        "ttmPs": 0.065,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5842,8 +5842,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 5.13,
-      "asof": "2026-12-31",
-      "mcap": "13.9 مليار",
+      "asof": "2027-01-01",
+      "mcap": "13.2 مليار",
       "pe": 10.2,
       "eps": "0.51",
       "roe": "16.7%",
@@ -5851,17 +5851,17 @@
       "rev": "4.3 مليار",
       "div": {
         "ps": "20 فلس",
-        "yld": "~3.7%",
+        "yld": "~3.9%",
         "lastEnt": null,
         "exd": "2026-04-02",
         "rec": null,
         "pay": "2026-04-24",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.19,
+        "ttmPs": 0.2,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -5888,7 +5888,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 3.94,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "455 مليون",
       "pe": 6.8,
       "eps": "0.58",
@@ -5907,7 +5907,7 @@
         "ttmPs": 0.15,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -5937,7 +5937,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.707,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "3 مليار",
       "pe": 8.6,
       "eps": "0.08",
@@ -5953,10 +5953,10 @@
         "pay": "2026-04-30",
         "agm": "2026-04-07",
         "freq": null,
-        "ttmPs": 0.0299,
+        "ttmPs": 0.03,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -5986,7 +5986,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.43,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "2.4 مليار",
       "pe": 9.9,
       "eps": "0.25",
@@ -5995,17 +5995,17 @@
       "rev": "3.3 مليار",
       "div": {
         "ps": "10 فلس",
-        "yld": "~8.3%",
+        "yld": "~8.2%",
         "lastEnt": null,
         "exd": "2026-08-14",
         "rec": null,
         "pay": "2026-09-04",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.2008,
+        "ttmPs": 0.2,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -6032,7 +6032,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.2,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "4.8 مليار",
       "pe": 7.7,
       "eps": "0.28",
@@ -6048,10 +6048,10 @@
         "pay": "2026-05-29",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0656,
+        "ttmPs": 0.065,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -6078,7 +6078,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.939,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "1.1 مليار",
       "pe": 10.2,
       "eps": "0.09",
@@ -6113,7 +6113,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.02,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "604 مليون",
       "pe": 284.5,
       "eps": "0.01",
@@ -6148,8 +6148,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.67,
-      "asof": "2026-12-31",
-      "mcap": "4.4 مليار",
+      "asof": "2027-01-01",
+      "mcap": "4.3 مليار",
       "pe": null,
       "eps": "-1.42",
       "roe": "-70%",
@@ -6164,10 +6164,10 @@
         "pay": "2026-06-09",
         "agm": "2026-05-10",
         "freq": null,
-        "ttmPs": 0.0229,
+        "ttmPs": 0.0232,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -6197,8 +6197,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.192,
-      "asof": "2026-12-31",
-      "mcap": "553 مليون",
+      "asof": "2027-01-01",
+      "mcap": "559 مليون",
       "pe": null,
       "eps": "0",
       "roe": "-4.3%",
@@ -6232,8 +6232,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.04,
-      "asof": "2026-12-31",
-      "mcap": "2.4 مليار",
+      "asof": "2027-01-01",
+      "mcap": "2.3 مليار",
       "pe": 11.8,
       "eps": "0.09",
       "roe": "4.6%",
@@ -6241,17 +6241,17 @@
       "rev": "2.1 مليار",
       "div": {
         "ps": "4.3 فلس",
-        "yld": "~4.0%",
+        "yld": "~4.1%",
         "lastEnt": null,
         "exd": "2026-05-08",
         "rec": null,
         "pay": null,
         "agm": null,
         "freq": null,
-        "ttmPs": 0.042,
+        "ttmPs": 0.0428,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -6278,8 +6278,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 0.563,
-      "asof": "2026-12-31",
-      "mcap": "128 مليون",
+      "asof": "2027-01-01",
+      "mcap": "127 مليون",
       "pe": 5.5,
       "eps": "0.1",
       "roe": "62.6%",
@@ -6313,7 +6313,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 33.16,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "335 مليون",
       "pe": 0.2,
       "eps": "177.89",
@@ -6332,7 +6332,7 @@
         "ttmPs": 49.4925,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -6362,8 +6362,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.6,
-      "asof": "2026-12-31",
-      "mcap": "21.8 مليار",
+      "asof": "2027-01-01",
+      "mcap": "22.1 مليار",
       "pe": 19.8,
       "eps": "0.13",
       "roe": "74.3%",
@@ -6371,17 +6371,17 @@
       "rev": "10.1 مليار",
       "div": {
         "ps": "4.4 فلس",
-        "yld": "~5.1%",
+        "yld": "~5.0%",
         "lastEnt": null,
         "exd": "2026-08-05",
         "rec": null,
         "pay": "2026-08-18",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.133,
+        "ttmPs": 0.131,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -6408,7 +6408,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.58,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "7.3 مليار",
       "pe": 20,
       "eps": "0.13",
@@ -6424,10 +6424,10 @@
         "pay": "2026-09-07",
         "agm": "2026-08-10",
         "freq": null,
-        "ttmPs": 0.1164,
+        "ttmPs": 0.115,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "yld"
           ]
@@ -6456,7 +6456,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 4.1,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "159 مليون",
       "pe": 23,
       "eps": "0.18",
@@ -6475,7 +6475,7 @@
         "ttmPs": 0.3,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "ps",
             "yld"
@@ -6505,8 +6505,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.22,
-      "asof": "2026-12-31",
-      "mcap": "7.1 مليار",
+      "asof": "2027-01-01",
+      "mcap": "7 مليار",
       "pe": 9,
       "eps": "0.25",
       "roe": "16%",
@@ -6521,10 +6521,10 @@
         "pay": "2026-04-05",
         "agm": null,
         "freq": null,
-        "ttmPs": 0.0728,
+        "ttmPs": 0.0738,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -6551,7 +6551,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 15.86,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "3.8 مليار",
       "pe": 36.7,
       "eps": "0.43",
@@ -6586,7 +6586,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.75,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "330 مليون",
       "pe": 10.6,
       "eps": "0.26",
@@ -6621,7 +6621,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 2.83,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "343 مليون",
       "pe": 5.6,
       "eps": "0.5",
@@ -6656,8 +6656,8 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.215,
-      "asof": "2026-12-31",
-      "mcap": "10.6 مليار",
+      "asof": "2027-01-01",
+      "mcap": "10.5 مليار",
       "pe": 9.3,
       "eps": "0.13",
       "roe": "22.8%",
@@ -6690,7 +6690,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 38.52,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "578 مليون",
       "pe": null,
       "eps": "-2.3",
@@ -6709,7 +6709,7 @@
         "ttmPs": 2,
         "auto": {
           "src": "tradingview",
-          "asof": "2026-12-31",
+          "asof": "2027-01-01",
           "fields": [
             "exd",
             "pay",
@@ -6718,11 +6718,11 @@
           ]
         }
       },
-      "change": 14.99,
+      "change": 0,
       "open": 38.52,
       "high": 38.52,
       "low": 38.52,
-      "volume": 250,
+      "volume": 1,
       "high52": 38.52,
       "low52": 31.5,
       "logo": "https://s3-symbol-logo.tradingview.com/al-ain-alahlia-insurance-co--big.svg"
@@ -6736,7 +6736,7 @@
       "auto": true,
       "priceAuto": true,
       "price": 1.36,
-      "asof": "2026-12-31",
+      "asof": "2027-01-01",
       "mcap": "381 مليون",
       "pe": null,
       "eps": "-0.08",
@@ -6771,7 +6771,7 @@
       "value": 6949.4,
       "change": 2.08,
       "changePct": 0.03,
-      "asof": "2026-12-31"
+      "asof": "2027-01-01"
     },
     "FADGI": {
       "code": "FADGI",
@@ -6780,7 +6780,7 @@
       "value": 10233.77,
       "change": 37.73,
       "changePct": 0.37,
-      "asof": "2026-12-31"
+      "asof": "2027-01-01"
     }
   }
 }
